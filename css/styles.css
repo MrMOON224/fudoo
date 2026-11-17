@@ -104,6 +104,18 @@ main:focus {
   transform: translateY(0);
 }
 
+/* Rendered arrow for external links — avoids the emoji glyph on iOS */
+.arrow-ne {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 0.72em;
+  height: 0.72em;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 10 10 2M4 2h6v6' fill='none' stroke='white' stroke-width='1.4' stroke-linecap='square'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 10 10 2M4 2h6v6' fill='none' stroke='white' stroke-width='1.4' stroke-linecap='square'/%3E%3C/svg%3E") center / contain no-repeat;
+  vertical-align: 0;
+}
+
 /* =========================================================
    Navigation
    ========================================================= */
