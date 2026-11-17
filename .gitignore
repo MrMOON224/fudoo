@@ -1,0 +1,8 @@
+# Local tooling and QA scratch files
+.opencode/
+_qa.html
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
