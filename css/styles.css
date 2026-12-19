@@ -706,12 +706,6 @@ main:focus {
   letter-spacing: 0;
 }
 
-.work-row-mark--salon {
-  border-color: #2b1725;
-  background: #2b1725;
-  color: #e7c38b;
-}
-
 .work-kicker {
   margin: 0;
   color: var(--muted);
