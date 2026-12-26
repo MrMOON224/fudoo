@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="POS Gateway — the routing layer behind a multi-shop POS platform. One login finds each user's shop, sends them to that shop's own database, and rolls out updates from one console. A case study by Saipyaekoko fudoo.">
+    <meta name="author" content="Saipyaekoko fudoo">
+    <meta name="theme-color" content="#f3f0e9">
+    <meta name="color-scheme" content="light">
+    <link rel="canonical" href="https://fudoo.xyz/pos-gateway.html">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://fudoo.xyz/pos-gateway.html">
+    <meta property="og:title" content="POS Gateway — Case Study | Saipyaekoko fudoo">
+    <meta property="og:description"
+        content="One login, many shops. How POS Gateway routes each user to their own shop's database, keeps the email-to-shop map current, and ships updates to every shop.">
+    <meta property="og:image" content="https://fudoo.xyz/assets/work/pos-gateway.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="POS Gateway routing diagram — one POS app, the gateway directory, and three separate shop projects">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="POS Gateway — Case Study | Saipyaekoko fudoo">
+    <meta name="twitter:description"
+        content="One login, many shops. How POS Gateway routes each user to their own shop's database, keeps the email-to-shop map current, and ships updates to every shop.">
+    <meta name="twitter:image" content="https://fudoo.xyz/assets/work/pos-gateway.jpg">
+
+    <title>POS Gateway — Case Study | Saipyaekoko fudoo</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r22">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "POS Gateway — one login, many shops",
+      "url": "https://fudoo.xyz/pos-gateway.html",
+      "description": "How POS Gateway routes each user to their own shop's isolated database, keeps the email-to-shop map current, and ships versioned updates to every shop.",
+      "author": {
+        "@type": "Person",
+        "name": "Saipyaekoko fudoo",
+        "url": "https://fudoo.xyz"
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">fudoo<span>.</span>xyz</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#practice">Practice</a></li>
+                <li><a href="work.html" aria-current="page">Work</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main" tabindex="-1">
+        <!-- Case study header -->
+        <header class="page-header case-header">
+            <div class="container">
+                <a href="work.html" class="page-back"><span aria-hidden="true">←</span> All work</a>
+                <p class="eyebrow">Case study — Platform</p>
+                <h1 class="page-title case-title">POS Gateway</h1>
+                <p class="page-lede">One login, many shops. The switchboard that finds each user's shop, routes them to
+                    that shop's own database, and lets the owner ship updates to every shop from one console.</p>
+
+                <dl class="case-meta" aria-label="Project details">
+                    <div>
+                        <dt>Role</dt>
+                        <dd>Design &amp; build</dd>
+                    </div>
+                    <div>
+                        <dt>Platform</dt>
+                        <dd>Web · Supabase</dd>
+                    </div>
+                    <div>
+                        <dt>Scope</dt>
+                        <dd>Routing · Onboarding · Releases</dd>
+                    </div>
+                    <div>
+                        <dt>Status</dt>
+                        <dd>Internal platform</dd>
+                    </div>
+                </dl>
+            </div>
+        </header>
+
+        <!-- Hero diagram -->
+        <section class="case-hero" aria-label="How login routing works">
+            <div class="container">
+                <figure class="case-figure">
+                    <div class="gw-map">
+                        <div class="gw-map-head">
+                            <p class="gw-map-tag">Login routing</p>
+                            <p class="gw-map-note">One directory at the door — every shop stays separate behind it.</p>
+                        </div>
+
+                        <div class="gw-map-flow">
+                            <div class="gw-node gw-node--app">
+                                <p class="gw-node-kicker">One front end · every shop</p>
+                                <p class="gw-node-title">The POS app</p>
+                                <p class="gw-node-sub">One URL, one codebase. Shop details come from the registry —
+                                    nothing about a shop is hardcoded.</p>
+                            </div>
+
+                            <div class="gw-link">
+                                <span class="gw-link-line" aria-hidden="true"></span>
+                                <span class="gw-link-label">“Which shop does this email belong to?”</span>
+                            </div>
+
+                            <div class="gw-node gw-node--gateway">
+                                <p class="gw-node-kicker">Registry · control plane</p>
+                                <p class="gw-node-title">POS Gateway</p>
+                                <p class="gw-node-sub">Knows the shops and the email → shop map. No products, no sales,
+                                    no customers, no passwords.</p>
+                            </div>
+
+                            <div class="gw-link">
+                                <span class="gw-link-line" aria-hidden="true"></span>
+                                <span class="gw-link-label">Returns that shop's project URL + public key</span>
+                            </div>
+
+                            <div class="gw-split" aria-hidden="true">
+                                <span class="gw-split-stem"></span>
+                                <span class="gw-split-bar"></span>
+                                <span class="gw-split-drops"><i></i><i></i><i></i></span>
+                            </div>
+
+                            <div class="gw-shops">
+                                <div class="gw-shop">
+                                    <p class="gw-shop-name">Shop A</p>
+                                    <p class="gw-shop-meta">Own database, logins, files</p>
+                                </div>
+                                <div class="gw-shop">
+                                    <p class="gw-shop-name">Shop B</p>
+                                    <p class="gw-shop-meta">Own database, logins, files</p>
+                                </div>
+                                <div class="gw-shop">
+                                    <p class="gw-shop-name">Shop C</p>
+                                    <p class="gw-shop-meta">Own database, logins, files</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="gw-map-foot"><strong>Then the app takes over:</strong> it rebuilds its connection to
+                            that shop and signs in there. Every request from then on goes straight to the shop's own
+                            project — the gateway never sees the password.</p>
+                    </div>
+                    <figcaption class="case-caption">The gateway is asked once, before sign-in. After that, traffic goes
+                        directly to the chosen shop's own project.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Overview -->
+        <section class="section">
+            <div class="container section-grid">
+                <div class="section-label">
+                    <span>01</span>
+                    <h2>Overview</h2>
+                </div>
+                <div class="section-content">
+                    <p class="section-lead">A switchboard, not a second database.</p>
+                    <p class="about-copy">Every shop on the platform opens the same front end — one URL, one codebase.
+                        Behind it, each shop keeps its own separate project: its own database, logins, files, and users.
+                        Nothing is merged.</p>
+                    <p class="about-copy">POS Gateway is the directory at the door. It knows which shops exist and which
+                        user belongs to which shop. It holds no products, no sales, no customers, and no passwords.</p>
+                    <p class="about-copy">At login it answers a single question — “where does this email belong?” — and
+                        the app does the rest: it rebuilds its connection to that shop's own project and sends every
+                        request there from then on.</p>
+
+                    <aside class="gw-mandate" aria-label="What the gateway does">
+                        <p class="gw-mandate-label">The gateway has two jobs</p>
+                        <div class="gw-mandate-grid">
+                            <p><span>01</span> Which shop does this user belong to?</p>
+                            <p><span>02</span> Which shops exist — and what version are they on?</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Traffic -->
+        <section class="section">
+            <div class="container section-grid">
+                <div class="section-label">
+                    <span>02</span>
+                    <h2>Traffic</h2>
+                </div>
+                <div class="section-content">
+                    <p class="section-lead">Four flows move everything.</p>
+
+                    <!-- Flow A -->
+                    <article class="gw-flow">
+                        <header class="gw-flow-head">
+                            <span class="gw-flow-index">A</span>
+                            <h3>Login routing — the main flow</h3>
+                            <p class="gw-flow-tag">User → Gateway → Shop</p>
+                        </header>
+
+                        <ol class="gw-steps">
+                            <li>
+                                <span class="gw-step-no" aria-hidden="true">1</span>
+                                <div>
+                                    <h4>Boot: load the directory</h4>
+                                    <p>The app asks the gateway for the active shops and caches the list for six hours.
+                                        Every shop uses the same front end and the same URL — there is no per-shop
+                                        build.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="gw-step-no" aria-hidden="true">2</span>
+                                <div>
+                                    <h4>Find the shop from the email</h4>
+                                    <p>When a user types their email, the routing map
+                                        (<code class="gw-code">user_shops</code>) is checked against the gateway and
+                                        returns the matching shop — its name, project URL, and public key. The answer is
+                                        cached for an hour.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="gw-step-no" aria-hidden="true">3</span>
+                                <div>
+                                    <h4>Rebuild the connection</h4>
+                                    <p>The app creates a fresh client for that shop, saves it as the active shop, and
+                                        clears the previous session token. From this point, the app is pointing at the
+                                        shop's own project.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="gw-step-no" aria-hidden="true">4</span>
+                                <div>
+                                    <h4>Sign in at the shop</h4>
+                                    <p>Email and password go directly to that shop's own auth. If the email isn't in the
+                                        map, the app falls back to the currently active shop instead of blocking the
+                                        login.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="gw-step-no" aria-hidden="true">5</span>
+                                <div>
+                                    <h4>Work happens in the shop's own project</h4>
+                                    <p>Sales, reports, uploads, and live updates all talk to that shop's database and
+                                        storage. Every new page boots from the saved active shop, so the gateway stays
+                                        out of the data path.</p>
+                                </div>
+                            </li>
+                        </ol>
+
+                        <p class="gw-note"><strong>If the gateway can't be reached,</strong> the app shows a banner and
+                            keeps running on the last cached registry. A first-ever visit boots on a provisional
+                            gateway config until the directory arrives.</p>
+                    </article>
+
+                    <!-- Flow B -->
+                    <article class="gw-flow">
+                        <header class="gw-flow-head">
+                            <span class="gw-flow-index">B</span>
+                            <h3>Keeping the map full</h3>
+                            <p class="gw-flow-tag">Shop → Gateway</p>
+                        </header>
+
+                        <p class="about-copy">New accounts are created inside each shop's own project, so the routing
+                            map has to hear about them. A trigger on <code class="gw-code">auth.users</code> sends an
+                            asynchronous request through <code class="gw-code">pg_net</code> to the gateway's
+                            <code class="gw-code">register-shop-user</code> edge function. The call carries a shared
+                            secret header, checked server-side against <code class="gw-code">gateway_config</code>; the
+                            gateway then finds the shop by its project URL and upserts email → shop into
+                            <code class="gw-code">user_shops</code>.</p>
+
+                        <ol class="gw-track" aria-label="New user registration flow">
+                            <li><span>01</span>New user created in a shop — admin, signup, or invite</li>
+                            <li><span>02</span>Trigger posts the email + shop URL to the edge function</li>
+                            <li><span>03</span>Shared secret verified against the gateway config</li>
+                            <li><span>04</span>Email → shop saved in the routing map</li>
+                        </ol>
+
+                        <p class="about-copy">It covers every way an account is created. The owner console also has a
+                            Sync action that lists a shop's users and backfills the map, and saving a shop with an admin
+                            email writes the mapping straight away.</p>
+                    </article>
+
+                    <!-- Flow C -->
+                    <article class="gw-flow">
+                        <header class="gw-flow-head">
+                            <span class="gw-flow-index">C</span>
+                            <h3>Shipping updates</h3>
+                            <p class="gw-flow-tag">Gateway → Shops</p>
+                        </header>
+
+                        <p class="about-copy">Schema changes made on the gateway database are captured by an event
+                            trigger into <code class="gw-code">pending_migrations</code>. In the DB Sync console the
+                            owner selects changes and builds a Release — versioned SQL migrations and files stored
+                            together. Picking target shops sends each one that SQL through the Supabase Management API
+                            (<code class="gw-code">/v1/projects/{ref}/database/query</code>), and every run is recorded
+                            in <code class="gw-code">deployments</code> and <code class="gw-code">deployment_logs</code>.
+                        </p>
+
+                        <ol class="gw-track" aria-label="Schema release flow">
+                            <li><span>01</span>Schema change captured as a pending migration</li>
+                            <li><span>02</span>Owner builds a Release — SQL and files</li>
+                            <li><span>03</span>Deploy to selected shops via the Management API</li>
+                            <li><span>04</span>Status, error, and step logs recorded per shop</li>
+                        </ol>
+
+                        <p class="about-copy">The Management API token is decrypted in the browser and kept only in
+                            sessionStorage, so it isn't written to disk.</p>
+                    </article>
+
+                    <!-- Flow D -->
+                    <article class="gw-flow">
+                        <header class="gw-flow-head">
+                            <span class="gw-flow-index">D</span>
+                            <h3>The optional proxy — one domain in front</h3>
+                            <p class="gw-flow-tag">Browser → Proxy → Shop</p>
+                        </header>
+
+                        <p class="about-copy">The app can also send every shop's traffic through one gateway domain.
+                            With <code class="gw-code">PROXY_ENABLED = true</code> (the current setting), the client is
+                            built with <code class="gw-code">api.phanhon.xyz</code> as its base URL plus the shop's own
+                            key. Rewrites send <code class="gw-code">/rest/*</code>, <code class="gw-code">/auth/*</code>,
+                            <code class="gw-code">/realtime/*</code>, and <code class="gw-code">/storage/*</code> to the
+                            proxy; a Node version handles WebSocket upgrades too.</p>
+
+                        <p class="about-copy">The proxy keeps no routing table. Each shop's public key is a signed token
+                            that already contains its project reference, so every request carries its own destination.
+                            The proxy reads it in this order:</p>
+
+                        <ol class="gw-targets" aria-label="How the proxy chooses a target">
+                            <li>
+                                <span class="gw-target-key"><code class="gw-code">x-target-url</code> header</span>
+                                <span class="gw-target-how">explicit target URL</span>
+                            </li>
+                            <li>
+                                <span class="gw-target-key"><code class="gw-code">apikey</code> header</span>
+                                <span class="gw-target-how">decode the JWT and read its <code class="gw-code">ref</code>
+                                    claim</span>
+                            </li>
+                            <li>
+                                <span class="gw-target-key"><code class="gw-code">Authorization: Bearer …</code></span>
+                                <span class="gw-target-how">same <code class="gw-code">ref</code> decode from the access
+                                    token</span>
+                            </li>
+                            <li>
+                                <span class="gw-target-key">Fallback</span>
+                                <span class="gw-target-how">the default project</span>
+                            </li>
+                        </ol>
+
+                        <div class="gw-pipe" role="img"
+                            aria-label="Proxy request path: browser to api.phanhon.xyz, which reads the project reference and forwards to that shop's own Supabase project">
+                            <div class="gw-pipe-node">
+                                <span>Browser</span>
+                                <small>request carries a shop key or token</small>
+                            </div>
+                            <span class="gw-pipe-arrow" aria-hidden="true"></span>
+                            <div class="gw-pipe-node gw-pipe-node--mid">
+                                <span>api.phanhon.xyz</span>
+                                <small>reads the project ref · forwards verbatim</small>
+                            </div>
+                            <span class="gw-pipe-arrow" aria-hidden="true"></span>
+                            <div class="gw-pipe-node">
+                                <span>&lt;ref&gt;.supabase.co</span>
+                                <small>that shop's own project</small>
+                            </div>
+                        </div>
+
+                        <p class="about-copy">It forwards the method, headers, raw body, and query string, returns the
+                            upstream status, headers, and body, and passes WebSocket upgrades through so live updates
+                            keep working. Set <code class="gw-code">PROXY_ENABLED</code> to <code class="gw-code">false</code>
+                            and the exact same traffic goes straight to each shop's own URL.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- What I built -->
+        <section class="section">
+            <div class="container section-grid">
+                <div class="section-label">
+                    <span>03</span>
+                    <h2>What I built</h2>
+                </div>
+                <div class="section-content">
+                    <p class="section-lead">Small surface, strict boundaries.</p>
+                    <div class="practice-list">
+                        <article class="practice-row">
+                            <span class="practice-index" aria-hidden="true">01</span>
+                            <h3>Registry &amp; routing map</h3>
+                            <p><code class="gw-code">shops</code> lists every shop with its project URL, public key, and
+                                status. <code class="gw-code">user_shops</code> maps each email to one shop.
+                                <code class="gw-code">gateway_config</code> holds owner-only settings, including the
+                                registration secret.</p>
+                        </article>
+                        <article class="practice-row">
+                            <span class="practice-index" aria-hidden="true">02</span>
+                            <h3>Owner console</h3>
+                            <p>A static console for the owner: add and edit shops, check status, run a user-map Sync,
+                                review captured schema changes, build releases, choose target shops, and read deployment
+                                logs.</p>
+                        </article>
+                        <article class="practice-row">
+                            <span class="practice-index" aria-hidden="true">03</span>
+                            <h3>Automatic onboarding</h3>
+                            <p>A database trigger in every shop project and a secured edge function keep the email → shop
+                                map current — no per-user setup, whichever way an account is created.</p>
+                        </article>
+                        <article class="practice-row">
+                            <span class="practice-index" aria-hidden="true">04</span>
+                            <h3>Versioned releases</h3>
+                            <p>Captured DDL becomes a release of SQL migrations and files, deployed per shop through the
+                                Management API and logged step by step.</p>
+                        </article>
+                        <article class="practice-row">
+                            <span class="practice-index" aria-hidden="true">05</span>
+                            <h3>Stateless proxy</h3>
+                            <p>An optional single-domain front door that forwards REST, Auth, Realtime, and Storage by
+                                reading the project reference already carried in the request.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guardrails -->
+        <section class="section">
+            <div class="container section-grid">
+                <div class="section-label">
+                    <span>04</span>
+                    <h2>Guardrails</h2>
+                </div>
+                <div class="section-content">
+                    <p class="section-lead">Safe by staying small.</p>
+                    <div class="gw-guardrails">
+                        <article>
+                            <h3>Public fields only</h3>
+                            <p>Before sign-in, anonymous reads are limited to the public shop fields and the email → shop
+                                lookup the login screen needs. Row-level security keeps owner settings in
+                                <code class="gw-code">gateway_config</code> private.</p>
+                        </article>
+                        <article>
+                            <h3>Nothing to leak</h3>
+                            <p>No products, sales, customers, or passwords live in the registry. A shop's data stays in
+                                that shop's own project.</p>
+                        </article>
+                        <article>
+                            <h3>Graceful when offline</h3>
+                            <p>The registry is cached for six hours and reused if the gateway can't be reached. Users see
+                                a banner, and the app keeps working on the last good directory.</p>
+                        </article>
+                        <article>
+                            <h3>Clean session switches</h3>
+                            <p>Switching shops clears the previous auth token before rebuilding the client, so a session
+                                never leaks from one shop to another.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Built with -->
+        <section class="section">
+            <div class="container section-grid">
+                <div class="section-label">
+                    <span>05</span>
+                    <h2>Built with</h2>
+                </div>
+                <div class="section-content">
+                    <p class="section-lead">One front door, many isolated projects.</p>
+                    <dl class="gw-stack">
+                        <div>
+                            <dt>Front end</dt>
+                            <dd>One static JavaScript app + Supabase JS client. The same code serves every shop.</dd>
+                        </div>
+                        <div>
+                            <dt>Gateway</dt>
+                            <dd>A Supabase project — Postgres, row-level security, and edge functions.</dd>
+                        </div>
+                        <div>
+                            <dt>Each shop</dt>
+                            <dd>Its own Supabase project — database, auth, and storage.</dd>
+                        </div>
+                        <div>
+                            <dt>Proxy</dt>
+                            <dd>Serverless function behind Vercel rewrites, plus a Node proxy with WebSocket upgrades.</dd>
+                        </div>
+                        <div>
+                            <dt>Owner tools</dt>
+                            <dd>Shops console and DB Sync console.</dd>
+                        </div>
+                    </dl>
+
+                    <p class="about-copy">POS Gateway is the platform layer behind Nova Plus POS — an internal system,
+                        so there's no public demo. I'm happy to walk through the code and the live console on request.</p>
+                    <div class="case-actions">
+                        <a href="nova-plus-pos.html" class="btn">See Nova Plus POS <span aria-hidden="true">→</span></a>
+                        <a href="index.html#contact" class="btn btn--ghost">Get in touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project pager -->
+        <nav class="case-pager" aria-label="Project navigation">
+            <div class="container">
+                <a href="nova-plus-pos.html">
+                    <span>Previous project</span>
+                    <strong>← Nova Plus POS</strong>
+                </a>
+                <a href="royal-mingalar.html">
+                    <span>Next project</span>
+                    <strong>Royal Mingalar Dental →</strong>
+                </a>
+            </div>
+        </nav>
+
+        <!-- CTA -->
+        <section class="cta-band">
+            <div class="container">
+                <div>
+                    <h2>Have a project in mind?</h2>
+                    <p>I build web products, mobile apps, and the systems behind them.</p>
+                </div>
+                <a href="index.html#contact" class="btn btn--light">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Saipyaekoko fudoo</p>
+            <p>Mandalay, Myanmar · UTC+6:30</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js?v=20261115-r8"></script>
+</body>
+
+</html>
