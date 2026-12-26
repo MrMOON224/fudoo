@@ -706,6 +706,12 @@ main:focus {
   letter-spacing: 0;
 }
 
+.work-row-mark--gateway {
+  border-color: #242052;
+  background: #242052;
+  color: #c3c7f5;
+}
+
 .work-kicker {
   margin: 0;
   color: var(--muted);
