@@ -5,11 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Royal Mingalar Dental Clinic — iOS and Android patient apps for package tracking, plus a cloud-based clinic management system. A case study by Saipyaekoko fudoo.">
+        content="Royal Mingalar Dental Clinic — iOS and Android patient apps for package tracking, plus a cloud-based clinic management system. A case study by Saipyaekoko fudoo."
+        data-my="Royal Mingalar Dental Clinic — ပက်ကေ့ခ်ျ အသုံးပြုမှု ခြေရာခံရန် iOS နှင့် Android လူနာအက်ပ်များ၊ ဖြည့်စွက်အနေဖြင့် ဆေးခန်းအဖွဲ့အတွက် ကလောက်အခြေပြု စီမံခန့်ခွဲမှုစနစ်။ Saipyaekoko fudoo ၏ လက်ရာမှတ်တမ်း။">
     <meta name="author" content="Saipyaekoko fudoo">
     <meta name="theme-color" content="#f3f0e9">
     <meta name="color-scheme" content="light">
     <link rel="canonical" href="https://fudoo.xyz/royal-mingalar.html">
+
+    <!-- Language boot — avoid an English flash when Burmese is remembered -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('fudoo-lang') === 'my') document.documentElement.classList.add('lang-booting');
+            } catch (e) {}
+            setTimeout(function () { document.documentElement.classList.remove('lang-booting'); }, 1200);
+        })();
+    </script>
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
@@ -18,31 +29,36 @@
     <!-- Open Graph -->
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://fudoo.xyz/royal-mingalar.html">
-    <meta property="og:title" content="Royal Mingalar Dental — Case Study | Saipyaekoko fudoo">
+    <meta property="og:title" content="Royal Mingalar Dental — Case Study | Saipyaekoko fudoo"
+        data-my="Royal Mingalar Dental — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">
     <meta property="og:description"
-        content="Patient apps for iOS and Android, plus a cloud-based management system for the clinic team.">
+        content="Patient apps for iOS and Android, plus a cloud-based management system for the clinic team."
+        data-my="iOS နှင့် Android အတွက် လူနာအက်ပ်များ၊ ဖြည့်စွက်အနေဖြင့် ဆေးခန်းအဖွဲ့အတွက် ကလောက်အခြေပြု စီမံခန့်ခွဲမှုစနစ်။">
     <meta property="og:image" content="https://fudoo.xyz/assets/work/royal-mingalar-logo.jpg">
     <meta property="og:image:width" content="200">
     <meta property="og:image:height" content="200">
-    <meta property="og:image:alt" content="Royal Mingalar Dental Clinic logo">
+    <meta property="og:image:alt" content="Royal Mingalar Dental Clinic logo"
+        data-my="Royal Mingalar Dental Clinic လိုဂို">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Royal Mingalar Dental — Case Study | Saipyaekoko fudoo">
+    <meta name="twitter:title" content="Royal Mingalar Dental — Case Study | Saipyaekoko fudoo"
+        data-my="Royal Mingalar Dental — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">
     <meta name="twitter:description"
-        content="Patient apps for iOS and Android, plus a cloud-based management system for the clinic team.">
+        content="Patient apps for iOS and Android, plus a cloud-based management system for the clinic team."
+        data-my="iOS နှင့် Android အတွက် လူနာအက်ပ်များ၊ ဖြည့်စွက်အနေဖြင့် ဆေးခန်းအဖွဲ့အတွက် ကလောက်အခြေပြု စီမံခန့်ခွဲမှုစနစ်။">
     <meta name="twitter:image" content="https://fudoo.xyz/assets/work/royal-mingalar-logo.jpg">
 
-    <title>Royal Mingalar Dental — Case Study | Saipyaekoko fudoo</title>
+    <title data-my="Royal Mingalar Dental — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">Royal Mingalar Dental — Case Study | Saipyaekoko fudoo</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r22">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r23">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -63,19 +79,27 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-my="အကြောင်းအရာသို့ ကျော်သွားရန်">Skip to content</a>
 
     <!-- Navigation -->
     <nav class="site-nav">
         <div class="container nav-inner">
             <a href="index.html" class="logo">fudoo<span>.</span>xyz</a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#practice">Practice</a></li>
-                <li><a href="work.html" aria-current="page">Work</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html#about" data-my="မိတ်ဆက်">About</a></li>
+                    <li><a href="index.html#practice" data-my="လုပ်ငန်းနယ်ပယ်">Practice</a></li>
+                    <li><a href="work.html" aria-current="page" data-my="လက်ရာများ">Work</a></li>
+                    <li><a href="index.html#contact" data-my="ဆက်သွယ်ရန်">Contact</a></li>
+                </ul>
+                <button class="lang-toggle" type="button" aria-label="Switch to Burmese"
+                    data-my-aria-label="အင်္ဂလိပ်သို့ ပြောင်းရန်">
+                    <span class="lang-opt" data-lang="en">EN</span>
+                    <span class="lang-sep" aria-hidden="true">/</span>
+                    <span class="lang-opt" data-lang="my" lang="my">မြန်မာ</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </nav>
 
@@ -83,45 +107,50 @@
         <!-- Case study header -->
         <header class="page-header case-header">
             <div class="container">
-                <a href="work.html" class="page-back"><span aria-hidden="true">←</span> All work</a>
-                <p class="eyebrow">Case study — Mobile &amp; cloud</p>
+                <a href="work.html" class="page-back"
+                    data-my="<span aria-hidden='true'>←</span> လက်ရာအားလုံး"><span aria-hidden="true">←</span> All work</a>
+                <p class="eyebrow" data-my="လက်ရာမှတ်တမ်း — မိုဘိုင်းနှင့် ကလောက်">Case study — Mobile &amp; cloud</p>
                 <h1 class="page-title case-title">Royal Mingalar Dental Clinic</h1>
-                <p class="page-lede">Patient apps for iOS and Android, plus a cloud-based management system for the
+                <p class="page-lede"
+                    data-my="iOS နှင့် Android အတွက် လူနာအက်ပ်များ၊ ဖြည့်စွက်အနေဖြင့် ဆေးခန်းအဖွဲ့အတွက် ကလောက်အခြေပြု စီမံခန့်ခွဲမှုစနစ်။">
+                    Patient apps for iOS and Android, plus a cloud-based management system for the
                     clinic team.</p>
 
-                <dl class="case-meta" aria-label="Project details">
+                <dl class="case-meta" aria-label="Project details" data-my-aria-label="ပရောဂျက် အချက်အလက်များ">
                     <div>
-                        <dt>Client</dt>
+                        <dt data-my="ဖောက်သည်">Client</dt>
                         <dd>Royal Mingalar Dental Clinic</dd>
                     </div>
                     <div>
-                        <dt>Platforms</dt>
+                        <dt data-my="ပလက်ဖောင်းများ">Platforms</dt>
                         <dd>iOS · Android</dd>
                     </div>
                     <div>
-                        <dt>System</dt>
-                        <dd>Cloud clinic management</dd>
+                        <dt data-my="စနစ်">System</dt>
+                        <dd data-my="ကလောက်အခြေပြု ဆေးခန်း စီမံခန့်ခွဲမှု">Cloud clinic management</dd>
                     </div>
                     <div>
-                        <dt>Reference</dt>
+                        <dt data-my="အကိုးအကား">Reference</dt>
                         <dd><a href="https://www.tiktok.com/@tawwinmingalardental7099" target="_blank"
-                                rel="noopener noreferrer">TikTok <span class="arrow-ne" aria-hidden="true"></span></a></dd>
+                                rel="noopener noreferrer" data-my="TikTok <span class='arrow-ne' aria-hidden='true'></span>">TikTok <span class="arrow-ne" aria-hidden="true"></span></a></dd>
                     </div>
                 </dl>
             </div>
         </header>
 
         <!-- Hero image -->
-        <section class="case-hero" aria-label="Project preview">
+        <section class="case-hero" aria-label="Project preview" data-my-aria-label="ပရောဂျက် အစမ်းကြည့်ရန်">
             <div class="container">
                 <figure class="case-figure">
                     <div class="case-media case-media--clinic">
                         <img class="case-logo" src="assets/work/royal-mingalar-logo.jpg"
-                            alt="Royal Mingalar Dental Clinic logo" width="200" height="200" fetchpriority="high"
+                            alt="Royal Mingalar Dental Clinic logo" data-my-alt="Royal Mingalar Dental Clinic လိုဂို" width="200" height="200" fetchpriority="high"
                             decoding="async">
                         <span class="case-media-label">iOS · Android · Clinic OS</span>
                     </div>
-                    <figcaption class="case-caption">Royal Mingalar Dental Clinic — patient app and clinic system.
+                    <figcaption class="case-caption"
+                        data-my="Royal Mingalar Dental Clinic — လူနာအက်ပ်နှင့် ဆေးခန်းစနစ်။">
+                        Royal Mingalar Dental Clinic — patient app and clinic system.
                     </figcaption>
                 </figure>
             </div>
@@ -132,14 +161,20 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>01</span>
-                    <h2>Overview</h2>
+                    <h2 data-my="ခြုံငုံသုံးသပ်ချက်">Overview</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">One system for patients to follow their package usage — and for the clinic
+                    <p class="section-lead"
+                        data-my="လူနာများ မိမိတို့၏ ပက်ကေ့ခ်ျ အသုံးပြုမှုကို ခြေရာခံနိုင်ရန်နှင့် ဆေးခန်းက ယင်းကို စီမံခန့်ခွဲနိုင်ရန် စနစ်တစ်ခုတည်း။">
+                        One system for patients to follow their package usage — and for the clinic
                         to run it.</p>
-                    <p class="about-copy">Royal Mingalar Dental needed patients to see how much of their treatment
+                    <p class="about-copy"
+                        data-my="Royal Mingalar Dental သည် လူနာများအနေဖြင့် မိမိတို့၏ ကုသမှု ပက်ကေ့ခ်ျကို မည်မျှ အသုံးပြုပြီးဖြစ်သည်ကို မြင်နိုင်ရန် လိုအပ်ခဲ့ပြီး ဆေးခန်းဘက်ကလည်း ထိုအချက်အလက်များကို စီမံခန့်ခွဲရန် နေရာတစ်ခု လိုအပ်ခဲ့သည်။">
+                        Royal Mingalar Dental needed patients to see how much of their treatment
                         package they had used, and the clinic needed one place to manage that information.</p>
-                    <p class="about-copy">I built apps for iOS and Android for patients, plus a cloud-based management
+                    <p class="about-copy"
+                        data-my="ကျွန်ုပ်သည် လူနာများအတွက် iOS နှင့် Android အက်ပ်များကိုလည်းကောင်း၊ ဆေးခန်းအဖွဲ့အတွက် ကလောက်အခြေပြု စီမံခန့်ခွဲမှုစနစ်ကိုလည်းကောင်း ဖန်တီးခဲ့သည်။ နှစ်ဖက်စလုံးသည် တူညီသော ပက်ကေ့ခ်ျ အချက်အလက်ကိုပင် အသုံးပြုကြသဖြင့် လူနာအက်ပ်နှင့် ဆေးခန်း၏ မှတ်တမ်းများ တစ်ထပ်တည်း ကိုက်ညီနေမည် ဖြစ်သည်။">
+                        I built apps for iOS and Android for patients, plus a cloud-based management
                         system for the clinic team. Both sides work from the same package data, so the patient app and
                         the clinic's records stay aligned.</p>
                 </div>
@@ -151,24 +186,27 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>02</span>
-                    <h2>What I built</h2>
+                    <h2 data-my="ဖန်တီးခဲ့သည့်အရာများ">What I built</h2>
                 </div>
                 <div class="section-content">
                     <div class="practice-list">
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">01</span>
-                            <h3>Patient apps</h3>
-                            <p>Apps for iOS and Android where patients can track their own package usage.</p>
+                            <h3 data-my="လူနာအက်ပ်များ">Patient apps</h3>
+                            <p data-my="လူနာများက မိမိတို့၏ ပက်ကေ့ခ်ျ အသုံးပြုမှုကို ကိုယ်တိုင် ခြေရာခံနိုင်သည့် iOS နှင့် Android အက်ပ်များ။">
+                                Apps for iOS and Android where patients can track their own package usage.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">02</span>
-                            <h3>Clinic management</h3>
-                            <p>A cloud-based system for the clinic team to manage patients and treatment packages.</p>
+                            <h3 data-my="ဆေးခန်း စီမံခန့်ခွဲမှု">Clinic management</h3>
+                            <p data-my="ဆေးခန်းအဖွဲ့က လူနာများနှင့် ကုသမှု ပက်ကေ့ခ်ျများကို စီမံခန့်ခွဲနိုင်သည့် ကလောက်အခြေပြု စနစ်။">
+                                A cloud-based system for the clinic team to manage patients and treatment packages.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">03</span>
-                            <h3>Shared cloud</h3>
-                            <p>One cloud foundation behind the patient app and clinic system, keeping both sides on
+                            <h3 data-my="မျှဝေ ကလောက်">Shared cloud</h3>
+                            <p data-my="လူနာအက်ပ်နှင့် ဆေးခန်းစနစ် နှစ်ခုစလုံး၏ နောက်ကွယ်တွင် ကလောက်အခြေခံတစ်ခုတည်းဖြင့် နှစ်ဖက်စလုံး တူညီသော အချက်အလက်ကို အသုံးပြုနိုင်စေသည်။">
+                                One cloud foundation behind the patient app and clinic system, keeping both sides on
                                 the same data.</p>
                         </article>
                     </div>
@@ -181,14 +219,15 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>03</span>
-                    <h2>Project links</h2>
+                    <h2 data-my="ပရောဂျက် လင့်ခ်များ">Project links</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">See the clinic.</p>
-                    <p class="about-copy">Royal Mingalar Dental Clinic shares updates and clinic work on TikTok.</p>
+                    <p class="section-lead" data-my="ဆေးခန်းကို ကြည့်ရှုပါ။">See the clinic.</p>
+                    <p class="about-copy" data-my="Royal Mingalar Dental Clinic သည် အပ်ဒိတ်များနှင့် ဆေးခန်း လုပ်ငန်းခွင်များကို TikTok တွင် မျှဝေထားသည်။">
+                        Royal Mingalar Dental Clinic shares updates and clinic work on TikTok.</p>
                     <div class="case-actions">
                         <a href="https://www.tiktok.com/@tawwinmingalardental7099" class="btn" target="_blank"
-                            rel="noopener noreferrer">View clinic on TikTok <span class="arrow-ne" aria-hidden="true"></span></a>
+                            rel="noopener noreferrer" data-my="ဆေးခန်းကို TikTok တွင် ကြည့်ရန် <span class='arrow-ne' aria-hidden='true'></span>">View clinic on TikTok <span class="arrow-ne" aria-hidden="true"></span></a>
                     </div>
                     <!-- Add more project notes, app screenshots, or outcomes here. -->
                 </div>
@@ -196,15 +235,15 @@
         </section>
 
         <!-- Project pager -->
-        <nav class="case-pager" aria-label="Project navigation">
+        <nav class="case-pager" aria-label="Project navigation" data-my-aria-label="ပရောဂျက် လမ်းညွှန်">
             <div class="container">
                 <a href="pos-gateway.html">
-                    <span>Previous project</span>
-                    <strong>← POS Gateway</strong>
+                    <span data-my="ယခင် ပရောဂျက်">Previous project</span>
+                    <strong data-my="← POS Gateway">← POS Gateway</strong>
                 </a>
                 <a href="work.html">
-                    <span>Project index</span>
-                    <strong>All work →</strong>
+                    <span data-my="ပရောဂျက် စာရင်း">Project index</span>
+                    <strong data-my="လက်ရာအားလုံး →">All work →</strong>
                 </a>
             </div>
         </nav>
@@ -213,10 +252,11 @@
         <section class="cta-band">
             <div class="container">
                 <div>
-                    <h2>Have a project in mind?</h2>
-                    <p>I build web products, mobile apps, and the systems behind them.</p>
+                    <h2 data-my="ပရောဂျက်တစ်ခုအတွက် စိတ်ကူးရှိပါသလား။">Have a project in mind?</h2>
+                    <p data-my="ဝဘ်ထုတ်ကုန်များ၊ မိုဘိုင်းအက်ပ်များနှင့် ၎င်းတို့၏ နောက်ကွယ်မှ စနစ်များကို ကျွန်ုပ် ဖန်တီးပါသည်။">I build web products, mobile apps, and the systems behind them.</p>
                 </div>
-                <a href="index.html#contact" class="btn btn--light">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
+                <a href="index.html#contact" class="btn btn--light"
+                    data-my="ဆက်သွယ်ရန် <span class='arrow-ne' aria-hidden='true'></span>">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
             </div>
         </section>
     </main>
@@ -224,11 +264,12 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Saipyaekoko fudoo</p>
-            <p>Mandalay, Myanmar · UTC+6:30</p>
+            <p data-my="မန္တလေး၊ မြန်မာ · UTC+6:30">Mandalay, Myanmar · UTC+6:30</p>
         </div>
     </footer>
 
-    <script src="js/main.js?v=20261115-r8"></script>
+    <script src="js/i18n.js?v=20261226-r1"></script>
+    <script src="js/main.js?v=20261226-r9"></script>
 </body>
 
 </html>

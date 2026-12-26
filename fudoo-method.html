@@ -5,11 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="The Fudoo Method is a social video delivery workflow: master at full quality, encode cleanly, upload from desktop, and keep the quality settings on.">
+        content="The Fudoo Method is a social video delivery workflow: master at full quality, encode cleanly, upload from desktop, and keep the quality settings on."
+        data-my="Fudoo Method သည် ဆိုရှယ်ဗီဒီယို ပေးပို့ခြင်း လုပ်ငန်းစဉ်ဖြစ်သည် — အရည်အသွေးအပြည့်ဖြင့် master ပြုလုပ်ခြင်း၊ သန့်ရှင်းစွာ encode လုပ်ခြင်း၊ ကွန်ပျူတာမှ upload တင်ခြင်းနှင့် အရည်အသွေး ဆက်တင်များကို ဆက်လက်ဖွင့်ထားခြင်း။">
     <meta name="author" content="Saipyaekoko fudoo">
     <meta name="theme-color" content="#f3f0e9">
     <meta name="color-scheme" content="light">
     <link rel="canonical" href="https://fudoo.xyz/fudoo-method.html">
+
+    <!-- Language boot — avoid an English flash when Burmese is remembered -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('fudoo-lang') === 'my') document.documentElement.classList.add('lang-booting');
+            } catch (e) {}
+            setTimeout(function () { document.documentElement.classList.remove('lang-booting'); }, 1200);
+        })();
+    </script>
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
@@ -18,27 +29,31 @@
     <!-- Open Graph -->
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://fudoo.xyz/fudoo-method.html">
-    <meta property="og:title" content="The Fudoo Method — Sharper Social Video | Saipyaekoko fudoo">
+    <meta property="og:title" content="The Fudoo Method — Sharper Social Video | Saipyaekoko fudoo"
+        data-my="The Fudoo Method — ပိုမိုထက်မြက်သော ဆိုရှယ်ဗီဒီယို | Saipyaekoko fudoo">
     <meta property="og:description"
-        content="A delivery workflow for social video: master at full quality, encode cleanly, upload from desktop, and keep the settings that protect detail.">
+        content="A delivery workflow for social video: master at full quality, encode cleanly, upload from desktop, and keep the settings that protect detail."
+        data-my="ဆိုရှယ်ဗီဒီယိုအတွက် ပေးပို့ခြင်း လုပ်ငန်းစဉ် — အရည်အသွေးအပြည့်ဖြင့် master ပြုလုပ်ခြင်း၊ သန့်ရှင်းစွာ encode လုပ်ခြင်း၊ ကွန်ပျူတာမှ upload တင်ခြင်းနှင့် အသေးစိတ်အချက်အလက်များကို ထိန်းသိမ်းပေးသော ဆက်တင်များကို ဆက်လက်ဖွင့်ထားခြင်း။">
     <meta property="og:site_name" content="fudoo.xyz">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="The Fudoo Method — Sharper Social Video">
+    <meta name="twitter:title" content="The Fudoo Method — Sharper Social Video"
+        data-my="The Fudoo Method — ပိုမိုထက်မြက်သော ဆိုရှယ်ဗီဒီယို">
     <meta name="twitter:description"
-        content="A delivery workflow for social video: master at full quality, encode cleanly, upload from desktop, and keep the settings that protect detail.">
+        content="A delivery workflow for social video: master at full quality, encode cleanly, upload from desktop, and keep the settings that protect detail."
+        data-my="ဆိုရှယ်ဗီဒီယိုအတွက် ပေးပို့ခြင်း လုပ်ငန်းစဉ် — အရည်အသွေးအပြည့်ဖြင့် master ပြုလုပ်ခြင်း၊ သန့်ရှင်းစွာ encode လုပ်ခြင်း၊ ကွန်ပျူတာမှ upload တင်ခြင်းနှင့် အသေးစိတ်အချက်အလက်များကို ထိန်းသိမ်းပေးသော ဆက်တင်များကို ဆက်လက်ဖွင့်ထားခြင်း။">
 
-    <title>The Fudoo Method — Sharper Social Video | Saipyaekoko fudoo</title>
+    <title data-my="The Fudoo Method — ပိုမိုထက်မြက်သော ဆိုရှယ်ဗီဒီယို | Saipyaekoko fudoo">The Fudoo Method — Sharper Social Video | Saipyaekoko fudoo</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r22">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r23">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -89,19 +104,27 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-my="အကြောင်းအရာသို့ ကျော်သွားရန်">Skip to content</a>
 
     <!-- Navigation -->
     <nav class="site-nav">
         <div class="container nav-inner">
             <a href="index.html" class="logo">fudoo<span>.</span>xyz</a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#practice">Practice</a></li>
-                <li><a href="work.html">Work</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html#about" data-my="မိတ်ဆက်">About</a></li>
+                    <li><a href="index.html#practice" data-my="လုပ်ငန်းနယ်ပယ်">Practice</a></li>
+                    <li><a href="work.html" data-my="လက်ရာများ">Work</a></li>
+                    <li><a href="index.html#contact" data-my="ဆက်သွယ်ရန်">Contact</a></li>
+                </ul>
+                <button class="lang-toggle" type="button" aria-label="Switch to Burmese"
+                    data-my-aria-label="အင်္ဂလိပ်သို့ ပြောင်းရန်">
+                    <span class="lang-opt" data-lang="en">EN</span>
+                    <span class="lang-sep" aria-hidden="true">/</span>
+                    <span class="lang-opt" data-lang="my" lang="my">မြန်မာ</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </nav>
 
@@ -109,51 +132,54 @@
         <!-- Page header -->
         <header class="page-header case-header">
             <div class="container">
-                <a href="index.html#practice" class="page-back"><span aria-hidden="true">←</span> Practice</a>
-                <p class="eyebrow">Practice — Video delivery</p>
+                <a href="index.html#practice" class="page-back"
+                    data-my="<span aria-hidden='true'>←</span> လုပ်ငန်းနယ်ပယ်"><span aria-hidden="true">←</span> Practice</a>
+                <p class="eyebrow" data-my="လုပ်ငန်းနယ်ပယ် — ဗီဒီယို ပေးပို့ခြင်း">Practice — Video delivery</p>
                 <h1 class="page-title case-title">The Fudoo Method</h1>
-                <p class="page-lede">A delivery workflow for social video. Master at full quality, encode cleanly,
+                <p class="page-lede"
+                    data-my="ဆိုရှယ်ဗီဒီယိုအတွက် ပေးပို့ခြင်း လုပ်ငန်းစဉ်။ အရည်အသွေးအပြည့်ဖြင့် master ပြုလုပ်ပြီး သန့်ရှင်းစွာ encode လုပ်ကာ ကွန်ပျူတာမှ upload တင်ပါ၊ အသေးစိတ်အချက်အလက်များကို ထိန်းသိမ်းပေးသော ဆက်တင်များကိုလည်း ဆက်လက်ဖွင့်ထားပါ။ ရည်မှန်းချက်က ရိုးရှင်းသည် — သင်တည်းဖြတ်ခဲ့သည့်အတိုင်း ထုတ်ဝေခံရမည်။">
+                    A delivery workflow for social video. Master at full quality, encode cleanly,
                     upload from desktop, and keep the settings that protect detail. The goal is simple: what you
                     edited is what gets published.</p>
 
-                <dl class="case-meta" aria-label="Method details">
+                <dl class="case-meta" aria-label="Method details" data-my-aria-label="နည်းလမ်း အချက်အလက်များ">
                     <div>
-                        <dt>Focus</dt>
-                        <dd>Social video</dd>
+                        <dt data-my="အာရုံစိုက်မှု">Focus</dt>
+                        <dd data-my="ဆိုရှယ်ဗီဒီယို">Social video</dd>
                     </div>
                     <div>
-                        <dt>Master</dt>
+                        <dt data-my="မာစတာ">Master</dt>
                         <dd>1080p / 60fps</dd>
                     </div>
                     <div>
-                        <dt>Pipeline</dt>
-                        <dd>Desktop-first</dd>
+                        <dt data-my="လုပ်ငန်းစဉ်">Pipeline</dt>
+                        <dd data-my="ကွန်ပျူတာကို အဓိကထား">Desktop-first</dd>
                     </div>
                     <div>
-                        <dt>Status</dt>
-                        <dd>In practice</dd>
+                        <dt data-my="အခြေအနေ">Status</dt>
+                        <dd data-my="လက်တွေ့ အသုံးပြုနေသည်">In practice</dd>
                     </div>
                 </dl>
             </div>
         </header>
 
         <!-- Method statement -->
-        <section class="case-hero" aria-label="Method summary">
+        <section class="case-hero" aria-label="Method summary" data-my-aria-label="နည်းလမ်း အနှစ်ချုပ်">
             <div class="container">
                 <div class="method-hero">
                     <picture class="method-mark-wrap">
                         <source srcset="assets/fudoo-method-logo.webp" type="image/webp">
                         <img class="method-mark" src="assets/fudoo-method-logo.png" alt="Fudoo Method logo"
-                            width="128" height="128" decoding="async">
+                            data-my-alt="Fudoo Method လိုဂို" width="128" height="128" decoding="async">
                     </picture>
                     <p class="method-hero-kicker">Master → Encode → Upload → Verify</p>
-                    <p class="method-hero-line">Make it sharp.<br>Keep it sharp.</p>
+                    <p class="method-hero-line" data-my="ထက်မြက်အောင် ဖန်တီးပါ။<br>ထက်မြက်မှုကို ထိန်းထားပါ။">Make it sharp.<br>Keep it sharp.</p>
                     <div class="method-hero-foot">
-                        <span>01 Master</span>
-                        <span>02 Encode</span>
-                        <span>03 Upload</span>
-                        <span>04 Settings</span>
-                        <span>05 Verify</span>
+                        <span data-my="01 မာစတာ">01 Master</span>
+                        <span data-my="02 အန်ကုဒ်">02 Encode</span>
+                        <span data-my="03 အပ်လုဒ်">03 Upload</span>
+                        <span data-my="04 ဆက်တင်">04 Settings</span>
+                        <span data-my="05 စစ်ဆေးခြင်း">05 Verify</span>
                     </div>
                 </div>
             </div>
@@ -164,14 +190,19 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>01</span>
-                    <h2>The problem</h2>
+                    <h2 data-my="ပြဿနာ">The problem</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">Every upload is re-encoded. Most of the loss is avoidable.</p>
-                    <p class="about-copy">Platforms compress video to save bandwidth. Fine texture, fast motion, and
+                    <p class="section-lead" data-my="upload တင်တိုင်း ပြန်လည် encode လုပ်ခံရသည်။ ဆုံးရှုံးမှု အများစုကို ရှောင်လွှဲနိုင်သည်။">
+                        Every upload is re-encoded. Most of the loss is avoidable.</p>
+                    <p class="about-copy"
+                        data-my="ပလက်ဖောင်းများသည် အင်တာနက်အသုံးပြုမှု သက်သာစေရန် ဗီဒီယိုများကို ဖိသိပ်ကြသည်။ သေးငယ်သော အသေးစိတ်အချက်အလက်များ၊ လျင်မြန်သော လှုပ်ရှားမှုများနှင့် စာလုံးအသေးများသည် အများအားဖြင့် ပထမဆုံး ပျောက်ကွယ်သွားတတ်သည် — timeline ပေါ်တွင် ရှင်းလင်းနေသော ဖိုင်သည် feed ပေါ်တွင် ဝါးလွသွားတတ်သည်။">
+                        Platforms compress video to save bandwidth. Fine texture, fast motion, and
                         small type are usually the first things to go — the file looks clean on the timeline and soft
                         in the feed.</p>
-                    <p class="about-copy">The Fudoo Method treats the upload as part of the edit. It controls the file
+                    <p class="about-copy"
+                        data-my="Fudoo Method သည် upload တင်ခြင်းကို တည်းဖြတ်ခြင်း၏ အစိတ်အပိုင်းတစ်ခုအဖြစ် သတ်မှတ်သည်။ ထုတ်ဝေပြီးမှ ရလဒ်ကို ပြင်ဆင်မည့်အစား ဖိုင်နှင့် ပလက်ဖောင်းသို့ ရောက်သည့် လမ်းကြောင်းကို ကြိုတင်ထိန်းချုပ်သည်။">
+                        The Fudoo Method treats the upload as part of the edit. It controls the file
                         and the route it takes into the platform, instead of fixing the result after posting.</p>
                 </div>
             </div>
@@ -182,40 +213,45 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>02</span>
-                    <h2>The method</h2>
+                    <h2 data-my="နည်းလမ်း">The method</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">Five steps, applied before anything is published.</p>
+                    <p class="section-lead" data-my="ဘာမှ မထုတ်ဝေမီ အသုံးပြုရမည့် အဆင့်ငါးဆင့်။">Five steps, applied before anything is published.</p>
                     <div class="practice-list">
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">01</span>
-                            <h3>Master at full quality</h3>
-                            <p>Edit and export at 1080p or above. Use 60fps when the source supports it. Do not upscale
+                            <h3 data-my="အရည်အသွေးအပြည့်ဖြင့် မာစတာ ပြုလုပ်ပါ">Master at full quality</h3>
+                            <p data-my="1080p သို့မဟုတ် ထို့ထက်မြင့်သော ရုပ်ထွက်ဖြင့် တည်းဖြတ်ပြီး export လုပ်ပါ။ မူရင်းဖိုင်က ပံ့ပိုးပါက 60fps ကို အသုံးပြုပါ။ ဝါးနေသော ဖိုင်ကို အဆုံးတွင် ချဲ့မမြှင့်ဘဲ ထိန်းသိမ်းနိုင်သော အသေးစိတ်အချက်အလက်များဖြင့် စတင်ပါ။">
+                                Edit and export at 1080p or above. Use 60fps when the source supports it. Do not upscale
                                 a soft file at the end; start with detail you can keep.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">02</span>
-                            <h3>Encode with intent</h3>
-                            <p>Set a high bitrate and a constant frame rate. An editor or FFmpeg can do it — the point
+                            <h3 data-my="ရည်ရွယ်ချက်ရှိရှိ encode လုပ်ပါ">Encode with intent</h3>
+                            <p data-my="bitrate မြင့်မြင့်နှင့် ပုံသေ frame rate ကို သတ်မှတ်ပါ။ ဗီဒီယိုတည်းဖြတ်သည့် ဆော့ဖ်ဝဲ သို့မဟုတ် FFmpeg ဖြင့် လုပ်နိုင်သည် — အရေးကြီးသည်မှာ မူလဆက်တင်အတိုင်း မထားဘဲ ကိုယ်တိုင် ရွေးချယ်သတ်မှတ်ခြင်း ဖြစ်သည်။ export နှင့် upload ကြားတွင် နောက်ထပ် encode တစ်ကြိမ် ထပ်မလုပ်ပါနှင့်။">
+                                Set a high bitrate and a constant frame rate. An editor or FFmpeg can do it — the point
                                 is to choose the settings instead of accepting the default. Avoid a second re-encode
                                 between the export and the upload.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">03</span>
-                            <h3>Upload from desktop</h3>
-                            <p>Post through a desktop browser instead of the mobile app. It keeps the file out of the
+                            <h3 data-my="ကွန်ပျူတာမှ upload တင်ပါ">Upload from desktop</h3>
+                            <p data-my="မိုဘိုင်းအက်ပ်အစား ကွန်ပျူတာ ဘရောက်ဇာမှတစ်ဆင့် post တင်ပါ။ ဖိုင်သည် ဖုန်း၏ နောက်ခံ လုပ်ဆောင်မှုများထဲ ရောက်မသွားဘဲ upload ကို သင်ကိုယ်တိုင် ထိန်းချုပ်နိုင်မည်။">
+                                Post through a desktop browser instead of the mobile app. It keeps the file out of the
                                 phone’s background processing and gives you control over the upload.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">04</span>
-                            <h3>Keep quality settings on</h3>
-                            <p>Choose the highest upload quality available and turn off data-saver modes before
+                            <h3 data-my="အရည်အသွေး ဆက်တင်များကို ဖွင့်ထားပါ">Keep quality settings on</h3>
+                            <p data-my="ရနိုင်သမျှ အမြင့်ဆုံး upload အရည်အသွေးကို ရွေးချယ်ပြီး post မတင်မီ data-saver mode များကို ပိတ်ထားပါ။ အင်တာနက် မြန်ခြင်းသည် အရည်အသွေး ဆက်တင်တစ်ခု မဟုတ်ပါ။">
+                                Choose the highest upload quality available and turn off data-saver modes before
                                 posting. A fast connection is not a quality setting.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">05</span>
-                            <h3>Check the published file</h3>
-                            <p>Watch the post, not the master. Look for banding, soft motion, and broken type. If it
+                            <h3 data-my="ထုတ်ဝေပြီးသော ဖိုင်ကို စစ်ဆေးပါ">Check the published file</h3>
+                            <p data-my="မာစတာဖိုင်ကို မဟုတ်ဘဲ post တင်ပြီးသော ဗီဒီယိုကို ကြည့်ပါ။ အရောင်အဆင်း ကွဲလွဲမှု၊ လှုပ်ရှားမှု ဝါးနေခြင်းနှင့် စာလုံးများ ပျက်စီးနေခြင်း ရှိမရှိ စစ်ဆေးပါ။ မကောင်းပါက export ဆက်တင်ကို ပြောင်းပြီး ပြန်တင်ပါ — ပြောင်းလဲရမည့်အရာမှာ လုပ်ငန်းစဉ်ဖြစ်သည်။">
+                                Watch the post, not the master. Look for banding, soft motion, and broken type. If it
                                 fails, change the export and upload again — the pipeline is the variable.</p>
                         </article>
                     </div>
@@ -228,24 +264,27 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>03</span>
-                    <h2>Where it fits</h2>
+                    <h2 data-my="အသုံးပြုနိုင်သည့် နေရာများ">Where it fits</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">For work where the picture is the product.</p>
+                    <p class="section-lead" data-my="ရုပ်ပုံသည် ကုန်ပစ္စည်းဖြစ်နေသော အလုပ်များအတွက်။">For work where the picture is the product.</p>
                     <div class="method-use">
                         <div>
-                            <h3>Brand content</h3>
-                            <p>Launch films, product drops, and campaign edits that need to look as sharp in the feed
+                            <h3 data-my="ဘရန်ဒ် အကြောင်းအရာများ">Brand content</h3>
+                            <p data-my="feed ပေါ်တွင်လည်း presentation ပေါ်ရှိသလောက် ထက်မြက်နေရမည့် မိတ်ဆက်ဗီဒီယိုများ၊ ထုတ်ကုန် မိတ်ဆက်ပွဲများနှင့် ကမ်ပိန်း တည်းဖြတ်မှုများ။">
+                                Launch films, product drops, and campaign edits that need to look as sharp in the feed
                                 as they do in the deck.</p>
                         </div>
                         <div>
-                            <h3>Client social</h3>
-                            <p>Ongoing reels and shorts, delivered with a consistent quality bar instead of one-off
+                            <h3 data-my="ဖောက်သည်၏ ဆိုရှယ်မီဒီယာ">Client social</h3>
+                            <p data-my="တစ်ကြိမ်တည်း ပြင်ဆင်မှုများအစား တစ်သမတ်တည်း အရည်အသွေးစံဖြင့် ပေးပို့သော ဆက်တိုက် reels နှင့် shorts များ။">
+                                Ongoing reels and shorts, delivered with a consistent quality bar instead of one-off
                                 fixes.</p>
                         </div>
                         <div>
-                            <h3>Product demos</h3>
-                            <p>Screen recordings and UI walkthroughs where small type and motion have to stay readable
+                            <h3 data-my="ထုတ်ကုန် သရုပ်ပြများ">Product demos</h3>
+                            <p data-my="ဖိသိပ်ပြီးနောက်တွင်လည်း စာလုံးအသေးများနှင့် လှုပ်ရှားမှုများ ဖတ်ရှုနိုင်နေရမည့် မျက်နှာပြင် မှတ်တမ်းတင်မှုများနှင့် UI လမ်းညွှန်ပြမှုများ။">
+                                Screen recordings and UI walkthroughs where small type and motion have to stay readable
                                 after compression.</p>
                         </div>
                     </div>
@@ -258,15 +297,15 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>04</span>
-                    <h2>Notes</h2>
+                    <h2 data-my="မှတ်ချက်များ">Notes</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">A workflow, not a guarantee.</p>
+                    <p class="section-lead" data-my="လုပ်ငန်းစဉ်တစ်ခုသာ — အာမခံချက် မဟုတ်ပါ။">A workflow, not a guarantee.</p>
                     <div class="method-note">
-                        <p><strong>Platforms change their pipelines.</strong> Every upload is re-encoded, and the
+                        <p data-my="<strong>ပလက်ဖောင်းများသည် ၎င်းတို့၏ လုပ်ငန်းစဉ်များကို ပြောင်းလဲတတ်သည်။</strong> upload တင်သမျှ ပြန်လည် encode လုပ်ခံရပြီး ယင်းနောက်ကွယ်မှ ဆက်တင်များကို လူသိရှင်ကြား မထုတ်ဖော်ထားပါ။ ဤနည်းလမ်းသည် ရှောင်လွှဲနိုင်သော ဆုံးရှုံးမှုကို လျှော့ချပေးသည်၊ bit တစ်ခုချင်းစီ မပျက်မကွက် ရမည်ဟု အာမမခံပါ။"><strong>Platforms change their pipelines.</strong> Every upload is re-encoded, and the
                             settings behind it are not public. The method reduces avoidable loss; it does not promise a
                             bit-for-bit result.</p>
-                        <p><strong>Test before you promise.</strong> Some creators go further with container and
+                        <p data-my="<strong>အာမမခံမီ စမ်းသပ်ပါ။</strong> အချို့ ဖန်တီးရှင်များသည် container နှင့် metadata ပြုပြင်မှုများအထိ ပိုမိုလေ့လာကြသည်။ ကျွန်ုပ်သည် ယင်းတို့ကို စမ်းသပ်ဆဲအဆင့်အဖြစ်သာ သတ်မှတ်ပြီး ဖောက်သည်အလုပ်တွင် မသုံးမီ ပလက်ဖောင်းတစ်ခုစီ၏ စည်းမျဉ်းများနှင့် တိုက်ဆိုင်စစ်ဆေးပါသည်။"><strong>Test before you promise.</strong> Some creators go further with container and
                             metadata adjustments. I treat those as experimental and check them against each platform’s
                             rules before using them on client work.</p>
                     </div>
@@ -275,15 +314,15 @@
         </section>
 
         <!-- Pager -->
-        <nav class="case-pager" aria-label="Page navigation">
+        <nav class="case-pager" aria-label="Page navigation" data-my-aria-label="စာမျက်နှာ လမ်းညွှန်">
             <div class="container">
                 <a href="index.html#practice">
-                    <span>Practice</span>
-                    <strong>← Back to practice</strong>
+                    <span data-my="လုပ်ငန်းနယ်ပယ်">Practice</span>
+                    <strong data-my="← လုပ်ငန်းနယ်ပယ်သို့ ပြန်ရန်">← Back to practice</strong>
                 </a>
                 <a href="work.html">
-                    <span>Selected work</span>
-                    <strong>See selected work →</strong>
+                    <span data-my="ရွေးချယ်ထားသော လက်ရာများ">Selected work</span>
+                    <strong data-my="ရွေးချယ်ထားသော လက်ရာများ ကြည့်ရန် →">See selected work →</strong>
                 </a>
             </div>
         </nav>
@@ -292,12 +331,13 @@
         <section class="cta-band">
             <div class="container">
                 <div>
-                    <h2>Need a sharper launch?</h2>
-                    <p>Websites, apps, and video delivery — one system from build to publish.</p>
+                    <h2 data-my="ပိုထက်မြက်သော မိတ်ဆက်ပွဲ လိုအပ်ပါသလား။">Need a sharper launch?</h2>
+                    <p data-my="ဝဘ်ဆိုဒ်များ၊ အက်ပ်များနှင့် ဗီဒီယို ပေးပို့ခြင်း — ဖန်တီးခြင်းမှ ထုတ်ဝေခြင်းအထိ စနစ်တစ်ခုတည်း။">Websites, apps, and video delivery — one system from build to publish.</p>
                     <a class="cta-channel" href="https://t.me/fudoomethod" target="_blank"
-                        rel="noopener noreferrer">Follow the Telegram channel <span class="arrow-ne" aria-hidden="true"></span></a>
+                        rel="noopener noreferrer" data-my="Telegram ချန်နယ်ကို လိုက်ပါ <span class='arrow-ne' aria-hidden='true'></span>">Follow the Telegram channel <span class="arrow-ne" aria-hidden="true"></span></a>
                 </div>
-                <a href="index.html#contact" class="btn btn--light">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
+                <a href="index.html#contact" class="btn btn--light"
+                    data-my="ဆက်သွယ်ရန် <span class='arrow-ne' aria-hidden='true'></span>">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
             </div>
         </section>
     </main>
@@ -305,11 +345,12 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Saipyaekoko fudoo</p>
-            <p>Mandalay, Myanmar · UTC+6:30</p>
+            <p data-my="မန္တလေး၊ မြန်မာ · UTC+6:30">Mandalay, Myanmar · UTC+6:30</p>
         </div>
     </footer>
 
-    <script src="js/main.js?v=20261115-r8"></script>
+    <script src="js/i18n.js?v=20261226-r1"></script>
+    <script src="js/main.js?v=20261226-r9"></script>
 </body>
 
 </html>

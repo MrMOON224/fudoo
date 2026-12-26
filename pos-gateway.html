@@ -5,11 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="POS Gateway — the routing layer behind a multi-shop POS platform. One login finds each user's shop, sends them to that shop's own database, and rolls out updates from one console. A case study by Saipyaekoko fudoo.">
+        content="POS Gateway — the routing layer behind a multi-shop POS platform. One login finds each user's shop, sends them to that shop's own database, and rolls out updates from one console. A case study by Saipyaekoko fudoo."
+        data-my="POS Gateway — ဆိုင်များစွာပါဝင်သော POS ပလက်ဖောင်း၏ နောက်ကွယ်မှ လမ်းကြောင်းပေးသည့် အလွှာ။ Login တစ်ကြိမ်တည်းဖြင့် အသုံးပြုသူတစ်ဦးစီ၏ ဆိုင်ကို ရှာဖွေပြီး ထိုဆိုင်၏ ကိုယ်ပိုင်ဒေတာဘေ့စ်သို့ ပို့ဆောင်ကာ console တစ်ခုတည်းမှ ဆိုင်အားလုံးသို့ အပ်ဒိတ်များ ဖြန့်ဝေပေးသည်။ Saipyaekoko fudoo ၏ လက်ရာမှတ်တမ်း။">
     <meta name="author" content="Saipyaekoko fudoo">
     <meta name="theme-color" content="#f3f0e9">
     <meta name="color-scheme" content="light">
     <link rel="canonical" href="https://fudoo.xyz/pos-gateway.html">
+
+    <!-- Language boot — avoid an English flash when Burmese is remembered -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('fudoo-lang') === 'my') document.documentElement.classList.add('lang-booting');
+            } catch (e) {}
+            setTimeout(function () { document.documentElement.classList.remove('lang-booting'); }, 1200);
+        })();
+    </script>
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
@@ -18,31 +29,36 @@
     <!-- Open Graph -->
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://fudoo.xyz/pos-gateway.html">
-    <meta property="og:title" content="POS Gateway — Case Study | Saipyaekoko fudoo">
+    <meta property="og:title" content="POS Gateway — Case Study | Saipyaekoko fudoo"
+        data-my="POS Gateway — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">
     <meta property="og:description"
-        content="One login, many shops. How POS Gateway routes each user to their own shop's database, keeps the email-to-shop map current, and ships updates to every shop.">
+        content="One login, many shops. How POS Gateway routes each user to their own shop's database, keeps the email-to-shop map current, and ships updates to every shop."
+        data-my="Login တစ်ကြိမ်၊ ဆိုင်များစွာ။ POS Gateway သည် အသုံးပြုသူတစ်ဦးစီကို ၎င်း၏ကိုယ်ပိုင်ဆိုင် ဒေတာဘေ့စ်သို့ မည်သို့ လမ်းကြောင်းပေးသည်၊ အီးမေးလ်-ဆိုင် မြေပုံကို မည်သို့ နောက်ဆုံးပေါ် ထိန်းသိမ်းသည်၊ ဆိုင်အားလုံးသို့ အပ်ဒိတ်များကို မည်သို့ ဖြန့်ဝေသည်ကို လေ့လာပါ။">
     <meta property="og:image" content="https://fudoo.xyz/assets/work/pos-gateway.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="POS Gateway routing diagram — one POS app, the gateway directory, and three separate shop projects">
+    <meta property="og:image:alt" content="POS Gateway routing diagram — one POS app, the gateway directory, and three separate shop projects"
+        data-my="POS Gateway လမ်းကြောင်းပေးပုံ — POS အက်ပ်တစ်ခု၊ gateway directory နှင့် သီးခြား ဆိုင် ပရောဂျက်သုံးခု">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="POS Gateway — Case Study | Saipyaekoko fudoo">
+    <meta name="twitter:title" content="POS Gateway — Case Study | Saipyaekoko fudoo"
+        data-my="POS Gateway — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">
     <meta name="twitter:description"
-        content="One login, many shops. How POS Gateway routes each user to their own shop's database, keeps the email-to-shop map current, and ships updates to every shop.">
+        content="One login, many shops. How POS Gateway routes each user to their own shop's database, keeps the email-to-shop map current, and ships updates to every shop."
+        data-my="Login တစ်ကြိမ်၊ ဆိုင်များစွာ။ POS Gateway သည် အသုံးပြုသူတစ်ဦးစီကို ၎င်း၏ကိုယ်ပိုင်ဆိုင် ဒေတာဘေ့စ်သို့ မည်သို့ လမ်းကြောင်းပေးသည်၊ အီးမေးလ်-ဆိုင် မြေပုံကို မည်သို့ နောက်ဆုံးပေါ် ထိန်းသိမ်းသည်၊ ဆိုင်အားလုံးသို့ အပ်ဒိတ်များကို မည်သို့ ဖြန့်ဝေသည်ကို လေ့လာပါ။">
     <meta name="twitter:image" content="https://fudoo.xyz/assets/work/pos-gateway.jpg">
 
-    <title>POS Gateway — Case Study | Saipyaekoko fudoo</title>
+    <title data-my="POS Gateway — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">POS Gateway — Case Study | Saipyaekoko fudoo</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r22">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r23">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -62,19 +78,27 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-my="အကြောင်းအရာသို့ ကျော်သွားရန်">Skip to content</a>
 
     <!-- Navigation -->
     <nav class="site-nav">
         <div class="container nav-inner">
             <a href="index.html" class="logo">fudoo<span>.</span>xyz</a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#practice">Practice</a></li>
-                <li><a href="work.html" aria-current="page">Work</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html#about" data-my="မိတ်ဆက်">About</a></li>
+                    <li><a href="index.html#practice" data-my="လုပ်ငန်းနယ်ပယ်">Practice</a></li>
+                    <li><a href="work.html" aria-current="page" data-my="လက်ရာများ">Work</a></li>
+                    <li><a href="index.html#contact" data-my="ဆက်သွယ်ရန်">Contact</a></li>
+                </ul>
+                <button class="lang-toggle" type="button" aria-label="Switch to Burmese"
+                    data-my-aria-label="အင်္ဂလိပ်သို့ ပြောင်းရန်">
+                    <span class="lang-opt" data-lang="en">EN</span>
+                    <span class="lang-sep" aria-hidden="true">/</span>
+                    <span class="lang-opt" data-lang="my" lang="my">မြန်မာ</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </nav>
 
@@ -82,66 +106,69 @@
         <!-- Case study header -->
         <header class="page-header case-header">
             <div class="container">
-                <a href="work.html" class="page-back"><span aria-hidden="true">←</span> All work</a>
-                <p class="eyebrow">Case study — Platform</p>
+                <a href="work.html" class="page-back"
+                    data-my="<span aria-hidden='true'>←</span> လက်ရာအားလုံး"><span aria-hidden="true">←</span> All work</a>
+                <p class="eyebrow" data-my="လက်ရာမှတ်တမ်း — ပလက်ဖောင်း">Case study — Platform</p>
                 <h1 class="page-title case-title">POS Gateway</h1>
-                <p class="page-lede">One login, many shops. The switchboard that finds each user's shop, routes them to
+                <p class="page-lede"
+                    data-my="Login တစ်ကြိမ်၊ ဆိုင်များစွာ။ အသုံးပြုသူတစ်ဦးစီ၏ ဆိုင်ကို ရှာဖွေပြီး ထိုဆိုင်၏ ကိုယ်ပိုင်ဒေတာဘေ့စ်သို့ လမ်းကြောင်းပေးကာ ပိုင်ရှင်အနေဖြင့် console တစ်ခုတည်းမှ ဆိုင်အားလုံးသို့ အပ်ဒိတ်များ ဖြန့်ဝေနိုင်စေသည့် ချိတ်ဆက်ထိန်းချုပ်သည့်စနစ်။">
+                    One login, many shops. The switchboard that finds each user's shop, routes them to
                     that shop's own database, and lets the owner ship updates to every shop from one console.</p>
 
-                <dl class="case-meta" aria-label="Project details">
+                <dl class="case-meta" aria-label="Project details" data-my-aria-label="ပရောဂျက် အချက်အလက်များ">
                     <div>
-                        <dt>Role</dt>
-                        <dd>Design &amp; build</dd>
+                        <dt data-my="တာဝန်">Role</dt>
+                        <dd data-my="ဒီဇိုင်းနှင့် ဖန်တီးခြင်း">Design &amp; build</dd>
                     </div>
                     <div>
-                        <dt>Platform</dt>
-                        <dd>Web · Supabase</dd>
+                        <dt data-my="ပလက်ဖောင်း">Platform</dt>
+                        <dd data-my="ဝဘ် · Supabase">Web · Supabase</dd>
                     </div>
                     <div>
-                        <dt>Scope</dt>
-                        <dd>Routing · Onboarding · Releases</dd>
+                        <dt data-my="နယ်ပယ်">Scope</dt>
+                        <dd data-my="လမ်းကြောင်းပေးခြင်း · အကောင့်ဖွင့်ခြင်း · ထုတ်ဝေမှုများ">Routing · Onboarding · Releases</dd>
                     </div>
                     <div>
-                        <dt>Status</dt>
-                        <dd>Internal platform</dd>
+                        <dt data-my="အခြေအနေ">Status</dt>
+                        <dd data-my="အတွင်းပိုင်း ပလက်ဖောင်း">Internal platform</dd>
                     </div>
                 </dl>
             </div>
         </header>
 
         <!-- Hero diagram -->
-        <section class="case-hero" aria-label="How login routing works">
+        <section class="case-hero" aria-label="How login routing works" data-my-aria-label="Login လမ်းကြောင်းပေးပုံ အလုပ်လုပ်ပုံ">
             <div class="container">
                 <figure class="case-figure">
                     <div class="gw-map">
                         <div class="gw-map-head">
-                            <p class="gw-map-tag">Login routing</p>
-                            <p class="gw-map-note">One directory at the door — every shop stays separate behind it.</p>
+                            <p class="gw-map-tag" data-my="Login လမ်းကြောင်းပေးခြင်း">Login routing</p>
+                            <p class="gw-map-note" data-my="တံခါးဝတွင် directory တစ်ခုတည်း — ၎င်း၏နောက်တွင် ဆိုင်တိုင်း သီးခြားစီ တည်ရှိသည်။">One directory at the door — every shop stays separate behind it.</p>
                         </div>
 
                         <div class="gw-map-flow">
                             <div class="gw-node gw-node--app">
-                                <p class="gw-node-kicker">One front end · every shop</p>
-                                <p class="gw-node-title">The POS app</p>
-                                <p class="gw-node-sub">One URL, one codebase. Shop details come from the registry —
+                                <p class="gw-node-kicker" data-my="Front end တစ်ခုတည်း · ဆိုင်တိုင်းအတွက်">One front end · every shop</p>
+                                <p class="gw-node-title" data-my="POS အက်ပ်">The POS app</p>
+                                <p class="gw-node-sub" data-my="URL တစ်ခု၊ codebase တစ်ခု။ ဆိုင်အချက်အလက်များကို registry မှ ရယူသည် — ဆိုင်နှင့်ပတ်သက်၍ မည်သည့်အရာမှ code ထဲတွင် ပုံသေမထားပါ။">One URL, one codebase. Shop details come from the registry —
                                     nothing about a shop is hardcoded.</p>
                             </div>
 
                             <div class="gw-link">
                                 <span class="gw-link-line" aria-hidden="true"></span>
-                                <span class="gw-link-label">“Which shop does this email belong to?”</span>
+                                <span class="gw-link-label" data-my="“ဒီအီးမေးလ်က ဘယ်ဆိုင်နဲ့ ဆိုင်သလဲ။”">“Which shop does this email belong to?”</span>
                             </div>
 
                             <div class="gw-node gw-node--gateway">
-                                <p class="gw-node-kicker">Registry · control plane</p>
+                                <p class="gw-node-kicker" data-my="Registry · control plane">Registry · control plane</p>
                                 <p class="gw-node-title">POS Gateway</p>
-                                <p class="gw-node-sub">Knows the shops and the email → shop map. No products, no sales,
+                                <p class="gw-node-sub" data-my="ဆိုင်များနှင့် အီးမေးလ် → ဆိုင် မြေပုံကို သိထားသည်။ ကုန်ပစ္စည်း၊ အရောင်းမှတ်တမ်း၊ ဖောက်သည်နှင့် စကားဝှက် မည်သည့်အရာမှ မရှိပါ။">Knows the shops and the email → shop map. No products, no sales,
                                     no customers, no passwords.</p>
                             </div>
 
                             <div class="gw-link">
                                 <span class="gw-link-line" aria-hidden="true"></span>
-                                <span class="gw-link-label">Returns that shop's project URL + public key</span>
+                                <span class="gw-link-label" data-my="ထိုဆိုင်၏ ပရောဂျက် URL + public key ကို ပြန်ပေးသည်">Returns that shop's project URL + public key</span>
                             </div>
 
                             <div class="gw-split" aria-hidden="true">
@@ -152,25 +179,25 @@
 
                             <div class="gw-shops">
                                 <div class="gw-shop">
-                                    <p class="gw-shop-name">Shop A</p>
-                                    <p class="gw-shop-meta">Own database, logins, files</p>
+                                    <p class="gw-shop-name" data-my="ဆိုင် A">Shop A</p>
+                                    <p class="gw-shop-meta" data-my="ကိုယ်ပိုင် ဒေတာဘေ့စ်၊ login များ၊ ဖိုင်များ">Own database, logins, files</p>
                                 </div>
                                 <div class="gw-shop">
-                                    <p class="gw-shop-name">Shop B</p>
-                                    <p class="gw-shop-meta">Own database, logins, files</p>
+                                    <p class="gw-shop-name" data-my="ဆိုင် B">Shop B</p>
+                                    <p class="gw-shop-meta" data-my="ကိုယ်ပိုင် ဒေတာဘေ့စ်၊ login များ၊ ဖိုင်များ">Own database, logins, files</p>
                                 </div>
                                 <div class="gw-shop">
-                                    <p class="gw-shop-name">Shop C</p>
-                                    <p class="gw-shop-meta">Own database, logins, files</p>
+                                    <p class="gw-shop-name" data-my="ဆိုင် C">Shop C</p>
+                                    <p class="gw-shop-meta" data-my="ကိုယ်ပိုင် ဒေတာဘေ့စ်၊ login များ၊ ဖိုင်များ">Own database, logins, files</p>
                                 </div>
                             </div>
                         </div>
 
-                        <p class="gw-map-foot"><strong>Then the app takes over:</strong> it rebuilds its connection to
+                        <p class="gw-map-foot" data-my="<strong>ထို့နောက် အက်ပ်က ဆက်လက်ဆောင်ရွက်သည် —</strong> ထိုဆိုင်အတွက် ချိတ်ဆက်မှုကို အသစ်ပြန်လည်တည်ဆောက်ပြီး ထိုတွင် ဝင်ရောက်သည်။ ထိုအချိန်မှစ၍ တောင်းဆိုမှုတိုင်းသည် ဆိုင်၏ ကိုယ်ပိုင်ပရောဂျက်သို့ တိုက်ရိုက် ရောက်သွားသည် — gateway သည် စကားဝှက်ကို မည်သည့်အခါမျှ မမြင်ရပါ။"><strong>Then the app takes over:</strong> it rebuilds its connection to
                             that shop and signs in there. Every request from then on goes straight to the shop's own
                             project — the gateway never sees the password.</p>
                     </div>
-                    <figcaption class="case-caption">The gateway is asked once, before sign-in. After that, traffic goes
+                    <figcaption class="case-caption" data-my="Gateway ကို sign-in မလုပ်မီ တစ်ကြိမ်သာ မေးသည်။ ထိုနောက်ပိုင်း လမ်းကြောင်းအားလုံးသည် ရွေးချယ်ထားသော ဆိုင်၏ ကိုယ်ပိုင်ပရောဂျက်သို့ တိုက်ရိုက် ရောက်သွားသည်။">The gateway is asked once, before sign-in. After that, traffic goes
                         directly to the chosen shop's own project.</figcaption>
                 </figure>
             </div>
@@ -181,24 +208,24 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>01</span>
-                    <h2>Overview</h2>
+                    <h2 data-my="ခြုံငုံသုံးသပ်ချက်">Overview</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">A switchboard, not a second database.</p>
-                    <p class="about-copy">Every shop on the platform opens the same front end — one URL, one codebase.
+                    <p class="section-lead" data-my="ဒုတိယ ဒေတာဘေ့စ် မဟုတ်ဘဲ ချိတ်ဆက်ထိန်းချုပ်သည့် စနစ်။">A switchboard, not a second database.</p>
+                    <p class="about-copy" data-my="ပလက်ဖောင်းပေါ်ရှိ ဆိုင်တိုင်းသည် တူညီသော front end ကို ဖွင့်ကြသည် — URL တစ်ခု၊ codebase တစ်ခု။ ၎င်း၏နောက်တွင် ဆိုင်တိုင်းသည် ကိုယ်ပိုင်ပရောဂျက်ကို သီးခြားစီ ထိန်းသိမ်းထားသည် — ကိုယ်ပိုင်ဒေတာဘေ့စ်၊ login များ၊ ဖိုင်များနှင့် အသုံးပြုသူများ။ မည်သည့်အရာမှ ပေါင်းစပ်ထားခြင်း မရှိပါ။">Every shop on the platform opens the same front end — one URL, one codebase.
                         Behind it, each shop keeps its own separate project: its own database, logins, files, and users.
                         Nothing is merged.</p>
-                    <p class="about-copy">POS Gateway is the directory at the door. It knows which shops exist and which
+                    <p class="about-copy" data-my="POS Gateway သည် တံခါးဝရှိ directory ဖြစ်သည်။ မည်သည့်ဆိုင်များ ရှိသည်နှင့် မည်သည့်အသုံးပြုသူက မည်သည့်ဆိုင်နှင့် သက်ဆိုင်သည်ကို သိထားသည်။ ကုန်ပစ္စည်း၊ အရောင်းမှတ်တမ်း၊ ဖောက်သည်နှင့် စကားဝှက် မည်သည့်အရာမှ မပါဝင်ပါ။">POS Gateway is the directory at the door. It knows which shops exist and which
                         user belongs to which shop. It holds no products, no sales, no customers, and no passwords.</p>
-                    <p class="about-copy">At login it answers a single question — “where does this email belong?” — and
+                    <p class="about-copy" data-my="Login ဝင်ချိန်တွင် မေးခွန်းတစ်ခုတည်းကိုသာ ဖြေသည် — “ဒီအီးမေးလ်က ဘယ်ဆိုင်နဲ့ ဆိုင်သလဲ။” — ကျန်သည်များကို အက်ပ်က ဆောင်ရွက်သည် — ထိုဆိုင်၏ ကိုယ်ပိုင်ပရောဂျက်သို့ ချိတ်ဆက်မှုကို အသစ်ပြန်လည်တည်ဆောက်ပြီး ထိုအချိန်မှစ၍ တောင်းဆိုမှုတိုင်းကို ထိုနေရာသို့ ပို့ဆောင်သည်။">At login it answers a single question — “where does this email belong?” — and
                         the app does the rest: it rebuilds its connection to that shop's own project and sends every
                         request there from then on.</p>
 
-                    <aside class="gw-mandate" aria-label="What the gateway does">
-                        <p class="gw-mandate-label">The gateway has two jobs</p>
+                    <aside class="gw-mandate" aria-label="What the gateway does" data-my-aria-label="Gateway လုပ်ဆောင်သည့်အရာများ">
+                        <p class="gw-mandate-label" data-my="Gateway တွင် တာဝန်နှစ်ရပ် ရှိသည်">The gateway has two jobs</p>
                         <div class="gw-mandate-grid">
-                            <p><span>01</span> Which shop does this user belong to?</p>
-                            <p><span>02</span> Which shops exist — and what version are they on?</p>
+                            <p data-my="<span>01</span> ဤအသုံးပြုသူသည် မည်သည့်ဆိုင်နှင့် သက်ဆိုင်သနည်း။"><span>01</span> Which shop does this user belong to?</p>
+                            <p data-my="<span>02</span> မည်သည့်ဆိုင်များ ရှိသနည်း — ၎င်းတို့သည် မည်သည့်ဗားရှင်း သုံးနေသနည်း။"><span>02</span> Which shops exist — and what version are they on?</p>
                         </div>
                     </aside>
                 </div>
@@ -210,25 +237,25 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>02</span>
-                    <h2>Traffic</h2>
+                    <h2 data-my="လမ်းကြောင်းသွားလာမှု">Traffic</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">Four flows move everything.</p>
+                    <p class="section-lead" data-my="လမ်းကြောင်းစီးဆင်းမှု လေးခုက အရာအားလုံးကို လှုပ်ရှားစေသည်။">Four flows move everything.</p>
 
                     <!-- Flow A -->
                     <article class="gw-flow">
                         <header class="gw-flow-head">
                             <span class="gw-flow-index">A</span>
-                            <h3>Login routing — the main flow</h3>
-                            <p class="gw-flow-tag">User → Gateway → Shop</p>
+                            <h3 data-my="Login လမ်းကြောင်းပေးခြင်း — အဓိက စီးဆင်းမှု">Login routing — the main flow</h3>
+                            <p class="gw-flow-tag" data-my="အသုံးပြုသူ → Gateway → ဆိုင်">User → Gateway → Shop</p>
                         </header>
 
                         <ol class="gw-steps">
                             <li>
                                 <span class="gw-step-no" aria-hidden="true">1</span>
                                 <div>
-                                    <h4>Boot: load the directory</h4>
-                                    <p>The app asks the gateway for the active shops and caches the list for six hours.
+                                    <h4 data-my="စတင်ခြင်း — directory ကို ဖွင့်တင်ခြင်း">Boot: load the directory</h4>
+                                    <p data-my="အက်ပ်သည် gateway မှ အသက်ဝင်နေသော ဆိုင်များကို တောင်းခံပြီး စာရင်းကို ခြောက်နာရီကြာ cache လုပ်ထားသည်။ ဆိုင်တိုင်းသည် တူညီသော front end နှင့် တူညီသော URL ကို အသုံးပြုသည် — ဆိုင်အလိုက် build သီးခြား မရှိပါ။">The app asks the gateway for the active shops and caches the list for six hours.
                                         Every shop uses the same front end and the same URL — there is no per-shop
                                         build.</p>
                                 </div>
@@ -236,8 +263,8 @@
                             <li>
                                 <span class="gw-step-no" aria-hidden="true">2</span>
                                 <div>
-                                    <h4>Find the shop from the email</h4>
-                                    <p>When a user types their email, the routing map
+                                    <h4 data-my="အီးမေးလ်မှ ဆိုင်ကို ရှာဖွေခြင်း">Find the shop from the email</h4>
+                                    <p data-my="အသုံးပြုသူက အီးမေးလ် ရိုက်ထည့်သောအခါ လမ်းကြောင်းပေးမြေပုံ (<code class='gw-code'>user_shops</code>) ကို gateway တွင် စစ်ဆေးပြီး ကိုက်ညီသောဆိုင်ကို ပြန်ပေးသည် — ၎င်း၏အမည်၊ ပရောဂျက် URL နှင့် public key။ အဖြေကို တစ်နာရီကြာ cache လုပ်ထားသည်။">When a user types their email, the routing map
                                         (<code class="gw-code">user_shops</code>) is checked against the gateway and
                                         returns the matching shop — its name, project URL, and public key. The answer is
                                         cached for an hour.</p>
@@ -246,8 +273,8 @@
                             <li>
                                 <span class="gw-step-no" aria-hidden="true">3</span>
                                 <div>
-                                    <h4>Rebuild the connection</h4>
-                                    <p>The app creates a fresh client for that shop, saves it as the active shop, and
+                                    <h4 data-my="ချိတ်ဆက်မှုကို အသစ်ပြန်တည်ဆောက်ခြင်း">Rebuild the connection</h4>
+                                    <p data-my="အက်ပ်သည် ထိုဆိုင်အတွက် client အသစ်တစ်ခု ဖန်တီးပြီး ၎င်းကို အသက်ဝင်သောဆိုင်အဖြစ် သိမ်းဆည်းကာ ယခင် session token ကို ရှင်းလင်းသည်။ ဤအချိန်မှစ၍ အက်ပ်သည် ထိုဆိုင်၏ ကိုယ်ပိုင်ပရောဂျက်သို့ ညွှန်ပြနေသည်။">The app creates a fresh client for that shop, saves it as the active shop, and
                                         clears the previous session token. From this point, the app is pointing at the
                                         shop's own project.</p>
                                 </div>
@@ -255,8 +282,8 @@
                             <li>
                                 <span class="gw-step-no" aria-hidden="true">4</span>
                                 <div>
-                                    <h4>Sign in at the shop</h4>
-                                    <p>Email and password go directly to that shop's own auth. If the email isn't in the
+                                    <h4 data-my="ဆိုင်တွင် ဝင်ရောက်ခြင်း">Sign in at the shop</h4>
+                                    <p data-my="အီးမေးလ်နှင့် စကားဝှက်သည် ထိုဆိုင်၏ ကိုယ်ပိုင် auth သို့ တိုက်ရိုက် ရောက်သွားသည်။ အီးမေးလ်သည် မြေပုံထဲတွင် မပါပါက အက်ပ်သည် login ကို ပိတ်ဆို့မည့်အစား လက်ရှိ အသက်ဝင်နေသောဆိုင်သို့ ပြန်လည်ရပ်တည်သည်။">Email and password go directly to that shop's own auth. If the email isn't in the
                                         map, the app falls back to the currently active shop instead of blocking the
                                         login.</p>
                                 </div>
@@ -264,15 +291,15 @@
                             <li>
                                 <span class="gw-step-no" aria-hidden="true">5</span>
                                 <div>
-                                    <h4>Work happens in the shop's own project</h4>
-                                    <p>Sales, reports, uploads, and live updates all talk to that shop's database and
+                                    <h4 data-my="အလုပ်များသည် ဆိုင်၏ ကိုယ်ပိုင်ပရောဂျက်တွင် ဆောင်ရွက်သည်">Work happens in the shop's own project</h4>
+                                    <p data-my="အရောင်းမှတ်တမ်း၊ အစီရင်ခံစာ၊ upload နှင့် တိုက်ရိုက် အပ်ဒိတ်များအားလုံးသည် ထိုဆိုင်၏ ဒေတာဘေ့စ်နှင့် storage ကိုသာ ဆက်သွယ်သည်။ စာမျက်နှာအသစ်တိုင်းသည် သိမ်းဆည်းထားသော အသက်ဝင်ဆိုင်မှ စတင်တင်ဆောင်သဖြင့် gateway သည် ဒေတာလမ်းကြောင်းတွင် ပါဝင်ခြင်း မရှိတော့ပါ။">Sales, reports, uploads, and live updates all talk to that shop's database and
                                         storage. Every new page boots from the saved active shop, so the gateway stays
                                         out of the data path.</p>
                                 </div>
                             </li>
                         </ol>
 
-                        <p class="gw-note"><strong>If the gateway can't be reached,</strong> the app shows a banner and
+                        <p class="gw-note" data-my="<strong>Gateway ကို ဆက်သွယ်၍ မရပါက</strong> အက်ပ်သည် banner ပြပြီး နောက်ဆုံး cache လုပ်ထားသော registry ဖြင့် ဆက်လက် အလုပ်လုပ်သည်။ ပထမဆုံး အကြိမ်ဝင်ရောက်ချိန်တွင် directory မရောက်မချင်း ယာယီ gateway config ဖြင့် စတင်တင်ဆောင်သည်။"><strong>If the gateway can't be reached,</strong> the app shows a banner and
                             keeps running on the last cached registry. A first-ever visit boots on a provisional
                             gateway config until the directory arrives.</p>
                     </article>
@@ -281,11 +308,11 @@
                     <article class="gw-flow">
                         <header class="gw-flow-head">
                             <span class="gw-flow-index">B</span>
-                            <h3>Keeping the map full</h3>
-                            <p class="gw-flow-tag">Shop → Gateway</p>
+                            <h3 data-my="မြေပုံကို အပြည့်အစုံ ထိန်းသိမ်းခြင်း">Keeping the map full</h3>
+                            <p class="gw-flow-tag" data-my="ဆိုင် → Gateway">Shop → Gateway</p>
                         </header>
 
-                        <p class="about-copy">New accounts are created inside each shop's own project, so the routing
+                        <p class="about-copy" data-my="အကောင့်အသစ်များကို ဆိုင်တစ်ဆိုင်စီ၏ ကိုယ်ပိုင်ပရောဂျက်အတွင်းတွင် ဖန်တီးသဖြင့် လမ်းကြောင်းပေးမြေပုံက ယင်းတို့အကြောင်း သိရှိရန် လိုအပ်သည်။ <code class='gw-code'>auth.users</code> ပေါ်ရှိ trigger တစ်ခုက <code class='gw-code'>pg_net</code> မှတစ်ဆင့် gateway ၏ <code class='gw-code'>register-shop-user</code> edge function သို့ အချိန်နှင့်တစ်ပြေးညီ မဟုတ်သော တောင်းဆိုမှု ပို့သည်။ ထိုခေါ်ဆိုမှုတွင် မျှဝေထားသော လျှို့ဝှက်ချက် header ပါလာပြီး server ဘက်တွင် <code class='gw-code'>gateway_config</code> နှင့် စစ်ဆေးသည်။ ထို့နောက် gateway သည် ပရောဂျက် URL ဖြင့် ဆိုင်ကို ရှာပြီး အီးမေးလ် → ဆိုင် ကို <code class='gw-code'>user_shops</code> သို့ upsert လုပ်သည်။">New accounts are created inside each shop's own project, so the routing
                             map has to hear about them. A trigger on <code class="gw-code">auth.users</code> sends an
                             asynchronous request through <code class="gw-code">pg_net</code> to the gateway's
                             <code class="gw-code">register-shop-user</code> edge function. The call carries a shared
@@ -293,14 +320,14 @@
                             gateway then finds the shop by its project URL and upserts email → shop into
                             <code class="gw-code">user_shops</code>.</p>
 
-                        <ol class="gw-track" aria-label="New user registration flow">
-                            <li><span>01</span>New user created in a shop — admin, signup, or invite</li>
-                            <li><span>02</span>Trigger posts the email + shop URL to the edge function</li>
-                            <li><span>03</span>Shared secret verified against the gateway config</li>
-                            <li><span>04</span>Email → shop saved in the routing map</li>
+                        <ol class="gw-track" aria-label="New user registration flow" data-my-aria-label="အသုံးပြုသူအသစ် မှတ်ပုံတင်ခြင်း စီးဆင်းမှု">
+                            <li data-my="<span>01</span> ဆိုင်တစ်ခုတွင် အသုံးပြုသူအသစ် ဖန်တီးသည် — admin၊ signup သို့မဟုတ် invite"><span>01</span>New user created in a shop — admin, signup, or invite</li>
+                            <li data-my="<span>02</span> Trigger က အီးမေးလ် + ဆိုင် URL ကို edge function သို့ ပို့သည်"><span>02</span>Trigger posts the email + shop URL to the edge function</li>
+                            <li data-my="<span>03</span> မျှဝေထားသော လျှို့ဝှက်ချက်ကို gateway config နှင့် စစ်ဆေးသည်"><span>03</span>Shared secret verified against the gateway config</li>
+                            <li data-my="<span>04</span> အီးမေးလ် → ဆိုင် ကို လမ်းကြောင်းပေးမြေပုံတွင် သိမ်းဆည်းသည်"><span>04</span>Email → shop saved in the routing map</li>
                         </ol>
 
-                        <p class="about-copy">It covers every way an account is created. The owner console also has a
+                        <p class="about-copy" data-my="အကောင့်ဖန်တီးသည့် နည်းလမ်းတိုင်းကို အကျုံးဝင်သည်။ ပိုင်ရှင် console တွင် ဆိုင်တစ်ခု၏ အသုံးပြုသူများကို စာရင်းပြုစုပြီး မြေပုံကို ပြန်လည်ဖြည့်ပေးသည့် Sync လုပ်ဆောင်ချက်လည်း ရှိပြီး admin အီးမေးလ်ဖြင့် ဆိုင်ကို သိမ်းဆည်းသည့်အခါ မြေပုံကို ချက်ချင်း ရေးသွင်းပေးသည်။">It covers every way an account is created. The owner console also has a
                             Sync action that lists a shop's users and backfills the map, and saving a shop with an admin
                             email writes the mapping straight away.</p>
                     </article>
@@ -309,11 +336,11 @@
                     <article class="gw-flow">
                         <header class="gw-flow-head">
                             <span class="gw-flow-index">C</span>
-                            <h3>Shipping updates</h3>
-                            <p class="gw-flow-tag">Gateway → Shops</p>
+                            <h3 data-my="အပ်ဒိတ်များ ဖြန့်ဝေခြင်း">Shipping updates</h3>
+                            <p class="gw-flow-tag" data-my="Gateway → ဆိုင်များ">Gateway → Shops</p>
                         </header>
 
-                        <p class="about-copy">Schema changes made on the gateway database are captured by an event
+                        <p class="about-copy" data-my="Gateway ဒေတာဘေ့စ်တွင် ပြုလုပ်သော schema ပြောင်းလဲမှုများကို event trigger က <code class='gw-code'>pending_migrations</code> ထဲသို့ ဖမ်းယူသိမ်းဆည်းသည်။ DB Sync console တွင် ပိုင်ရှင်က ပြောင်းလဲမှုများကို ရွေးချယ်ပြီး Release တစ်ခု တည်ဆောက်သည် — ဗားရှင်းတပ်ထားသော SQL migration များနှင့် ဖိုင်များကို အတူတကွ သိမ်းဆည်းသည်။ ပစ်မှတ်ဆိုင်များကို ရွေးချယ်လိုက်သည်နှင့် ဆိုင်တစ်ဆိုင်စီသို့ ထို SQL ကို Supabase Management API (<code class='gw-code'>/v1/projects/{ref}/database/query</code>) မှတစ်ဆင့် ပို့ဆောင်ပြီး လုပ်ဆောင်မှုတိုင်းကို <code class='gw-code'>deployments</code> နှင့် <code class='gw-code'>deployment_logs</code> တွင် မှတ်တမ်းတင်သည်။">Schema changes made on the gateway database are captured by an event
                             trigger into <code class="gw-code">pending_migrations</code>. In the DB Sync console the
                             owner selects changes and builds a Release — versioned SQL migrations and files stored
                             together. Picking target shops sends each one that SQL through the Supabase Management API
@@ -321,14 +348,14 @@
                             in <code class="gw-code">deployments</code> and <code class="gw-code">deployment_logs</code>.
                         </p>
 
-                        <ol class="gw-track" aria-label="Schema release flow">
-                            <li><span>01</span>Schema change captured as a pending migration</li>
-                            <li><span>02</span>Owner builds a Release — SQL and files</li>
-                            <li><span>03</span>Deploy to selected shops via the Management API</li>
-                            <li><span>04</span>Status, error, and step logs recorded per shop</li>
+                        <ol class="gw-track" aria-label="Schema release flow" data-my-aria-label="Schema ထုတ်ဝေမှု စီးဆင်းမှု">
+                            <li data-my="<span>01</span> Schema ပြောင်းလဲမှုကို စောင့်ဆိုင်းနေသော migration အဖြစ် ဖမ်းယူသည်"><span>01</span>Schema change captured as a pending migration</li>
+                            <li data-my="<span>02</span> ပိုင်ရှင်က Release တစ်ခု တည်ဆောက်သည် — SQL နှင့် ဖိုင်များ"><span>02</span>Owner builds a Release — SQL and files</li>
+                            <li data-my="<span>03</span> Management API မှတစ်ဆင့် ရွေးချယ်ထားသော ဆိုင်များသို့ deploy လုပ်သည်"><span>03</span>Deploy to selected shops via the Management API</li>
+                            <li data-my="<span>04</span> ဆိုင်တစ်ဆိုင်စီအတွက် အခြေအနေ၊ အမှားနှင့် အဆင့်လိုက် မှတ်တမ်းများ သိမ်းဆည်းသည်"><span>04</span>Status, error, and step logs recorded per shop</li>
                         </ol>
 
-                        <p class="about-copy">The Management API token is decrypted in the browser and kept only in
+                        <p class="about-copy" data-my="Management API token ကို ဘရောက်ဇာတွင် decrypt လုပ်ပြီး sessionStorage တွင်သာ ထားရှိသဖြင့် disk ပေါ်သို့ မရေးသားရပါ။">The Management API token is decrypted in the browser and kept only in
                             sessionStorage, so it isn't written to disk.</p>
                     </article>
 
@@ -336,61 +363,62 @@
                     <article class="gw-flow">
                         <header class="gw-flow-head">
                             <span class="gw-flow-index">D</span>
-                            <h3>The optional proxy — one domain in front</h3>
-                            <p class="gw-flow-tag">Browser → Proxy → Shop</p>
+                            <h3 data-my="ရွေးချယ်နိုင်သော proxy — ရှေ့တွင် domain တစ်ခုတည်း">The optional proxy — one domain in front</h3>
+                            <p class="gw-flow-tag" data-my="ဘရောက်ဇာ → Proxy → ဆိုင်">Browser → Proxy → Shop</p>
                         </header>
 
-                        <p class="about-copy">The app can also send every shop's traffic through one gateway domain.
+                        <p class="about-copy" data-my="အက်ပ်သည် ဆိုင်တိုင်း၏ လမ်းကြောင်းသွားလာမှုကို gateway domain တစ်ခုတည်းမှတစ်ဆင့် ပို့နိုင်သည်။ <code class='gw-code'>PROXY_ENABLED = true</code> (လက်ရှိ ဆက်တင်) ဖြင့် client ကို <code class='gw-code'>api.phanhon.xyz</code> ကို base URL အဖြစ်နှင့် ဆိုင်၏ ကိုယ်ပိုင် key ကို ပေါင်းစပ်၍ တည်ဆောက်သည်။ Rewrite များက <code class='gw-code'>/rest/*</code>၊ <code class='gw-code'>/auth/*</code>၊ <code class='gw-code'>/realtime/*</code> နှင့် <code class='gw-code'>/storage/*</code> တို့ကို proxy သို့ ပို့ဆောင်ပြီး Node ဗားရှင်းက WebSocket upgrade များကိုပါ ကိုင်တွယ်ပေးသည်။">The app can also send every shop's traffic through one gateway domain.
                             With <code class="gw-code">PROXY_ENABLED = true</code> (the current setting), the client is
                             built with <code class="gw-code">api.phanhon.xyz</code> as its base URL plus the shop's own
                             key. Rewrites send <code class="gw-code">/rest/*</code>, <code class="gw-code">/auth/*</code>,
                             <code class="gw-code">/realtime/*</code>, and <code class="gw-code">/storage/*</code> to the
                             proxy; a Node version handles WebSocket upgrades too.</p>
 
-                        <p class="about-copy">The proxy keeps no routing table. Each shop's public key is a signed token
+                        <p class="about-copy" data-my="Proxy တွင် လမ်းကြောင်းပေးဇယား မသိမ်းဆည်းထားပါ။ ဆိုင်တစ်ဆိုင်စီ၏ public key သည် ၎င်း၏ ပရောဂျက် reference ပါဝင်ပြီးသား လက်မှတ်ရ token ဖြစ်သဖြင့် တောင်းဆိုမှုတိုင်းသည် မိမိ၏ ဦးတည်ရာကို ကိုယ်တိုင်နှင့် သယ်ဆောင်လာသည်။ Proxy သည် ၎င်းကို အောက်ပါအစီအစဉ်အတိုင်း ဖတ်သည် —">The proxy keeps no routing table. Each shop's public key is a signed token
                             that already contains its project reference, so every request carries its own destination.
                             The proxy reads it in this order:</p>
 
-                        <ol class="gw-targets" aria-label="How the proxy chooses a target">
+                        <ol class="gw-targets" aria-label="How the proxy chooses a target" data-my-aria-label="Proxy က ပစ်မှတ်ကို ရွေးချယ်ပုံ">
                             <li>
-                                <span class="gw-target-key"><code class="gw-code">x-target-url</code> header</span>
-                                <span class="gw-target-how">explicit target URL</span>
+                                <span class="gw-target-key"><code class="gw-code">x-target-url</code> <span data-my="header">header</span></span>
+                                <span class="gw-target-how" data-my="တိုက်ရိုက် သတ်မှတ်ထားသော ပစ်မှတ် URL">explicit target URL</span>
                             </li>
                             <li>
-                                <span class="gw-target-key"><code class="gw-code">apikey</code> header</span>
-                                <span class="gw-target-how">decode the JWT and read its <code class="gw-code">ref</code>
+                                <span class="gw-target-key"><code class="gw-code">apikey</code> <span data-my="header">header</span></span>
+                                <span class="gw-target-how" data-my="JWT ကို decode လုပ်ပြီး ၎င်း၏ <code class='gw-code'>ref</code> claim ကို ဖတ်သည်">decode the JWT and read its <code class="gw-code">ref</code>
                                     claim</span>
                             </li>
                             <li>
                                 <span class="gw-target-key"><code class="gw-code">Authorization: Bearer …</code></span>
-                                <span class="gw-target-how">same <code class="gw-code">ref</code> decode from the access
+                                <span class="gw-target-how" data-my="access token မှ ထိုနည်းတူ <code class='gw-code'>ref</code> ကို decode လုပ်သည်">same <code class="gw-code">ref</code> decode from the access
                                     token</span>
                             </li>
                             <li>
-                                <span class="gw-target-key">Fallback</span>
-                                <span class="gw-target-how">the default project</span>
+                                <span class="gw-target-key" data-my="အရန်လမ်းကြောင်း">Fallback</span>
+                                <span class="gw-target-how" data-my="မူလ ပရောဂျက်">the default project</span>
                             </li>
                         </ol>
 
                         <div class="gw-pipe" role="img"
-                            aria-label="Proxy request path: browser to api.phanhon.xyz, which reads the project reference and forwards to that shop's own Supabase project">
+                            aria-label="Proxy request path: browser to api.phanhon.xyz, which reads the project reference and forwards to that shop's own Supabase project"
+                            data-my-aria-label="Proxy တောင်းဆိုမှု လမ်းကြောင်း — ဘရောက်ဇာမှ api.phanhon.xyz သို့၊ ၎င်းက ပရောဂျက် reference ကို ဖတ်ပြီး ထိုဆိုင်၏ ကိုယ်ပိုင် Supabase ပရောဂျက်သို့ ပို့ဆောင်သည်">
                             <div class="gw-pipe-node">
-                                <span>Browser</span>
-                                <small>request carries a shop key or token</small>
+                                <span data-my="ဘရောက်ဇာ">Browser</span>
+                                <small data-my="တောင်းဆိုမှုတွင် ဆိုင် key သို့မဟုတ် token ပါလာသည်">request carries a shop key or token</small>
                             </div>
                             <span class="gw-pipe-arrow" aria-hidden="true"></span>
                             <div class="gw-pipe-node gw-pipe-node--mid">
                                 <span>api.phanhon.xyz</span>
-                                <small>reads the project ref · forwards verbatim</small>
+                                <small data-my="ပရောဂျက် ref ကို ဖတ်ပြီး · မူရင်းအတိုင်း ပို့ဆောင်သည်">reads the project ref · forwards verbatim</small>
                             </div>
                             <span class="gw-pipe-arrow" aria-hidden="true"></span>
                             <div class="gw-pipe-node">
                                 <span>&lt;ref&gt;.supabase.co</span>
-                                <small>that shop's own project</small>
+                                <small data-my="ထိုဆိုင်၏ ကိုယ်ပိုင်ပရောဂျက်">that shop's own project</small>
                             </div>
                         </div>
 
-                        <p class="about-copy">It forwards the method, headers, raw body, and query string, returns the
+                        <p class="about-copy" data-my="၎င်းသည် method၊ header၊ မူရင်း body နှင့် query string တို့ကို ပို့ဆောင်ပြီး upstream ၏ status၊ header နှင့် body ကို ပြန်ပေးသည်။ WebSocket upgrade များကိုပါ ဖြတ်သန်းစေသဖြင့် တိုက်ရိုက် အပ်ဒိတ်များ ဆက်လက်အလုပ်လုပ်သည်။ <code class='gw-code'>PROXY_ENABLED</code> ကို <code class='gw-code'>false</code> ဟု သတ်မှတ်လိုက်ပါက ထိုတူညီသော လမ်းကြောင်းအတိုင်း ဆိုင်တစ်ဆိုင်စီ၏ ကိုယ်ပိုင် URL သို့ တိုက်ရိုက် ရောက်သွားသည်။">It forwards the method, headers, raw body, and query string, returns the
                             upstream status, headers, and body, and passes WebSocket upgrades through so live updates
                             keep working. Set <code class="gw-code">PROXY_ENABLED</code> to <code class="gw-code">false</code>
                             and the exact same traffic goes straight to each shop's own URL.</p>
@@ -404,42 +432,42 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>03</span>
-                    <h2>What I built</h2>
+                    <h2 data-my="ဖန်တီးခဲ့သည့်အရာများ">What I built</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">Small surface, strict boundaries.</p>
+                    <p class="section-lead" data-my="သေးငယ်သော မျက်နှာပြင်၊ တင်းကြပ်သော နယ်နိမိတ်များ။">Small surface, strict boundaries.</p>
                     <div class="practice-list">
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">01</span>
-                            <h3>Registry &amp; routing map</h3>
-                            <p><code class="gw-code">shops</code> lists every shop with its project URL, public key, and
+                            <h3 data-my="Registry နှင့် လမ်းကြောင်းပေးမြေပုံ">Registry &amp; routing map</h3>
+                            <p data-my="<code class='gw-code'>shops</code> တွင် ဆိုင်တိုင်း၏ ပရောဂျက် URL၊ public key နှင့် အခြေအနေကို စာရင်းပြုစုထားသည်။ <code class='gw-code'>user_shops</code> က အီးမေးလ်တစ်ခုစီကို ဆိုင်တစ်ခုနှင့် ချိတ်ဆက်ပေးသည်။ <code class='gw-code'>gateway_config</code> တွင် မှတ်ပုံတင်ခြင်း လျှို့ဝှက်ချက်အပါအဝင် ပိုင်ရှင်သာသုံးနိုင်သော ဆက်တင်များ ပါဝင်သည်။"><code class="gw-code">shops</code> lists every shop with its project URL, public key, and
                                 status. <code class="gw-code">user_shops</code> maps each email to one shop.
                                 <code class="gw-code">gateway_config</code> holds owner-only settings, including the
                                 registration secret.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">02</span>
-                            <h3>Owner console</h3>
-                            <p>A static console for the owner: add and edit shops, check status, run a user-map Sync,
+                            <h3 data-my="ပိုင်ရှင် console">Owner console</h3>
+                            <p data-my="ပိုင်ရှင်အတွက် static console တစ်ခု — ဆိုင်များ ထည့်ခြင်းနှင့် တည်းဖြတ်ခြင်း၊ အခြေအနေ စစ်ဆေးခြင်း၊ အသုံးပြုသူမြေပုံ Sync လုပ်ခြင်း၊ ဖမ်းယူထားသော schema ပြောင်းလဲမှုများကို ကြည့်ရှုခြင်း၊ release များ တည်ဆောက်ခြင်း၊ ပစ်မှတ်ဆိုင်များ ရွေးချယ်ခြင်းနှင့် deployment မှတ်တမ်းများ ဖတ်ရှုခြင်း။">A static console for the owner: add and edit shops, check status, run a user-map Sync,
                                 review captured schema changes, build releases, choose target shops, and read deployment
                                 logs.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">03</span>
-                            <h3>Automatic onboarding</h3>
-                            <p>A database trigger in every shop project and a secured edge function keep the email → shop
+                            <h3 data-my="အလိုအလျောက် အကောင့်ဖွင့်ခြင်း">Automatic onboarding</h3>
+                            <p data-my="ဆိုင်ပရောဂျက်တိုင်းရှိ ဒေတာဘေ့စ် trigger တစ်ခုနှင့် လုံခြုံစေသည့် edge function တစ်ခုက အီးမေးလ် → ဆိုင် မြေပုံကို အမြဲ နောက်ဆုံးပေါ် ထိန်းသိမ်းထားသည် — အကောင့်ကို မည်သည့်နည်းဖြင့် ဖန်တီးသည်ဖြစ်စေ အသုံးပြုသူအလိုက် သီးခြား ပြင်ဆင်ရန် မလိုပါ။">A database trigger in every shop project and a secured edge function keep the email → shop
                                 map current — no per-user setup, whichever way an account is created.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">04</span>
-                            <h3>Versioned releases</h3>
-                            <p>Captured DDL becomes a release of SQL migrations and files, deployed per shop through the
+                            <h3 data-my="ဗားရှင်းတပ်ထားသော Release များ">Versioned releases</h3>
+                            <p data-my="ဖမ်းယူထားသော DDL သည် SQL migration များနှင့် ဖိုင်များ ပါဝင်သော release တစ်ခု ဖြစ်လာပြီး Management API မှတစ်ဆင့် ဆိုင်အလိုက် deploy လုပ်ကာ အဆင့်တိုင်းကို မှတ်တမ်းတင်ထားသည်။">Captured DDL becomes a release of SQL migrations and files, deployed per shop through the
                                 Management API and logged step by step.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">05</span>
-                            <h3>Stateless proxy</h3>
-                            <p>An optional single-domain front door that forwards REST, Auth, Realtime, and Storage by
+                            <h3 data-my="အခြေအနေမလိုသော Proxy">Stateless proxy</h3>
+                            <p data-my="တောင်းဆိုမှုထဲတွင် ပါလာပြီးသား ပရောဂျက် reference ကို ဖတ်ခြင်းဖြင့် REST၊ Auth၊ Realtime နှင့် Storage တို့ကို ပို့ဆောင်ပေးသော ရွေးချယ်နိုင်သည့် domain တစ်ခုတည်း ရှေ့တံခါး။">An optional single-domain front door that forwards REST, Auth, Realtime, and Storage by
                                 reading the project reference already carried in the request.</p>
                         </article>
                     </div>
@@ -452,30 +480,30 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>04</span>
-                    <h2>Guardrails</h2>
+                    <h2 data-my="လုံခြုံမှု အကာအရံများ">Guardrails</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">Safe by staying small.</p>
+                    <p class="section-lead" data-my="သေးငယ်နေခြင်းဖြင့်သာ လုံခြုံသည်။">Safe by staying small.</p>
                     <div class="gw-guardrails">
                         <article>
-                            <h3>Public fields only</h3>
-                            <p>Before sign-in, anonymous reads are limited to the public shop fields and the email → shop
+                            <h3 data-my="Public field များသာ">Public fields only</h3>
+                            <p data-my="Sign-in မလုပ်မီ အမည်မသိ ဖတ်ရှုမှုများကို public ဆိုင် field များနှင့် login မျက်နှာပြင်လိုအပ်သော အီးမေးလ် → ဆိုင် ရှာဖွေမှုတို့တွင် ကန့်သတ်ထားသည်။ Row-level security က <code class='gw-code'>gateway_config</code> ရှိ ပိုင်ရှင်ဆက်တင်များကို သီးသန့်ထားသည်။">Before sign-in, anonymous reads are limited to the public shop fields and the email → shop
                                 lookup the login screen needs. Row-level security keeps owner settings in
                                 <code class="gw-code">gateway_config</code> private.</p>
                         </article>
                         <article>
-                            <h3>Nothing to leak</h3>
-                            <p>No products, sales, customers, or passwords live in the registry. A shop's data stays in
+                            <h3 data-my="ယိုစိမ့်နိုင်သည့်အရာ မရှိ">Nothing to leak</h3>
+                            <p data-my="Registry တွင် ကုန်ပစ္စည်း၊ အရောင်းမှတ်တမ်း၊ ဖောက်သည်နှင့် စကားဝှက် မည်သည့်အရာမှ မရှိပါ။ ဆိုင်တစ်ဆိုင်၏ ဒေတာသည် ထိုဆိုင်၏ ကိုယ်ပိုင်ပရောဂျက်တွင်သာ ရှိသည်။">No products, sales, customers, or passwords live in the registry. A shop's data stays in
                                 that shop's own project.</p>
                         </article>
                         <article>
-                            <h3>Graceful when offline</h3>
-                            <p>The registry is cached for six hours and reused if the gateway can't be reached. Users see
+                            <h3 data-my="အော့ဖ်လိုင်းတွင်လည်း ဆက်လက်အလုပ်လုပ်">Graceful when offline</h3>
+                            <p data-my="Registry ကို ခြောက်နာရီကြာ cache လုပ်ထားပြီး gateway ကို ဆက်သွယ်၍ မရပါက ပြန်လည်အသုံးပြုသည်။ အသုံးပြုသူများသည် banner ကို မြင်ရပြီး အက်ပ်သည် နောက်ဆုံးရရှိထားသော directory ဖြင့် ဆက်လက် အလုပ်လုပ်သည်။">The registry is cached for six hours and reused if the gateway can't be reached. Users see
                                 a banner, and the app keeps working on the last good directory.</p>
                         </article>
                         <article>
-                            <h3>Clean session switches</h3>
-                            <p>Switching shops clears the previous auth token before rebuilding the client, so a session
+                            <h3 data-my="သန့်ရှင်းသော session ပြောင်းလဲမှုများ">Clean session switches</h3>
+                            <p data-my="ဆိုင်ပြောင်းသည့်အခါ client ကို အသစ်မတည်ဆောက်မီ ယခင် auth token ကို ရှင်းလင်းသဖြင့် session တစ်ခုမှ ဆိုင်တစ်ခုမှ နောက်တစ်ခုသို့ မည်သည့်အခါမျှ ယိုစိမ့်မည် မဟုတ်ပါ။">Switching shops clears the previous auth token before rebuilding the client, so a session
                                 never leaks from one shop to another.</p>
                         </article>
                     </div>
@@ -488,52 +516,52 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>05</span>
-                    <h2>Built with</h2>
+                    <h2 data-my="အသုံးပြုထားသည့် နည်းပညာများ">Built with</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">One front door, many isolated projects.</p>
+                    <p class="section-lead" data-my="ရှေ့တံခါးတစ်ခု၊ သီးခြားခွဲထားသော ပရောဂျက်များစွာ။">One front door, many isolated projects.</p>
                     <dl class="gw-stack">
                         <div>
-                            <dt>Front end</dt>
-                            <dd>One static JavaScript app + Supabase JS client. The same code serves every shop.</dd>
+                            <dt data-my="Front end">Front end</dt>
+                            <dd data-my="Static JavaScript အက်ပ်တစ်ခု + Supabase JS client။ ဆိုင်တိုင်းအတွက် တူညီသော code ကိုပင် အသုံးပြုသည်။">One static JavaScript app + Supabase JS client. The same code serves every shop.</dd>
                         </div>
                         <div>
                             <dt>Gateway</dt>
-                            <dd>A Supabase project — Postgres, row-level security, and edge functions.</dd>
+                            <dd data-my="Supabase ပရောဂျက်တစ်ခု — Postgres၊ row-level security နှင့် edge function များ။">A Supabase project — Postgres, row-level security, and edge functions.</dd>
                         </div>
                         <div>
-                            <dt>Each shop</dt>
-                            <dd>Its own Supabase project — database, auth, and storage.</dd>
+                            <dt data-my="ဆိုင်တစ်ဆိုင်စီ">Each shop</dt>
+                            <dd data-my="၎င်း၏ ကိုယ်ပိုင် Supabase ပရောဂျက် — ဒေတာဘေ့စ်၊ auth နှင့် storage။">Its own Supabase project — database, auth, and storage.</dd>
                         </div>
                         <div>
                             <dt>Proxy</dt>
-                            <dd>Serverless function behind Vercel rewrites, plus a Node proxy with WebSocket upgrades.</dd>
+                            <dd data-my="Vercel rewrite များ၏ နောက်ကွယ်မှ serverless function နှင့် WebSocket upgrade ကိုင်တွယ်သည့် Node proxy။">Serverless function behind Vercel rewrites, plus a Node proxy with WebSocket upgrades.</dd>
                         </div>
                         <div>
-                            <dt>Owner tools</dt>
-                            <dd>Shops console and DB Sync console.</dd>
+                            <dt data-my="ပိုင်ရှင် ကိရိယာများ">Owner tools</dt>
+                            <dd data-my="Shops console နှင့် DB Sync console။">Shops console and DB Sync console.</dd>
                         </div>
                     </dl>
 
-                    <p class="about-copy">POS Gateway is the platform layer behind Nova Plus POS — an internal system,
+                    <p class="about-copy" data-my="POS Gateway သည် Nova Plus POS ၏ နောက်ကွယ်မှ ပလက်ဖောင်းအလွှာ ဖြစ်သည် — အတွင်းပိုင်းစနစ်ဖြစ်သဖြင့် အများပြည်သူ ကြည့်ရှုနိုင်သည့် demo မရှိပါ။ တောင်းဆိုပါက code နှင့် အသုံးပြုနေသော console ကို ရှင်းပြရန် ဝမ်းသာပါသည်။">POS Gateway is the platform layer behind Nova Plus POS — an internal system,
                         so there's no public demo. I'm happy to walk through the code and the live console on request.</p>
                     <div class="case-actions">
-                        <a href="nova-plus-pos.html" class="btn">See Nova Plus POS <span aria-hidden="true">→</span></a>
-                        <a href="index.html#contact" class="btn btn--ghost">Get in touch</a>
+                        <a href="nova-plus-pos.html" class="btn" data-my="Nova Plus POS ကို ကြည့်ရန် <span aria-hidden='true'>→</span>">See Nova Plus POS <span aria-hidden="true">→</span></a>
+                        <a href="index.html#contact" class="btn btn--ghost" data-my="ဆက်သွယ်ရန်">Get in touch</a>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Project pager -->
-        <nav class="case-pager" aria-label="Project navigation">
+        <nav class="case-pager" aria-label="Project navigation" data-my-aria-label="ပရောဂျက် လမ်းညွှန်">
             <div class="container">
                 <a href="nova-plus-pos.html">
-                    <span>Previous project</span>
+                    <span data-my="ယခင် ပရောဂျက်">Previous project</span>
                     <strong>← Nova Plus POS</strong>
                 </a>
                 <a href="royal-mingalar.html">
-                    <span>Next project</span>
+                    <span data-my="နောက်ထပ် ပရောဂျက်">Next project</span>
                     <strong>Royal Mingalar Dental →</strong>
                 </a>
             </div>
@@ -543,10 +571,11 @@
         <section class="cta-band">
             <div class="container">
                 <div>
-                    <h2>Have a project in mind?</h2>
-                    <p>I build web products, mobile apps, and the systems behind them.</p>
+                    <h2 data-my="ပရောဂျက်တစ်ခုအတွက် စိတ်ကူးရှိပါသလား။">Have a project in mind?</h2>
+                    <p data-my="ဝဘ်ထုတ်ကုန်များ၊ မိုဘိုင်းအက်ပ်များနှင့် ၎င်းတို့၏ နောက်ကွယ်မှ စနစ်များကို ကျွန်ုပ် ဖန်တီးပါသည်။">I build web products, mobile apps, and the systems behind them.</p>
                 </div>
-                <a href="index.html#contact" class="btn btn--light">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
+                <a href="index.html#contact" class="btn btn--light"
+                    data-my="ဆက်သွယ်ရန် <span class='arrow-ne' aria-hidden='true'></span>">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
             </div>
         </section>
     </main>
@@ -554,11 +583,12 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Saipyaekoko fudoo</p>
-            <p>Mandalay, Myanmar · UTC+6:30</p>
+            <p data-my="မန္တလေး၊ မြန်မာ · UTC+6:30">Mandalay, Myanmar · UTC+6:30</p>
         </div>
     </footer>
 
-    <script src="js/main.js?v=20261115-r8"></script>
+    <script src="js/i18n.js?v=20261226-r1"></script>
+    <script src="js/main.js?v=20261226-r9"></script>
 </body>
 
 </html>

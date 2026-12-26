@@ -13,8 +13,9 @@
   --line-strong: #b8b1a1;
   --accent: #e23a00;
   --accent-ink: #a62c00;
-  --font-display: "Archivo", sans-serif;
-  --font-body: "Space Grotesk", sans-serif;
+  --font-display: "Archivo", "Noto Sans Myanmar", "Myanmar Text", sans-serif;
+  --font-body: "Space Grotesk", "Noto Sans Myanmar", "Myanmar Text", sans-serif;
+  --font-my: "Noto Sans Myanmar", "Myanmar Text", "Padauk", sans-serif;
   --container: 1240px;
   --gutter: clamp(20px, 4vw, 44px);
   --section-space: clamp(68px, 9vw, 120px);
@@ -2271,5 +2272,193 @@ main:focus {
 
   .cta-band .btn {
     width: auto;
+  }
+}
+
+/* =========================================================
+   Language switch + Burmese typography
+   ========================================================= */
+
+html.lang-booting body {
+  visibility: hidden;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 30px);
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 6px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.lang-opt {
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.lang-opt[data-lang="my"] {
+  font-family: var(--font-my);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+
+.lang-sep {
+  color: var(--line-strong);
+}
+
+.lang-toggle:hover .lang-opt {
+  color: var(--ink);
+}
+
+html[lang="en"] .lang-opt[data-lang="en"],
+html[lang="my"] .lang-opt[data-lang="my"] {
+  color: var(--ink);
+  border-color: var(--accent-ink);
+}
+
+/* Burmese: no tracking, no forced uppercase, room for tall glyphs */
+
+html[lang="my"] * {
+  letter-spacing: normal !important;
+  text-transform: none !important;
+}
+
+html[lang="my"] body {
+  line-height: 1.75;
+}
+
+html[lang="my"] :is(.page-title, .contact-title, .cta-band h2, .method-hero-line) {
+  line-height: 1.42;
+}
+
+html[lang="my"] :is(.hero-lede, .page-lede, .section-lead, .work-row-title, .section-title,
+  .case-pager strong, .gw-node-title, .gw-flow-head h3, .gw-steps h4, .gw-pipe-node span,
+  .gw-guardrails h3, .gw-mandate-grid p, .practice-row h3, .exp-company, .method-use h3,
+  .method-hero-kicker, .gw-shop-name, .gw-mandate-grid span, .case-meta dd, .facts dd,
+  .hero-meta dd, .gw-stack dt, .gw-track li span) {
+  line-height: 1.55;
+}
+
+html[lang="my"] :is(.about-copy, .gw-steps p, .gw-guardrails p, .gw-stack dd, .method-use p,
+  .method-note p, .exp-note, .gw-map-foot, .gw-track li, .gw-targets li, .gw-note,
+  .gw-pipe-node small, .gw-node-sub, .gw-map-note, .gw-shop-meta, .gw-link-label,
+  .work-row-desc, .case-caption, .hero-lede, .page-lede, .section-lede, .gw-track li) {
+  line-height: 1.85;
+}
+
+html[lang="my"] :is(.eyebrow, .work-kicker, .gw-map-tag, .gw-node-kicker, .gw-flow-tag,
+  .gw-stack dt, .case-meta dt, .facts dt, .hero-meta dt, .case-pager span, .section-label h2,
+  .gw-mandate-label, .gw-track li span, .footer-inner p, .contact-note, .page-back,
+  .gw-flow-index, .gw-map-note) {
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+html[lang="my"] .hero-roles {
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+html[lang="my"] .nav-links a {
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+html[lang="my"] .btn {
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+html[lang="my"] :is(.work-row-link, .page-more, .cta-channel) {
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+html[lang="my"] :is(.work-row-desc, .gw-steps p, .gw-guardrails p, .gw-stack dd, .gw-targets li,
+  .gw-track li, .practice-row p) {
+  font-size: 0.96rem;
+}
+
+html[lang="my"] .section-lead {
+  max-width: 42ch;
+}
+
+html[lang="my"] .cta-band h2 {
+  max-width: 22ch;
+}
+
+html[lang="my"] .case-title {
+  max-width: 24ch;
+}
+
+html[lang="my"] .gw-flow-tag {
+  font-size: 0.72rem;
+}
+
+@media (max-width: 760px) {
+  .nav-right {
+    gap: 12px;
+  }
+
+  .lang-toggle {
+    gap: 5px;
+    font-size: 0.64rem;
+  }
+
+  .lang-opt[data-lang="my"] {
+    font-size: 0.74rem;
+  }
+
+  html[lang="my"] .nav-links a {
+    font-size: 0.86rem;
+  }
+
+  html[lang="my"] .method-hero-foot {
+    gap: 12px 18px;
+  }
+
+  html[lang="my"] .method-hero-foot span {
+    font-size: 0.72rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-inner {
+    gap: 12px;
+  }
+
+  .nav-right {
+    gap: 10px;
+  }
+
+  .menu-toggle {
+    padding: 9px 12px;
+  }
+
+  html[lang="my"] .eyebrow {
+    align-items: flex-start;
+  }
+
+  html[lang="my"] .eyebrow::before {
+    margin-top: 7px;
   }
 }

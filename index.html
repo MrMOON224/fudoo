@@ -5,13 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio of Saipyaekoko fudoo, a freelance web developer and brand scaler in Mandalay, Myanmar. Websites, client apps, and brand systems.">
+        content="Portfolio of Saipyaekoko fudoo, a freelance web developer and brand scaler in Mandalay, Myanmar. Websites, client apps, and brand systems."
+        data-my="Saipyaekoko fudoo ၏ လက်ရာမှတ်တမ်း — မန္တလေးအခြေစိုက် လွတ်လပ်သော ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ။ ဝဘ်ဆိုဒ်များ၊ ဖောက်သည်အက်ပ်များနှင့် ဘရန်ဒ်စနစ်များ။">
     <meta name="keywords"
         content="Saipyaekoko fudoo, fudoo.xyz, freelance web developer Myanmar, brand scaling, fudoo method, Mandalay developer, trader, portfolio">
     <meta name="author" content="Saipyaekoko fudoo">
     <meta name="theme-color" content="#f3f0e9">
     <meta name="color-scheme" content="light">
     <link rel="canonical" href="https://fudoo.xyz/">
+
+    <!-- Language boot — avoid an English flash when Burmese is remembered -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('fudoo-lang') === 'my') document.documentElement.classList.add('lang-booting');
+            } catch (e) {}
+            setTimeout(function () { document.documentElement.classList.remove('lang-booting'); }, 1200);
+        })();
+    </script>
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
@@ -20,32 +31,36 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fudoo.xyz/">
-    <meta property="og:title" content="Saipyaekoko fudoo — Web Developer & Brand Scaling">
+    <meta property="og:title" content="Saipyaekoko fudoo — Web Developer & Brand Scaling"
+        data-my="Saipyaekoko fudoo — ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ">
     <meta property="og:description"
-        content="Freelance web developer and brand scaler in Mandalay, Myanmar. Websites, client apps, and brand systems.">
+        content="Freelance web developer and brand scaler in Mandalay, Myanmar. Websites, client apps, and brand systems."
+        data-my="မန္တလေးအခြေစိုက် လွတ်လပ်သော ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ။ ဝဘ်ဆိုဒ်များ၊ ဖောက်သည်အက်ပ်များနှင့် ဘရန်ဒ်စနစ်များ။">
     <meta property="og:image" content="https://fudoo.xyz/assets/work/nova-pos.jpg">
     <meta property="og:image:width" content="900">
     <meta property="og:image:height" content="473">
-    <meta property="og:image:alt" content="Nova Plus POS dashboard">
+    <meta property="og:image:alt" content="Nova Plus POS dashboard" data-my="Nova Plus POS ဒက်ရှ်ဘုတ်">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://fudoo.xyz/">
-    <meta name="twitter:title" content="Saipyaekoko fudoo — Web Developer & Brand Scaling">
+    <meta name="twitter:title" content="Saipyaekoko fudoo — Web Developer & Brand Scaling"
+        data-my="Saipyaekoko fudoo — ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ">
     <meta name="twitter:description"
-        content="Freelance web developer and brand scaler in Mandalay, Myanmar. Websites, client apps, and brand systems.">
+        content="Freelance web developer and brand scaler in Mandalay, Myanmar. Websites, client apps, and brand systems."
+        data-my="မန္တလေးအခြေစိုက် လွတ်လပ်သော ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ။ ဝဘ်ဆိုဒ်များ၊ ဖောက်သည်အက်ပ်များနှင့် ဘရန်ဒ်စနစ်များ။">
     <meta name="twitter:image" content="https://fudoo.xyz/assets/work/nova-pos.jpg">
 
-    <title>Saipyaekoko fudoo — Web Developer & Brand Scaling</title>
+    <title data-my="Saipyaekoko fudoo — ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ">Saipyaekoko fudoo — Web Developer & Brand Scaling</title>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r22">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r23">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -73,18 +88,26 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-my="အကြောင်းအရာသို့ ကျော်သွားရန်">Skip to content</a>
 
     <nav class="site-nav">
         <div class="container nav-inner">
             <a href="index.html" class="logo">fudoo<span>.</span>xyz</a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#practice">Practice</a></li>
-                <li><a href="work.html">Work</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#about" data-my="မိတ်ဆက်">About</a></li>
+                    <li><a href="#practice" data-my="လုပ်ငန်းနယ်ပယ်">Practice</a></li>
+                    <li><a href="work.html" data-my="လက်ရာများ">Work</a></li>
+                    <li><a href="#contact" data-my="ဆက်သွယ်ရန်">Contact</a></li>
+                </ul>
+                <button class="lang-toggle" type="button" aria-label="Switch to Burmese"
+                    data-my-aria-label="အင်္ဂလိပ်သို့ ပြောင်းရန်">
+                    <span class="lang-opt" data-lang="en">EN</span>
+                    <span class="lang-sep" aria-hidden="true">/</span>
+                    <span class="lang-opt" data-lang="my" lang="my">မြန်မာ</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </nav>
 
@@ -92,35 +115,37 @@
         <header class="hero" id="home">
             <div class="container hero-inner">
                 <div class="hero-main">
-                    <p class="eyebrow">Independent — Mandalay, Myanmar</p>
+                    <p class="eyebrow" data-my="လွတ်လပ်သူ — မန္တလေး၊ မြန်မာ">Independent — Mandalay, Myanmar</p>
                     <h1>Saipyaekoko<br>fudoo<span class="dot">.</span></h1>
                     <p class="hero-roles">
-                        <span>Web developer</span>
+                        <span data-my="ဝဘ်ဆိုဒ် ဖန်တီးသူ">Web developer</span>
                         <span class="slash">/</span>
-                        <span>Brand scaling</span>
+                        <span data-my="ဘရန်ဒ် ချဲ့ထွင်ခြင်း">Brand scaling</span>
                         <span class="slash">/</span>
-                        <span>Trader</span>
+                        <span data-my="ဈေးကွက် ရောင်းဝယ်သူ">Trader</span>
                     </p>
-                    <p class="hero-lede">I build fast, clear websites and digital products for small businesses — and
+                    <p class="hero-lede"
+                        data-my="အသေးစား လုပ်ငန်းများအတွက် လျင်မြန်ပြီး ရှင်းလင်းသော ဝဘ်ဆိုဒ်များနှင့် ဒစ်ဂျစ်တယ် ထုတ်ကုန်များကို ဖန်တီးသလို၊ ကမ္ဘာ့ဈေးကွက်များတွင်လည်း စနစ်တကျသော လုပ်ငန်းစဉ်ဖြင့် ရောင်းဝယ်ပါသည်။">
+                        I build fast, clear websites and digital products for small businesses — and
                         trade global markets with a systematic process.</p>
                     <div class="hero-actions">
-                        <a href="work.html" class="btn">View selected work</a>
-                        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+                        <a href="work.html" class="btn" data-my="ရွေးချယ်ထားသော လက်ရာများ ကြည့်ရန်">View selected work</a>
+                        <a href="#contact" class="btn btn--ghost" data-my="ဆက်သွယ်ရန်">Get in touch</a>
                     </div>
                 </div>
 
-                <dl class="hero-meta" aria-label="Details">
+                <dl class="hero-meta" aria-label="Details" data-my-aria-label="အချက်အလက်များ">
                     <div>
-                        <dt>Based in</dt>
-                        <dd>Mandalay, Myanmar</dd>
+                        <dt data-my="တည်နေရာ">Based in</dt>
+                        <dd data-my="မန္တလေး၊ မြန်မာ">Mandalay, Myanmar</dd>
                     </div>
                     <div>
-                        <dt>Timezone</dt>
+                        <dt data-my="အချိန်ဇုန်">Timezone</dt>
                         <dd>UTC+6:30</dd>
                     </div>
                     <div>
-                        <dt>Status</dt>
-                        <dd>Open for projects</dd>
+                        <dt data-my="အခြေအနေ">Status</dt>
+                        <dd data-my="ပရောဂျက်များ လက်ခံနေသည်">Open for projects</dd>
                     </div>
                 </dl>
             </div>
@@ -130,31 +155,37 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>01</span>
-                    <h2>About</h2>
+                    <h2 data-my="မိတ်ဆက်">About</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">I’m an 18-year-old web developer and brand scaler based in Mandalay.</p>
-                    <p class="about-copy">My path has been self-directed: a GED, then building websites, client apps,
+                    <p class="section-lead"
+                        data-my="မန္တလေးအခြေစိုက် အသက် 18 နှစ်အရွယ် ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ ဖြစ်ပါသည်။">
+                        I’m an 18-year-old web developer and brand scaler based in Mandalay.</p>
+                    <p class="about-copy"
+                        data-my="ကျွန်ုပ်၏ လမ်းကြောင်းသည် ကိုယ်တိုင် ဦးတည်ခဲ့သည့် လမ်းကြောင်း ဖြစ်သည် — GED ပြီးနောက် အသေးစား လုပ်ငန်းများအတွက် ဝဘ်ဆိုဒ်များ၊ ဖောက်သည်အက်ပ်များနှင့် ဘရန်ဒ်စနစ်များကို ဖန်တီးခဲ့သည်။ ကုဒ်၊ ဒီဇိုင်းနှင့် ဈေးကွက်များတွင် ထိရောက်မှုကိုလည်းကောင်း၊ နားလည်ရလွယ်ကူပြီး အသုံးပြုရလွယ်ကူသော လက်ရာများကိုလည်းကောင်း အလေးထားပါသည်။">
+                        My path has been self-directed: a GED, then building websites, client apps,
                         and brand systems for small businesses. I care about efficiency in code, design, and markets —
                         and about work that is easy to understand and use.</p>
-                    <p class="about-copy">Outside of client work, I study solar technology and draw digitally.</p>
+                    <p class="about-copy"
+                        data-my="ဖောက်သည်အလုပ်များပြင် နေရာတွင် နေရောင်ခြည်စွမ်းအင်နည်းပညာကို လေ့လာပြီး ဒစ်ဂျစ်တယ်နည်းဖြင့် ပန်းချီဆွဲပါသည်။">
+                        Outside of client work, I study solar technology and draw digitally.</p>
 
                     <dl class="facts">
                         <div>
-                            <dt>Age</dt>
+                            <dt data-my="အသက်">Age</dt>
                             <dd>18</dd>
                         </div>
                         <div>
-                            <dt>Education</dt>
-                            <dd>GED graduate</dd>
+                            <dt data-my="ပညာရေး">Education</dt>
+                            <dd data-my="GED ပြီးမြောက်ထားသူ">GED graduate</dd>
                         </div>
                         <div>
-                            <dt>Languages</dt>
-                            <dd>English, Burmese</dd>
+                            <dt data-my="ဘာသာစကား">Languages</dt>
+                            <dd data-my="အင်္ဂလိပ်၊ မြန်မာ">English, Burmese</dd>
                         </div>
                         <div>
-                            <dt>Base</dt>
-                            <dd>Mandalay, Myanmar</dd>
+                            <dt data-my="ဌာနေ">Base</dt>
+                            <dd data-my="မန္တလေး၊ မြန်မာ">Mandalay, Myanmar</dd>
                         </div>
                     </dl>
                 </div>
@@ -165,34 +196,40 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>02</span>
-                    <h2>Practice</h2>
+                    <h2 data-my="လုပ်ငန်းနယ်ပယ်">Practice</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">Four practices, one standard: clear systems that hold up in use.</p>
+                    <p class="section-lead"
+                        data-my="လုပ်ငန်းနယ်ပယ် လေးခု၊ စံနှုန်းတစ်ခုတည်း — အသုံးပြုသည့်အခါ ခိုင်မာတည်တံ့သော ရှင်းလင်းသည့် စနစ်များ။">
+                        Four practices, one standard: clear systems that hold up in use.</p>
 
                     <div class="practice-list">
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">01</span>
-                            <h3>Web development</h3>
-                            <p>Responsive websites, web apps, and storefronts built with modern JavaScript. Accessible,
+                            <h3 data-my="ဝဘ်ဆိုဒ် ဖန်တီးခြင်း">Web development</h3>
+                            <p data-my="ခေတ်မီ JavaScript ဖြင့် ဖန်တီးထားသော မျက်နှာပြင်အလိုက် လိုက်လျောညီထွေဖြစ်သည့် ဝဘ်ဆိုဒ်များ၊ ဝဘ်အက်ပ်များနှင့် အွန်လိုင်းဆိုင်များ။ အသုံးပြုရလွယ်ကူပြီး လျင်မြန်ကာ ထိန်းသိမ်းရလွယ်ကူသည်။">
+                                Responsive websites, web apps, and storefronts built with modern JavaScript. Accessible,
                                 fast, and straightforward to maintain.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">02</span>
-                            <h3>Brand scaling</h3>
-                            <p>Identity, messaging, and digital presence for small businesses that need to look
+                            <h3 data-my="ဘရန်ဒ် ချဲ့ထွင်ခြင်း">Brand scaling</h3>
+                            <p data-my="တည်ထောင်ပြီးသား ပုံရိပ်ရှိပြီး ကြီးထွားလိုသော အသေးစား လုပ်ငန်းများအတွက် ကိုယ်ပိုင်လက္ခဏာ၊ သတင်းစကားနှင့် ဒစ်ဂျစ်တယ် ပုံရိပ်ဖော်ဆောင်မှု။">
+                                Identity, messaging, and digital presence for small businesses that need to look
                                 established and grow.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">03</span>
-                            <h3>Market trading</h3>
-                            <p>Systematic analysis and execution in global markets, with a focus on price action and
+                            <h3 data-my="ဈေးကွက် ရောင်းဝယ်ခြင်း">Market trading</h3>
+                            <p data-my="ကမ္ဘာ့ဈေးကွက်များတွင် စနစ်တကျ ခွဲခြမ်းစိတ်ဖြာပြီး ဆောင်ရွက်ခြင်း — ဈေးနှုန်းလှုပ်ရှားမှုနှင့် အန္တရာယ်စီမံခန့်ခွဲမှုကို အဓိကထားသည်။">
+                                Systematic analysis and execution in global markets, with a focus on price action and
                                 risk management.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">04</span>
                             <h3>Fudoo Method</h3>
-                            <p>High-quality video delivery for social platforms — master, encode, and upload so the
+                            <p data-my="ဆိုရှယ်မီဒီယာ ပလက်ဖောင်းများအတွက် အရည်အသွေးမြင့် ဗီဒီယို ပေးပို့ခြင်း — အသေးစိတ်အချက်အလက်များ ဖိသိပ်မှုကို ခံနိုင်ရည်ရှိစေရန် master ပြုလုပ်ခြင်း၊ encode လုပ်ခြင်းနှင့် upload တင်ခြင်း။ <a class='text-link' href='fudoo-method.html'>နည်းလမ်းကို ဖတ်ရန် <span aria-hidden='true'>→</span></a>">
+                                High-quality video delivery for social platforms — master, encode, and upload so the
                                 detail survives compression. <a class="text-link" href="fudoo-method.html">Read the
                                     method <span aria-hidden="true">→</span></a></p>
                         </article>
@@ -205,11 +242,13 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>03</span>
-                    <h2>Contact</h2>
+                    <h2 data-my="ဆက်သွယ်ရန်">Contact</h2>
                 </div>
                 <div class="section-content">
-                    <h2 class="contact-title">Let’s work together.</h2>
-                    <p class="contact-copy">Have a website, app, or brand project in mind? Send me a message and tell me
+                    <h2 class="contact-title" data-my="အတူတူ အလုပ်လုပ်ရအောင်။">Let’s work together.</h2>
+                    <p class="contact-copy"
+                        data-my="ဝဘ်ဆိုဒ်၊ အက်ပ် သို့မဟုတ် ဘရန်ဒ် ပရောဂျက်တစ်ခုခုကို စိတ်ကူးထားပါသလား။ ဘာတွေ ဖန်တီးနေသည်ကို ကျွန်ုပ်ထံ မက်ဆေ့ချ်ပို့ပြီး ပြောပြပါ။">
+                        Have a website, app, or brand project in mind? Send me a message and tell me
                         what you’re building.</p>
                     <div class="contact-links">
                         <a href="https://www.tiktok.com/@fudon20" target="_blank" rel="noopener noreferrer">TikTok
@@ -219,7 +258,7 @@
                         <a href="https://t.me/nas100mini" target="_blank" rel="noopener noreferrer">Telegram
                             <span class="arrow-ne" aria-hidden="true"></span></a>
                     </div>
-                    <p class="contact-note">Mandalay, Myanmar · UTC+6:30</p>
+                    <p class="contact-note" data-my="မန္တလေး၊ မြန်မာ · UTC+6:30">Mandalay, Myanmar · UTC+6:30</p>
                 </div>
             </div>
         </section>
@@ -228,11 +267,12 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Saipyaekoko fudoo</p>
-            <p>Mandalay, Myanmar · UTC+6:30</p>
+            <p data-my="မန္တလေး၊ မြန်မာ · UTC+6:30">Mandalay, Myanmar · UTC+6:30</p>
         </div>
     </footer>
 
-    <script src="js/main.js?v=20261115-r8"></script>
+    <script src="js/i18n.js?v=20261226-r1"></script>
+    <script src="js/main.js?v=20261226-r9"></script>
 </body>
 
 </html>

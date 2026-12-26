@@ -5,11 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Selected work by Saipyaekoko fudoo — San School, Nova Plus POS, POS Gateway, Royal Mingalar Dental, DMTR, Chinese Learner, and the Fudoo Method.">
+        content="Selected work by Saipyaekoko fudoo — San School, Nova Plus POS, POS Gateway, Royal Mingalar Dental, DMTR, Chinese Learner, and the Fudoo Method."
+        data-my="Saipyaekoko fudoo ၏ ရွေးချယ်ထားသော လက်ရာများ — San School၊ Nova Plus POS၊ POS Gateway၊ Royal Mingalar Dental၊ DMTR၊ Chinese Learner နှင့် Fudoo Method။">
     <meta name="author" content="Saipyaekoko fudoo">
     <meta name="theme-color" content="#f3f0e9">
     <meta name="color-scheme" content="light">
     <link rel="canonical" href="https://fudoo.xyz/work.html">
+
+    <!-- Language boot -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('fudoo-lang') === 'my') document.documentElement.classList.add('lang-booting');
+            } catch (e) {}
+            setTimeout(function () { document.documentElement.classList.remove('lang-booting'); }, 1200);
+        })();
+    </script>
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
@@ -18,47 +29,59 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://fudoo.xyz/work.html">
-    <meta property="og:title" content="Selected Work | Saipyaekoko fudoo">
+    <meta property="og:title" content="Selected Work | Saipyaekoko fudoo"
+        data-my="ရွေးချယ်ထားသော လက်ရာများ | Saipyaekoko fudoo">
     <meta property="og:description"
-        content="Client products, independent builds, and the Fudoo Method — plus the Telegram channel where I share the work in progress.">
+        content="Client products, independent builds, and the Fudoo Method — plus the Telegram channel where I share the work in progress."
+        data-my="ဖောက်သည်များအတွက် ထုတ်ကုန်များ၊ ကိုယ်တိုင်ဖန်တီးမှုများနှင့် Fudoo Method — လုပ်ငန်းခွင်အတွင်း လက်ရာများကို မျှဝေသည့် Telegram ချန်နယ်လည်း ပါဝင်သည်။">
     <meta property="og:image" content="https://fudoo.xyz/assets/work/nova-pos.jpg">
     <meta property="og:image:width" content="900">
     <meta property="og:image:height" content="473">
-    <meta property="og:image:alt" content="Nova Plus POS dashboard">
+    <meta property="og:image:alt" content="Nova Plus POS dashboard" data-my="Nova Plus POS ဒက်ရှ်ဘုတ်">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Selected Work | Saipyaekoko fudoo">
+    <meta name="twitter:title" content="Selected Work | Saipyaekoko fudoo"
+        data-my="ရွေးချယ်ထားသော လက်ရာများ | Saipyaekoko fudoo">
     <meta name="twitter:description"
-        content="Client products, independent builds, and the Fudoo Method — plus the Telegram channel where I share the work in progress.">
+        content="Client products, independent builds, and the Fudoo Method — plus the Telegram channel where I share the work in progress."
+        data-my="ဖောက်သည်များအတွက် ထုတ်ကုန်များ၊ ကိုယ်တိုင်ဖန်တီးမှုများနှင့် Fudoo Method — လုပ်ငန်းခွင်အတွင်း လက်ရာများကို မျှဝေသည့် Telegram ချန်နယ်လည်း ပါဝင်သည်။">
     <meta name="twitter:image" content="https://fudoo.xyz/assets/work/nova-pos.jpg">
 
-    <title>Selected Work | Saipyaekoko fudoo</title>
+    <title data-my="ရွေးချယ်ထားသော လက်ရာများ | Saipyaekoko fudoo">Selected Work | Saipyaekoko fudoo</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r22">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r23">
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-my="အကြောင်းအရာသို့ ကျော်သွားရန်">Skip to content</a>
 
     <!-- Navigation -->
     <nav class="site-nav">
         <div class="container nav-inner">
             <a href="index.html" class="logo">fudoo<span>.</span>xyz</a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#practice">Practice</a></li>
-                <li><a href="work.html" aria-current="page">Work</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html#about" data-my="မိတ်ဆက်">About</a></li>
+                    <li><a href="index.html#practice" data-my="လုပ်ငန်းနယ်ပယ်">Practice</a></li>
+                    <li><a href="work.html" aria-current="page" data-my="လက်ရာများ">Work</a></li>
+                    <li><a href="index.html#contact" data-my="ဆက်သွယ်ရန်">Contact</a></li>
+                </ul>
+                <button class="lang-toggle" type="button" aria-label="Switch to Burmese"
+                    data-my-aria-label="အင်္ဂလိပ်သို့ ပြောင်းရန်">
+                    <span class="lang-opt" data-lang="en">EN</span>
+                    <span class="lang-sep" aria-hidden="true">/</span>
+                    <span class="lang-opt" data-lang="my" lang="my">မြန်မာ</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </nav>
 
@@ -66,18 +89,23 @@
         <!-- Page header -->
         <header class="page-header">
             <div class="container">
-                <a href="index.html" class="page-back"><span aria-hidden="true">←</span> Back to home</a>
-                <p class="eyebrow">Selected work — 2024 to now</p>
-                <h1 class="page-title">Work</h1>
-                <p class="page-lede">Client products, independent builds, and the Fudoo Method — plus the
+                <a href="index.html" class="page-back"
+                    data-my="<span aria-hidden='true'>←</span> ပင်မစာမျက်နှာသို့ ပြန်ရန်"><span aria-hidden="true">←</span> Back to home</a>
+                <p class="eyebrow" data-my="ရွေးချယ်ထားသော လက်ရာများ — 2024 မှ ယခုအချိန်အထိ">Selected work — 2024 to now</p>
+                <h1 class="page-title" data-my="လက်ရာများ">Work</h1>
+                <p class="page-lede"
+                    data-my="ဖောက်သည်များအတွက် ထုတ်ကုန်များ၊ ကိုယ်တိုင်ဖန်တီးမှုများနှင့် Fudoo Method — လုပ်ငန်းခွင်အတွင်း လက်ရာများကို မျှဝေသည့် Telegram ချန်နယ်လည်း ပါဝင်သည်။">
+                    Client products, independent builds, and the Fudoo Method — plus the
                     Telegram channel where I share the work in progress.</p>
                 <a class="page-more" href="https://github.com/MrMOON224" target="_blank"
-                    rel="noopener noreferrer">More projects on GitHub <span class="arrow-ne" aria-hidden="true"></span></a>
+                    rel="noopener noreferrer"
+                    data-my="GitHub တွင် နောက်ထပ် ပရောဂျက်များ <span class='arrow-ne' aria-hidden='true'></span>">More projects on GitHub <span class="arrow-ne" aria-hidden="true"></span></a>
             </div>
         </header>
 
         <!-- Work list -->
-        <section class="work-section" aria-label="Selected work and practice">
+        <section class="work-section" aria-label="Selected work and practice"
+            data-my-aria-label="ရွေးချယ်ထားသော လက်ရာများနှင့် လုပ်ငန်းနယ်ပယ်">
             <div class="container">
                 <div class="work-list">
                     <div class="work-row work-row--method">
@@ -89,16 +117,20 @@
                             </picture>
                         </div>
                         <div class="work-row-copy">
-                            <p class="work-kicker">Practice · Video delivery</p>
+                            <p class="work-kicker" data-my="နယ်ပယ် · ဗီဒီယို ပေးပို့ခြင်း">Practice · Video delivery</p>
                             <h2 class="work-row-title"><a href="fudoo-method.html">The Fudoo Method</a></h2>
-                            <p class="work-row-desc">A delivery workflow for social video — master, encode, and
+                            <p class="work-row-desc"
+                                data-my="ဆိုရှယ်ဗီဒီယိုအတွက် ပေးပို့သည့် လုပ်ငန်းစဉ် — အသေးစိတ်များ ဖိသိပ်မှုကို ခံနိုင်ရည်ရှိစေရန် master ပြုလုပ်ခြင်း၊ encode လုပ်ခြင်းနှင့် upload တင်ခြင်း။">
+                                A delivery workflow for social video — master, encode, and
                                 upload so the detail survives compression.</p>
                         </div>
                         <div class="work-row-actions">
-                            <a class="work-row-link" href="fudoo-method.html">Read the method <span
+                            <a class="work-row-link" href="fudoo-method.html"
+                                data-my="နည်းလမ်းကို ဖတ်ရန် <span aria-hidden='true'>→</span>">Read the method <span
                                     aria-hidden="true">→</span></a>
                             <a class="work-row-link work-row-link--external" href="https://t.me/fudoomethod"
-                                target="_blank" rel="noopener noreferrer">Telegram channel <span
+                                target="_blank" rel="noopener noreferrer"
+                                data-my="Telegram ချန်နယ် <span class='arrow-ne' aria-hidden='true'></span>">Telegram channel <span
                                     class="arrow-ne" aria-hidden="true"></span></a>
                         </div>
                     </div>
@@ -106,9 +138,11 @@
                     <div class="work-row work-row--static">
                         <div class="work-row-mark work-row-mark--type work-row-mark--san" aria-hidden="true">S</div>
                         <div class="work-row-copy">
-                            <p class="work-kicker">Client work · Education</p>
+                            <p class="work-kicker" data-my="ဖောက်သည်လက်ရာ · ပညာရေး">Client work · Education</p>
                             <h2 class="work-row-title">San School</h2>
-                            <p class="work-row-desc">A bilingual school site for a Mandalay campus — admissions,
+                            <p class="work-row-desc"
+                                data-my="မန္တလေးရှိ ကျောင်းခွဲတစ်ခုအတွက် နှစ်ဘာသာသုံး ကျောင်းဝဘ်ဆိုဒ် — ကျောင်းအပ်နှံမှု၊ ကျောင်းဝင်းဘဝနှင့် ကြေညာချက်များကို တစ်နေရာတည်းတွင်။">
+                                A bilingual school site for a Mandalay campus — admissions,
                                 campus life, and announcements in one place.</p>
                         </div>
                     </div>
@@ -119,24 +153,30 @@
                                 decoding="async">
                         </div>
                         <div class="work-row-copy">
-                            <p class="work-kicker">Product · Web</p>
+                            <p class="work-kicker" data-my="ထုတ်ကုန် · ဝဘ်">Product · Web</p>
                             <h2 class="work-row-title">Nova Plus POS</h2>
-                            <p class="work-row-desc">Point-of-sale software for mini marts and restaurants:
+                            <p class="work-row-desc"
+                                data-my="မီနီမားကတ်များနှင့် စားသောက်ဆိုင်များအတွက် အရောင်းစနစ် ဆော့ဖ်ဝဲ — ကုန်ပစ္စည်းစာရင်း၊ အရောင်းနှင့် အမြတ်အစွန်း အစီရင်ခံစာများကို ဒက်ရှ်ဘုတ်တစ်ခုတည်းတွင်။">
+                                Point-of-sale software for mini marts and restaurants:
                                 inventory, sales, and profit reporting in one dashboard.</p>
                         </div>
-                        <span class="work-row-link">View case study <span aria-hidden="true">→</span></span>
+                        <span class="work-row-link"
+                            data-my="အသေးစိတ် ကြည့်ရန် <span aria-hidden='true'>→</span>">View case study <span aria-hidden="true">→</span></span>
                     </a>
 
                     <a class="work-row" href="pos-gateway.html">
                         <div class="work-row-mark work-row-mark--type work-row-mark--gateway" aria-hidden="true">G</div>
                         <div class="work-row-copy">
-                            <p class="work-kicker">Product · Platform</p>
+                            <p class="work-kicker" data-my="ထုတ်ကုန် · ပလက်ဖောင်း">Product · Platform</p>
                             <h2 class="work-row-title">POS Gateway</h2>
-                            <p class="work-row-desc">The switchboard behind a multi-shop POS platform — finds each
+                            <p class="work-row-desc"
+                                data-my="ဆိုင်များစွာပါဝင်သော POS ပလက်ဖောင်း၏ နောက်ကွယ်မှ ချိတ်ဆက်ထိန်းချုပ်သည့် စနစ် — အသုံးပြုသူ၏ အီးမေးလ်မှ ၎င်း၏ဆိုင်ကို ရှာဖွေပြီး ထိုဆိုင်၏ ကိုယ်ပိုင်ဒေတာဘေ့စ်သို့ လမ်းကြောင်းပေးကာ ဆိုင်အားလုံးအတွက် အပ်ဒိတ်များကို console တစ်ခုတည်းမှ ဖြန့်ဝေပေးသည်။">
+                                The switchboard behind a multi-shop POS platform — finds each
                                 user's shop from their email, routes them to that shop's own database, and rolls out
                                 updates to every shop from one console.</p>
                         </div>
-                        <span class="work-row-link">View case study <span aria-hidden="true">→</span></span>
+                        <span class="work-row-link"
+                            data-my="အသေးစိတ် ကြည့်ရန် <span aria-hidden='true'>→</span>">View case study <span aria-hidden="true">→</span></span>
                     </a>
 
                     <a class="work-row" href="royal-mingalar.html">
@@ -145,20 +185,25 @@
                                 loading="lazy" decoding="async">
                         </div>
                         <div class="work-row-copy">
-                            <p class="work-kicker">Product · Healthcare</p>
+                            <p class="work-kicker" data-my="ထုတ်ကုန် · ကျန်းမာရေး">Product · Healthcare</p>
                             <h2 class="work-row-title">Royal Mingalar Dental</h2>
-                            <p class="work-row-desc">Patient apps for iOS and Android to track package usage, plus a
+                            <p class="work-row-desc"
+                                data-my="ပက်ကေ့ခ်ျ အသုံးပြုမှုကို ခြေရာခံရန် iOS နှင့် Android လူနာအက်ပ်များ၊ ဖြည့်စွက်အနေဖြင့် ဆေးခန်းအဖွဲ့အတွက် ကလောက်အခြေပြု စီမံခန့်ခွဲမှုစနစ်။">
+                                Patient apps for iOS and Android to track package usage, plus a
                                 cloud-based management system for the clinic team.</p>
                         </div>
-                        <span class="work-row-link">View case study <span aria-hidden="true">→</span></span>
+                        <span class="work-row-link"
+                            data-my="အသေးစိတ် ကြည့်ရန် <span aria-hidden='true'>→</span>">View case study <span aria-hidden="true">→</span></span>
                     </a>
 
                     <div class="work-row work-row--static">
                         <div class="work-row-mark work-row-mark--type work-row-mark--dmtr" aria-hidden="true">D</div>
                         <div class="work-row-copy">
-                            <p class="work-kicker">Brand · Web</p>
+                            <p class="work-kicker" data-my="ဘရန်ဒ် · ဝဘ်">Brand · Web</p>
                             <h2 class="work-row-title">DMTR</h2>
-                            <p class="work-row-desc">A one-page site for a Mandalay growth studio — short-form video
+                            <p class="work-row-desc"
+                                data-my="မန္တလေးရှိ growth studio တစ်ခုအတွက် စာမျက်နှာတစ်ခုတည်း ဝဘ်ဆိုဒ် — ဗီဒီယိုတို ထုတ်လုပ်ရေး အစီအစဉ်များ၊ အိမ်ခြံမြေ အကြံပေးမှုနှင့် တိုက်ရိုက် ဆက်သွယ်နိုင်မှု။">
+                                A one-page site for a Mandalay growth studio — short-form video
                                 packages, property consulting, and direct contact.</p>
                         </div>
                     </div>
@@ -167,12 +212,15 @@
                         rel="noopener noreferrer">
                         <div class="work-row-mark work-row-mark--type work-row-mark--chinese" aria-hidden="true">中</div>
                         <div class="work-row-copy">
-                            <p class="work-kicker">Product · Learning</p>
+                            <p class="work-kicker" data-my="ထုတ်ကုန် · သင်ယူမှု">Product · Learning</p>
                             <h2 class="work-row-title">Chinese Learner</h2>
-                            <p class="work-row-desc">An adaptive Mandarin app — pinyin and tones, spaced review,
+                            <p class="work-row-desc"
+                                data-my="လိုက်လျောညီထွေ ပြောင်းလဲသော တရုတ်စကား (Mandarin) အက်ပ် — pinyin နှင့် အသံတက်အသံကျများ၊ ကြားချိန်ပြန်လည်သုံးသပ်မှု၊ ဉာဏ်စမ်းမေးခွန်းများနှင့် AI စကားပြောဆရာ။">
+                                An adaptive Mandarin app — pinyin and tones, spaced review,
                                 quizzes, and an AI chat teacher.</p>
                         </div>
-                        <span class="work-row-link">View repo <span class="arrow-ne" aria-hidden="true"></span></span>
+                        <span class="work-row-link"
+                            data-my="Repo ကြည့်ရန် <span class='arrow-ne' aria-hidden='true'></span>">View repo <span class="arrow-ne" aria-hidden="true"></span></span>
                     </a>
                 </div>
             </div>
@@ -183,39 +231,45 @@
             <div class="container">
                 <div class="section-head">
                     <div class="section-head-copy">
-                        <h2 class="section-title">Experience</h2>
-                        <p class="section-lede">Where I've worked and what I owned.</p>
+                        <h2 class="section-title" data-my="အတွေ့အကြုံ">Experience</h2>
+                        <p class="section-lede" data-my="ဘယ်မှာ အလုပ်လုပ်ခဲ့ပြီး ဘာတွေကို ကိုယ်တိုင် တာဝန်ယူခဲ့သလဲ။">Where I've worked and what I owned.</p>
                     </div>
                 </div>
 
                 <div class="exp-list">
                     <div class="exp-row">
-                        <p class="exp-period">2024 — Present</p>
+                        <p class="exp-period" data-my="2024 — ယခုအချိန်အထိ">2024 — Present</p>
                         <div class="exp-main">
-                            <h3 class="exp-company">Freelance</h3>
-                            <p class="exp-role">Web Developer &amp; Brand Scaling</p>
+                            <h3 class="exp-company" data-my="လွတ်လပ်အလုပ်">Freelance</h3>
+                            <p class="exp-role" data-my="ဝဘ်ဆိုဒ် ဖန်တီးသူနှင့် ဘရန်ဒ် ချဲ့ထွင်သူ">Web Developer &amp; Brand Scaling</p>
                         </div>
-                        <p class="exp-note">Building websites, POS tools, and brand systems that help small businesses
+                        <p class="exp-note"
+                            data-my="အသေးစား လုပ်ငန်းများ ယုံကြည်စိတ်ချဖွယ် ပုံရိပ်ရှိလာပြီး ကြီးထွားလာစေရန် ဝဘ်ဆိုဒ်များ၊ POS ကိရိယာများနှင့် ဘရန်ဒ်စနစ်များကို ဖန်တီးခြင်း။">
+                            Building websites, POS tools, and brand systems that help small businesses
                             look credible and grow.</p>
                     </div>
 
                     <div class="exp-row">
-                        <p class="exp-period">Client work</p>
+                        <p class="exp-period" data-my="ဖောက်သည်လက်ရာ">Client work</p>
                         <div class="exp-main">
                             <h3 class="exp-company">Royal Mingalar Dental Clinic</h3>
-                            <p class="exp-role">Mobile App &amp; Clinic Management System</p>
+                            <p class="exp-role" data-my="မိုဘိုင်းအက်ပ်နှင့် ဆေးခန်း စီမံခန့်ခွဲမှုစနစ်">Mobile App &amp; Clinic Management System</p>
                         </div>
-                        <p class="exp-note">Built patient apps for iOS and Android to track package usage, plus a
+                        <p class="exp-note"
+                            data-my="ပက်ကေ့ခ်ျ အသုံးပြုမှု ခြေရာခံရန် iOS နှင့် Android လူနာအက်ပ်များနှင့် ဆေးခန်းဝန်ထမ်းများအတွက် ကလောက်အခြေပြု စီမံခန့်ခွဲမှုစနစ်ကို ဖန်တီးခဲ့သည်။">
+                            Built patient apps for iOS and Android to track package usage, plus a
                             cloud-based management system for clinic staff.</p>
                     </div>
 
                     <div class="exp-row">
-                        <p class="exp-period">Client work</p>
+                        <p class="exp-period" data-my="ဖောက်သည်လက်ရာ">Client work</p>
                         <div class="exp-main">
                             <h3 class="exp-company">San School</h3>
-                            <p class="exp-role">Bilingual School Website</p>
+                            <p class="exp-role" data-my="နှစ်ဘာသာသုံး ကျောင်းဝဘ်ဆိုဒ်">Bilingual School Website</p>
                         </div>
-                        <p class="exp-note">Built a Burmese and English school site for a Mandalay campus — admissions,
+                        <p class="exp-note"
+                            data-my="မန္တလေးရှိ ကျောင်းခွဲတစ်ခုအတွက် မြန်မာ-အင်္ဂလိပ် နှစ်ဘာသာသုံး ကျောင်းဝဘ်ဆိုဒ်ကို ဖန်တီးခဲ့သည် — ကျောင်းအပ်နှံမှု၊ ကျောင်းဝင်းဘဝနှင့် ကြေညာချက်များကို တစ်နေရာတည်းတွင်။">
+                            Built a Burmese and English school site for a Mandalay campus — admissions,
                             campus life, and announcements in one place.</p>
                     </div>
 
@@ -228,10 +282,11 @@
         <section class="cta-band">
             <div class="container">
                 <div>
-                    <h2>Have a project in mind?</h2>
-                    <p>I build web products, mobile apps, and the systems behind them.</p>
+                    <h2 data-my="ပရောဂျက်တစ်ခုအတွက် စိတ်ကူးရှိပါသလား။">Have a project in mind?</h2>
+                    <p data-my="ဝဘ်ထုတ်ကုန်များ၊ မိုဘိုင်းအက်ပ်များနှင့် ၎င်းတို့၏ နောက်ကွယ်မှ စနစ်များကို ကျွန်ုပ် ဖန်တီးပါသည်။">I build web products, mobile apps, and the systems behind them.</p>
                 </div>
-                <a href="index.html#contact" class="btn btn--light">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
+                <a href="index.html#contact" class="btn btn--light"
+                    data-my="ဆက်သွယ်ရန် <span class='arrow-ne' aria-hidden='true'></span>">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
             </div>
         </section>
     </main>
@@ -239,11 +294,12 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Saipyaekoko fudoo</p>
-            <p>Mandalay, Myanmar · UTC+6:30</p>
+            <p data-my="မန္တလေး၊ မြန်မာ · UTC+6:30">Mandalay, Myanmar · UTC+6:30</p>
         </div>
     </footer>
 
-    <script src="js/main.js?v=20261115-r8"></script>
+    <script src="js/i18n.js?v=20261226-r1"></script>
+    <script src="js/main.js?v=20261226-r9"></script>
 </body>
 
 </html>

@@ -5,11 +5,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Nova Plus POS — point-of-sale software for mini marts and restaurants, with sales, inventory, and profit reporting in one dashboard. A case study by Saipyaekoko fudoo.">
+        content="Nova Plus POS — point-of-sale software for mini marts and restaurants, with sales, inventory, and profit reporting in one dashboard. A case study by Saipyaekoko fudoo."
+        data-my="Nova Plus POS — မီနီမားကတ်များနှင့် စားသောက်ဆိုင်များအတွက် အရောင်းစနစ် ဆော့ဖ်ဝဲ။ အရောင်းမှတ်တမ်း၊ ကုန်ပစ္စည်းစာရင်းနှင့် အမြတ်အစွန်း အစီရင်ခံစာများကို ဒက်ရှ်ဘုတ်တစ်ခုတည်းတွင်။ Saipyaekoko fudoo ၏ လက်ရာမှတ်တမ်း။">
     <meta name="author" content="Saipyaekoko fudoo">
     <meta name="theme-color" content="#f3f0e9">
     <meta name="color-scheme" content="light">
     <link rel="canonical" href="https://fudoo.xyz/nova-plus-pos.html">
+
+    <!-- Language boot — avoid an English flash when Burmese is remembered -->
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('fudoo-lang') === 'my') document.documentElement.classList.add('lang-booting');
+            } catch (e) {}
+            setTimeout(function () { document.documentElement.classList.remove('lang-booting'); }, 1200);
+        })();
+    </script>
 
     <!-- Favicons -->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
@@ -18,31 +29,35 @@
     <!-- Open Graph -->
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://fudoo.xyz/nova-plus-pos.html">
-    <meta property="og:title" content="Nova Plus POS — Case Study | Saipyaekoko fudoo">
+    <meta property="og:title" content="Nova Plus POS — Case Study | Saipyaekoko fudoo"
+        data-my="Nova Plus POS — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">
     <meta property="og:description"
-        content="A point-of-sale platform for mini marts and restaurants: sales, inventory, and profit reporting in one dashboard.">
+        content="A point-of-sale platform for mini marts and restaurants: sales, inventory, and profit reporting in one dashboard."
+        data-my="မီနီမားကတ်များနှင့် စားသောက်ဆိုင်များအတွက် အရောင်းစနစ် ပလက်ဖောင်း — အရောင်းမှတ်တမ်း၊ ကုန်ပစ္စည်းစာရင်းနှင့် အမြတ်အစွန်း အစီရင်ခံစာများကို ဒက်ရှ်ဘုတ်တစ်ခုတည်းတွင်။">
     <meta property="og:image" content="https://fudoo.xyz/assets/work/nova-pos.jpg">
     <meta property="og:image:width" content="900">
     <meta property="og:image:height" content="473">
-    <meta property="og:image:alt" content="Nova Plus POS dashboard">
+    <meta property="og:image:alt" content="Nova Plus POS dashboard" data-my="Nova Plus POS ဒက်ရှ်ဘုတ်">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Nova Plus POS — Case Study | Saipyaekoko fudoo">
+    <meta name="twitter:title" content="Nova Plus POS — Case Study | Saipyaekoko fudoo"
+        data-my="Nova Plus POS — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">
     <meta name="twitter:description"
-        content="A point-of-sale platform for mini marts and restaurants: sales, inventory, and profit reporting in one dashboard.">
+        content="A point-of-sale platform for mini marts and restaurants: sales, inventory, and profit reporting in one dashboard."
+        data-my="မီနီမားကတ်များနှင့် စားသောက်ဆိုင်များအတွက် အရောင်းစနစ် ပလက်ဖောင်း — အရောင်းမှတ်တမ်း၊ ကုန်ပစ္စည်းစာရင်းနှင့် အမြတ်အစွန်း အစီရင်ခံစာများကို ဒက်ရှ်ဘုတ်တစ်ခုတည်းတွင်။">
     <meta name="twitter:image" content="https://fudoo.xyz/assets/work/nova-pos.jpg">
 
-    <title>Nova Plus POS — Case Study | Saipyaekoko fudoo</title>
+    <title data-my="Nova Plus POS — လက်ရာမှတ်တမ်း | Saipyaekoko fudoo">Nova Plus POS — Case Study | Saipyaekoko fudoo</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r22">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r23">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -64,19 +79,27 @@
 </head>
 
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#main" data-my="အကြောင်းအရာသို့ ကျော်သွားရန်">Skip to content</a>
 
     <!-- Navigation -->
     <nav class="site-nav">
         <div class="container nav-inner">
             <a href="index.html" class="logo">fudoo<span>.</span>xyz</a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#practice">Practice</a></li>
-                <li><a href="work.html" aria-current="page">Work</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html#about" data-my="မိတ်ဆက်">About</a></li>
+                    <li><a href="index.html#practice" data-my="လုပ်ငန်းနယ်ပယ်">Practice</a></li>
+                    <li><a href="work.html" aria-current="page" data-my="လက်ရာများ">Work</a></li>
+                    <li><a href="index.html#contact" data-my="ဆက်သွယ်ရန်">Contact</a></li>
+                </ul>
+                <button class="lang-toggle" type="button" aria-label="Switch to Burmese"
+                    data-my-aria-label="အင်္ဂလိပ်သို့ ပြောင်းရန်">
+                    <span class="lang-opt" data-lang="en">EN</span>
+                    <span class="lang-sep" aria-hidden="true">/</span>
+                    <span class="lang-opt" data-lang="my" lang="my">မြန်မာ</span>
+                </button>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            </div>
         </div>
     </nav>
 
@@ -84,28 +107,32 @@
         <!-- Case study header -->
         <header class="page-header case-header">
             <div class="container">
-                <a href="work.html" class="page-back"><span aria-hidden="true">←</span> All work</a>
-                <p class="eyebrow">Case study — Web product</p>
+                <a href="work.html" class="page-back"
+                    data-my="<span aria-hidden='true'>←</span> လက်ရာအားလုံး"><span aria-hidden="true">←</span> All work</a>
+                <p class="eyebrow" data-my="လက်ရာမှတ်တမ်း — ဝဘ်ထုတ်ကုန်">Case study — Web product</p>
                 <h1 class="page-title case-title">Nova Plus POS</h1>
-                <p class="page-lede">A point-of-sale platform for mini marts and restaurants — sales, inventory, and
+                <p class="page-lede"
+                    data-my="မီနီမားကတ်များနှင့် စားသောက်ဆိုင်များအတွက် အရောင်းစနစ် ပလက်ဖောင်း — အရောင်းမှတ်တမ်း၊ ကုန်ပစ္စည်းစာရင်းနှင့် အမြတ်အစွန်း အစီရင်ခံစာများကို တစ်နေရာတည်းတွင်။">
+                    A point-of-sale platform for mini marts and restaurants — sales, inventory, and
                     profit reporting in one place.</p>
 
-                <dl class="case-meta" aria-label="Project details">
+                <dl class="case-meta" aria-label="Project details" data-my-aria-label="ပရောဂျက် အချက်အလက်များ">
                     <div>
-                        <dt>Client</dt>
+                        <dt data-my="ဖောက်သည်">Client</dt>
                         <dd>Nova Plus POS</dd>
                     </div>
                     <div>
-                        <dt>Platform</dt>
-                        <dd>Web</dd>
+                        <dt data-my="ပလက်ဖောင်း">Platform</dt>
+                        <dd data-my="ဝဘ်">Web</dd>
                     </div>
                     <div>
-                        <dt>Scope</dt>
-                        <dd>POS &amp; reporting</dd>
+                        <dt data-my="နယ်ပယ်">Scope</dt>
+                        <dd data-my="အရောင်းစနစ်နှင့် အစီရင်ခံစာများ">POS &amp; reporting</dd>
                     </div>
                     <div>
-                        <dt>Status</dt>
-                        <dd><a href="https://novapluspos.vercel.app" target="_blank" rel="noopener noreferrer">Live
+                        <dt data-my="အခြေအနေ">Status</dt>
+                        <dd><a href="https://novapluspos.vercel.app" target="_blank" rel="noopener noreferrer"
+                                data-my="အသုံးပြုနိုင်ပြီ <span class='arrow-ne' aria-hidden='true'></span>">Live
                                 <span class="arrow-ne" aria-hidden="true"></span></a></dd>
                     </div>
                 </dl>
@@ -113,15 +140,18 @@
         </header>
 
         <!-- Hero image -->
-        <section class="case-hero" aria-label="Project preview">
+        <section class="case-hero" aria-label="Project preview" data-my-aria-label="ပရောဂျက် အစမ်းကြည့်ရန်">
             <div class="container">
                 <figure class="case-figure">
                     <div class="case-media case-media--screen">
                         <img src="assets/work/nova-pos.jpg"
-                            alt="Nova Plus POS dashboard with daily sales, stock movement, and top products" width="900"
-                            height="473" fetchpriority="high" decoding="async">
+                            alt="Nova Plus POS dashboard with daily sales, stock movement, and top products"
+                            data-my-alt="နေ့စဉ် အရောင်းမှတ်တမ်း၊ ကုန်ပစ္စည်း လှုပ်ရှားမှုနှင့် အရောင်းရဆုံး ထုတ်ကုန်များကို ပြသထားသော Nova Plus POS ဒက်ရှ်ဘုတ်"
+                            width="900" height="473" fetchpriority="high" decoding="async">
                     </div>
-                    <figcaption class="case-caption">Dashboard — daily sales, stock movement, and top products.</figcaption>
+                    <figcaption class="case-caption"
+                        data-my="ဒက်ရှ်ဘုတ် — နေ့စဉ် အရောင်းမှတ်တမ်း၊ ကုန်ပစ္စည်း လှုပ်ရှားမှုနှင့် အရောင်းရဆုံး ထုတ်ကုန်များ။">
+                        Dashboard — daily sales, stock movement, and top products.</figcaption>
                 </figure>
             </div>
         </section>
@@ -131,14 +161,19 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>01</span>
-                    <h2>Overview</h2>
+                    <h2 data-my="ခြုံငုံသုံးသပ်ချက်">Overview</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">A point-of-sale platform for the pace of a shop counter.</p>
-                    <p class="about-copy">Nova Plus POS brings sales, inventory, and profit reporting into one web
+                    <p class="section-lead" data-my="ဆိုင်ကောင်တာ၏ အရှိန်အဟုန်နှင့် ကိုက်ညီအောင် ဖန်တီးထားသော အရောင်းစနစ် ပလက်ဖောင်း။">
+                        A point-of-sale platform for the pace of a shop counter.</p>
+                    <p class="about-copy"
+                        data-my="Nova Plus POS သည် မီနီမားကတ်များနှင့် စားသောက်ဆိုင်များအတွက် အရောင်းမှတ်တမ်း၊ ကုန်ပစ္စည်းစာရင်းနှင့် အမြတ်အစွန်း အစီရင်ခံစာများကို ဝဘ်ဒက်ရှ်ဘုတ်တစ်ခုတည်းတွင် ပေါင်းစပ်ပေးထားသည်။ နေ့စဉ် ကိန်းဂဏန်းများ၊ ကုန်ပစ္စည်း လှုပ်ရှားမှုနှင့် အရောင်းရဆုံး ထုတ်ကုန်များကို တစ်မျက်နှာတည်းတွင် မြင်နိုင်သဖြင့် လုပ်ငန်း၏ နောက်ကွယ်မှ ကိန်းဂဏန်းများကို ဖတ်ရှုရလွယ်ကူသည်။">
+                        Nova Plus POS brings sales, inventory, and profit reporting into one web
                         dashboard for mini marts and restaurants. Daily figures, stock movement, and top products stay
                         in the same view, so the numbers behind the business are easy to read.</p>
-                    <p class="about-copy">The layout puts the headline figures first and the detail underneath — built
+                    <p class="about-copy"
+                        data-my="အဓိက ကိန်းဂဏန်းများကို ရှေ့ဆုံးမှာ ထားပြီး အသေးစိတ်အချက်အလက်များကို အောက်တွင် ဖော်ပြထားသည် — စာရွက်ပေါ်ဇယားကို လေ့လာသကဲ့သို့ မဟုတ်ဘဲ အလုပ်များနေသော နေ့တစ်နေ့တွင် တစ်ချက်ကြည့်ရုံဖြင့် နားလည်နိုင်ရန် ဖန်တီးထားသည်။">
+                        The layout puts the headline figures first and the detail underneath — built
                         to be glanced at during a busy day, not studied like a spreadsheet.</p>
                 </div>
             </div>
@@ -149,25 +184,28 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>02</span>
-                    <h2>What I built</h2>
+                    <h2 data-my="ဖန်တီးခဲ့သည့်အရာများ">What I built</h2>
                 </div>
                 <div class="section-content">
                     <div class="practice-list">
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">01</span>
-                            <h3>Sales dashboard</h3>
-                            <p>Daily sales, transactions, and branch-level figures on one screen.</p>
+                            <h3 data-my="အရောင်းမှတ်တမ်း ဒက်ရှ်ဘုတ်">Sales dashboard</h3>
+                            <p data-my="နေ့စဉ် အရောင်းမှတ်တမ်း၊ အရောင်းအဝယ် အရေအတွက်နှင့် ဆိုင်ခွဲအလိုက် ကိန်းဂဏန်းများကို မျက်နှာပြင်တစ်ခုတည်းတွင်။">
+                                Daily sales, transactions, and branch-level figures on one screen.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">02</span>
-                            <h3>Inventory &amp; stock</h3>
-                            <p>Stock levels and movement, so the team can see what is selling and what needs
+                            <h3 data-my="ကုန်ပစ္စည်းစာရင်းနှင့် လက်ကျန်စာရင်း">Inventory &amp; stock</h3>
+                            <p data-my="ကုန်ပစ္စည်း လက်ကျန်နှင့် လှုပ်ရှားမှုများကို ကြည့်ရှုနိုင်သဖြင့် ဘယ်ပစ္စည်းက ရောင်းကောင်းနေပြီး ဘယ်ပစ္စည်းကို ဂရုစိုက်ရမည်ကို အဖွဲ့သားများ သိရှိနိုင်သည်။">
+                                Stock levels and movement, so the team can see what is selling and what needs
                                 attention.</p>
                         </article>
                         <article class="practice-row">
                             <span class="practice-index" aria-hidden="true">03</span>
-                            <h3>Profit reporting</h3>
-                            <p>Sales and profit reports, plus top-product figures, in the same dashboard.</p>
+                            <h3 data-my="အမြတ်အစွန်း အစီရင်ခံစာများ">Profit reporting</h3>
+                            <p data-my="အရောင်းနှင့် အမြတ်အစွန်း အစီရင်ခံစာများနှင့်အတူ အရောင်းရဆုံး ထုတ်ကုန် ကိန်းဂဏန်းများကို ဒက်ရှ်ဘုတ်တစ်ခုတည်းတွင် ကြည့်ရှုနိုင်သည်။">
+                                Sales and profit reports, plus top-product figures, in the same dashboard.</p>
                         </article>
                     </div>
                 </div>
@@ -179,14 +217,15 @@
             <div class="container section-grid">
                 <div class="section-label">
                     <span>03</span>
-                    <h2>Project links</h2>
+                    <h2 data-my="ပရောဂျက် လင့်ခ်များ">Project links</h2>
                 </div>
                 <div class="section-content">
-                    <p class="section-lead">Explore the live product.</p>
-                    <p class="about-copy">Nova Plus POS is live and can be opened directly in the browser.</p>
+                    <p class="section-lead" data-my="အသုံးပြုနေသော ထုတ်ကုန်ကို လေ့လာကြည့်ပါ။">Explore the live product.</p>
+                    <p class="about-copy" data-my="Nova Plus POS ကို ယခု အသုံးပြုနိုင်ပြီဖြစ်ပြီး ဘရောက်ဇာတွင် တိုက်ရိုက် ဖွင့်ကြည့်နိုင်သည်။">
+                        Nova Plus POS is live and can be opened directly in the browser.</p>
                     <div class="case-actions">
                         <a href="https://novapluspos.vercel.app" class="btn" target="_blank"
-                            rel="noopener noreferrer">Visit Nova Plus POS <span class="arrow-ne" aria-hidden="true"></span></a>
+                            rel="noopener noreferrer" data-my="Nova Plus POS သို့ ဝင်ရန် <span class='arrow-ne' aria-hidden='true'></span>">Visit Nova Plus POS <span class="arrow-ne" aria-hidden="true"></span></a>
                     </div>
                     <!-- Add more project notes, screenshots, or outcomes here. -->
                 </div>
@@ -194,14 +233,14 @@
         </section>
 
         <!-- Project pager -->
-        <nav class="case-pager" aria-label="Project navigation">
+        <nav class="case-pager" aria-label="Project navigation" data-my-aria-label="ပရောဂျက် လမ်းညွှန်">
             <div class="container">
                 <a href="work.html">
-                    <span>Project index</span>
-                    <strong>← All work</strong>
+                    <span data-my="ပရောဂျက် စာရင်း">Project index</span>
+                    <strong data-my="← လက်ရာအားလုံး">← All work</strong>
                 </a>
                 <a href="pos-gateway.html">
-                    <span>Next project</span>
+                    <span data-my="နောက်ထပ် ပရောဂျက်">Next project</span>
                     <strong>POS Gateway →</strong>
                 </a>
             </div>
@@ -211,10 +250,11 @@
         <section class="cta-band">
             <div class="container">
                 <div>
-                    <h2>Have a project in mind?</h2>
-                    <p>I build web products, mobile apps, and the systems behind them.</p>
+                    <h2 data-my="ပရောဂျက်တစ်ခုအတွက် စိတ်ကူးရှိပါသလား။">Have a project in mind?</h2>
+                    <p data-my="ဝဘ်ထုတ်ကုန်များ၊ မိုဘိုင်းအက်ပ်များနှင့် ၎င်းတို့၏ နောက်ကွယ်မှ စနစ်များကို ကျွန်ုပ် ဖန်တီးပါသည်။">I build web products, mobile apps, and the systems behind them.</p>
                 </div>
-                <a href="index.html#contact" class="btn btn--light">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
+                <a href="index.html#contact" class="btn btn--light"
+                    data-my="ဆက်သွယ်ရန် <span class='arrow-ne' aria-hidden='true'></span>">Get in touch <span class="arrow-ne" aria-hidden="true"></span></a>
             </div>
         </section>
     </main>
@@ -222,11 +262,12 @@
     <footer class="site-footer">
         <div class="container footer-inner">
             <p>&copy; 2026 Saipyaekoko fudoo</p>
-            <p>Mandalay, Myanmar · UTC+6:30</p>
+            <p data-my="မန္တလေး၊ မြန်မာ · UTC+6:30">Mandalay, Myanmar · UTC+6:30</p>
         </div>
     </footer>
 
-    <script src="js/main.js?v=20261115-r8"></script>
+    <script src="js/i18n.js?v=20261226-r1"></script>
+    <script src="js/main.js?v=20261226-r9"></script>
 </body>
 
 </html>

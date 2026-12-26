@@ -6,11 +6,21 @@ document.addEventListener('DOMContentLoaded', () => {
     const navLinks = document.querySelector('.nav-links');
 
     if (menuToggle && navLinks) {
+        const label = (en, my) => (document.documentElement.lang === 'my' ? my : en);
+
         const setMenu = (open) => {
             navLinks.classList.toggle('is-open', open);
             menuToggle.setAttribute('aria-expanded', String(open));
-            menuToggle.textContent = open ? 'Close' : 'Menu';
+            menuToggle.textContent = open ? label('Close', 'ပိတ်ရန်') : label('Menu', 'မီနူး');
         };
+
+        setMenu(false);
+
+        document.addEventListener('fudoo:langchange', () => {
+            menuToggle.textContent = navLinks.classList.contains('is-open')
+                ? label('Close', 'ပိတ်ရန်')
+                : label('Menu', 'မီနူး');
+        });
 
         menuToggle.addEventListener('click', () => {
             setMenu(!navLinks.classList.contains('is-open'));
