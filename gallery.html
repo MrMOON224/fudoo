@@ -59,7 +59,7 @@
         href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r24">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r25">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -129,7 +129,8 @@
                 <!--
                     To add a film: copy one .film card and update its .mp4 and poster paths,
                     data-film-format, title, description, duration, specs, alt text and
-                    data-my / data-my-* translations.
+                    data-my / data-my-* translations. When the grid ends with an odd number of
+                    cards, its last card automatically spans the full row as a wide card.
                 -->
 
                 <!-- Featured film -->
@@ -244,6 +245,43 @@
                                 <div>
                                     <dt data-my="ဖော်မတ်">Format</dt>
                                     <dd>720p · 30 fps</dd>
+                                </div>
+                            </dl>
+                            <button class="film-watch" type="button" data-film-open aria-haspopup="dialog"
+                                data-my="ဗီဒီယို ကြည့်ရန် <span aria-hidden='true'>→</span>">Watch film <span aria-hidden="true">→</span></button>
+                        </div>
+                    </article>
+
+                    <article class="film" data-film-src="assets/gallery/mandalay-hill.mp4"
+                        data-film-poster="assets/gallery/mandalay-hill.jpg" data-film-format="1080p · 30 fps">
+                        <button class="film-frame" type="button" data-film-open aria-haspopup="dialog"
+                            aria-label="Play film: Mandalay Hill" data-my-aria-label="ဗီဒီယို ကြည့်ရန် — မန္တလေးတောင်">
+                            <img src="assets/gallery/mandalay-hill.jpg"
+                                alt="The sun rising beside the golden spire of a pagoda tower above the trees of Mandalay Hill"
+                                data-my-alt="မန္တလေးတောင်ရှိ သစ်ပင်များအထက်တွင် ရွှေရောင်ပြာသာဒ်တပ်ထားသော မျှော်စင်ဘေး၌ နေထွက်လာပုံ"
+                                width="1440" height="810" loading="lazy" decoding="async">
+                            <span class="film-play" aria-hidden="true"></span>
+                            <span class="film-time">0:58</span>
+                        </button>
+                        <div class="film-body">
+                            <p class="film-kicker" data-my="04 — ခရီးသွား ဗီဒီယို · နေထွက်ချိန်">04 — Travel film · Sunrise</p>
+                            <h2 class="film-title" data-my="မန္တလေးတောင်">Mandalay Hill</h2>
+                            <p class="film-desc"
+                                data-my="မန္တလေးတောင်ထိပ်က နံနက် 6:34 အချိန် — ရွှေချထားသော ပြာသာဒ်ထီးတော်များ၊ စဉ့်ကွက်အလှဆင်ထားသော မုခ်ခုံးများနှင့် နေရောင်က မြူထုကို ဖောက်ထွင်းလာချိန် အောက်ဘက်က မန္တလေးမြို့ နိုးထလာပုံ။">
+                                Mandalay Hill at 6:34 am — gilded spires, mosaic archways, and the city below
+                                waking up as the sun burns through the haze.</p>
+                            <dl class="film-specs">
+                                <div>
+                                    <dt data-my="ကင်မရာ">Camera</dt>
+                                    <dd>Blackmagic</dd>
+                                </div>
+                                <div>
+                                    <dt data-my="တည်းဖြတ် · အရောင်ခြယ်">Edit &amp; grade</dt>
+                                    <dd>DaVinci Resolve</dd>
+                                </div>
+                                <div>
+                                    <dt data-my="ဖော်မတ်">Format</dt>
+                                    <dd>1080p · 30 fps</dd>
                                 </div>
                             </dl>
                             <button class="film-watch" type="button" data-film-open aria-haspopup="dialog"

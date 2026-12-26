@@ -2713,6 +2713,23 @@ html[lang="my"] .gw-flow-tag {
   border-top: 1px solid var(--line);
 }
 
+/* Odd last film — spans the row as a wide card: poster left, copy right */
+.film-grid > .film:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(24px, 3.6vw, 48px);
+  align-items: start;
+}
+
+.film-grid > .film:last-child:nth-child(odd) .film-body {
+  padding-top: 0;
+}
+
+.film-grid > .film:last-child:nth-child(odd) .film-title {
+  font-size: clamp(2rem, 3.4vw, 3.2rem);
+}
+
 /* Film player dialog */
 html.is-film-open,
 html.is-film-open body {
@@ -2827,6 +2844,16 @@ html.is-film-open body {
 }
 
 /* Gallery responsive */
+@media (max-width: 1100px) {
+  .film-grid > .film:last-child:nth-child(odd) {
+    display: block;
+  }
+
+  .film-grid > .film:last-child:nth-child(odd) .film-body {
+    padding-top: clamp(18px, 2.2vw, 26px);
+  }
+}
+
 @media (max-width: 860px) {
   .film--featured .film-body {
     grid-template-columns: 1fr;
