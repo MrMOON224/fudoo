@@ -59,7 +59,7 @@
         href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Noto+Sans+Myanmar:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="./css/styles.css?v=20261226-r25">
+    <link rel="stylesheet" href="./css/styles.css?v=20261226-r26">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -129,8 +129,10 @@
                 <!--
                     To add a film: copy one .film card and update its .mp4 and poster paths,
                     data-film-format, title, description, duration, specs, alt text and
-                    data-my / data-my-* translations. When the grid ends with an odd number of
-                    cards, its last card automatically spans the full row as a wide card.
+                    data-my / data-my-* translations. Add data-film-orientation="portrait"
+                    to vertical 9:16 films so they open in the portrait player. When the grid
+                    ends with an odd number of cards, its last card automatically spans the
+                    full row as a wide card.
                 -->
 
                 <!-- Featured film -->
@@ -288,6 +290,86 @@
                                 data-my="ဗီဒီယို ကြည့်ရန် <span aria-hidden='true'>→</span>">Watch film <span aria-hidden="true">→</span></button>
                         </div>
                     </article>
+
+                    <article class="film" data-film-src="assets/gallery/san-pos.mp4"
+                        data-film-poster="assets/gallery/san-pos.jpg" data-film-format="9:16 · 60 fps"
+                        data-film-orientation="portrait">
+                        <button class="film-frame" type="button" data-film-open aria-haspopup="dialog"
+                            aria-label="Play film: San POS" data-my-aria-label="ဗီဒီယို ကြည့်ရန် — San POS">
+                            <img src="assets/gallery/san-pos.jpg"
+                                alt="A smiling young man in a striped shirt talking with a friend beside a lake at dusk, in a TikTok skit for San POS"
+                                data-my-alt="San POS အတွက် TikTok ဟာသဇာတ်လမ်းတိုထဲမှ ညနေခင်း ကန်ဘေးတွင် သူငယ်ချင်းနှင့် စကားပြောနေသော အစင်းကျားရှပ်အင်္ကျီဝတ် လူငယ်"
+                                width="1600" height="900" loading="lazy" decoding="async">
+                            <span class="film-badge" data-my="TikTok ဗီဒီယို">TikTok film</span>
+                            <span class="film-play" aria-hidden="true"></span>
+                            <span class="film-time">0:46</span>
+                        </button>
+                        <div class="film-body">
+                            <p class="film-kicker" data-my="05 — ဘရန်ဒ် ချဲ့ထွင်မှု · San POS">05 — Brand scaling · San POS</p>
+                            <h2 class="film-title" data-my="San POS">San POS</h2>
+                            <p class="film-desc"
+                                data-my="San POS point-of-sale software အတွက် ဟာသဇာတ်လမ်းတိုအသွင်ဖြင့် ဖန်တီးထားသော ဒေါင်လိုက် TikTok ဗီဒီယို။ ဟိုတယ်စားပွဲမှ မြို့ရိုးဟောင်းအထိ အရောင်းကောင်တာကို ဖုန်းနဲ့ tablet ပေါ်မှာ ရွှေ့လိုက်ပြီး thermal printer ပါလိုက်ပါလာပုံကို ဟာသဖြင့် ပြသထားသည်။">
+                                A comedy-led TikTok spot for San POS point-of-sale software — made vertical for
+                                the feed. The crew takes the till out of the shop, from a hotel desk to the old city
+                                wall, ringing up sales on a phone and tablet with a thermal printer along for the ride.</p>
+                            <dl class="film-specs">
+                                <div>
+                                    <dt data-my="အပ်နှံသူ">Client</dt>
+                                    <dd>San POS</dd>
+                                </div>
+                                <div>
+                                    <dt data-my="တာဝန်">Role</dt>
+                                    <dd data-my="ဘရန်ဒ် ချဲ့ထွင်မှု · TikTok">Brand scaling · TikTok</dd>
+                                </div>
+                                <div>
+                                    <dt data-my="ဖော်မတ်">Format</dt>
+                                    <dd>9:16 · 60 fps</dd>
+                                </div>
+                            </dl>
+                            <button class="film-watch" type="button" data-film-open aria-haspopup="dialog"
+                                data-my="ဗီဒီယို ကြည့်ရန် <span aria-hidden='true'>→</span>">Watch film <span aria-hidden="true">→</span></button>
+                        </div>
+                    </article>
+
+                    <article class="film" data-film-src="assets/gallery/manwe-plastic.mp4"
+                        data-film-poster="assets/gallery/manwe-plastic.jpg" data-film-format="9:16 · 30 fps"
+                        data-film-orientation="portrait">
+                        <button class="film-frame" type="button" data-film-open aria-haspopup="dialog"
+                            aria-label="Play film: Manwe Plastic" data-my-aria-label="ဗီဒီယို ကြည့်ရန် — မနွယ်ပလပ်စတစ်">
+                            <img src="assets/gallery/manwe-plastic.jpg"
+                                alt="A factory worker at Manwe Plastic inspecting a clear plastic cup in front of a machine"
+                                data-my-alt="Manwe Plastic စက်ရုံတွင် စက်ရှေ့၌ ကြည်လင်သော ပလပ်စတစ်ခွက်ကို စစ်ဆေးနေသော အလုပ်သမား"
+                                width="1600" height="900" loading="lazy" decoding="async">
+                            <span class="film-badge" data-my="TikTok ဗီဒီယို">TikTok film</span>
+                            <span class="film-play" aria-hidden="true"></span>
+                            <span class="film-time">0:26</span>
+                        </button>
+                        <div class="film-body">
+                            <p class="film-kicker" data-my="06 — ဘရန်ဒ် ချဲ့ထွင်မှု · မနွယ်ပလပ်စတစ်">06 — Brand scaling · Manwe Plastic</p>
+                            <h2 class="film-title" data-my="မနွယ်ပလပ်စတစ်">Manwe Plastic</h2>
+                            <p class="film-desc"
+                                data-my="မန္တလေးမြို့မှ ပလပ်စတစ်ဘူးခွံ ထုတ်လုပ်ဖြန့်ဖြူးသူ Manwe Plastic အတွက် စက်ရုံကြမ်းပြင်မှ ဒေါင်လိုက် TikTok ဗီဒီယို — လက်ဖြင့် စစ်ဆေးနေသော ကြည်လင်သည့် ပလပ်စတစ်ဘူးများ၊ လည်ပတ်နေသော စက်များနှင့် အလုပ်များနေသော ထုတ်လုပ်မှုလိုင်း။">
+                                A factory-floor TikTok film for Manwe Plastic, the Mandalay plastic-container maker
+                                and wholesaler — clear cups checked by hand, machines running and the line in full
+                                swing, cut for the feed.</p>
+                            <dl class="film-specs">
+                                <div>
+                                    <dt data-my="အပ်နှံသူ">Client</dt>
+                                    <dd data-my="မနွယ်ပလပ်စတစ်">Manwe Plastic</dd>
+                                </div>
+                                <div>
+                                    <dt data-my="တာဝန်">Role</dt>
+                                    <dd data-my="ဘရန်ဒ် ချဲ့ထွင်မှု · TikTok">Brand scaling · TikTok</dd>
+                                </div>
+                                <div>
+                                    <dt data-my="ဖော်မတ်">Format</dt>
+                                    <dd>9:16 · 30 fps</dd>
+                                </div>
+                            </dl>
+                            <button class="film-watch" type="button" data-film-open aria-haspopup="dialog"
+                                data-my="ဗီဒီယို ကြည့်ရန် <span aria-hidden='true'>→</span>">Watch film <span aria-hidden="true">→</span></button>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -370,7 +452,7 @@
 
     <script src="js/i18n.js?v=20261226-r1"></script>
     <script src="js/main.js?v=20261226-r9"></script>
-    <script src="js/gallery.js?v=20261226-r1"></script>
+    <script src="js/gallery.js?v=20261226-r2"></script>
 </body>
 
 </html>

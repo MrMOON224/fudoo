@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const openFilm = (card) => {
         activeCard = card;
         copyText(card);
+        dialog.dataset.orientation = card.dataset.filmOrientation || 'landscape';
 
         video.pause();
         video.setAttribute('poster', card.dataset.filmPoster || '');

@@ -2843,6 +2843,30 @@ html.is-film-open body {
   line-height: 1.65;
 }
 
+/* Portrait films — vertical TikTok work plays in a portrait player */
+.film-dialog[data-orientation="portrait"] {
+  width: min(430px, calc(100vw - 20px));
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.film-dialog[data-orientation="portrait"] .film-dialog-bar {
+  border-bottom: 1px solid rgba(243, 240, 233, 0.14);
+}
+
+.film-dialog[data-orientation="portrait"] .film-dialog-video {
+  width: auto;
+  max-width: 100%;
+  height: min(60vh, 720px);
+  max-height: none;
+  aspect-ratio: 9 / 16;
+  margin-inline: auto;
+}
+
+.film-dialog[data-orientation="portrait"] .film-dialog-desc {
+  color: rgba(243, 240, 233, 0.76);
+}
+
 /* Gallery responsive */
 @media (max-width: 1100px) {
   .film-grid > .film:last-child:nth-child(odd) {
