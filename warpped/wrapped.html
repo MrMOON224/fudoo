@@ -12,12 +12,14 @@
     <meta name="color-scheme" content="dark">
     <meta name="robots" content="noindex">
 
-    <!-- Language boot — avoid an English flash when Burmese is remembered -->
+    <!-- Language boot — the deck opens in Burmese unless English was chosen here -->
     <script>
         (function () {
             try {
-                if (localStorage.getItem('fudoo-lang') === 'my') document.documentElement.classList.add('lang-booting');
-            } catch (e) {}
+                if (localStorage.getItem('fudoo-wrapped-lang') !== 'en') document.documentElement.classList.add('lang-booting');
+            } catch (e) {
+                document.documentElement.classList.add('lang-booting');
+            }
             setTimeout(function () { document.documentElement.classList.remove('lang-booting'); }, 1200);
         })();
     </script>
@@ -906,7 +908,7 @@
         </section>
     </main>
 
-    <script src="../js/i18n.js?v=20261226-r1"></script>
+    <script src="./wrapped-i18n.js?v=20261227-r1"></script>
     <script src="../js/main.js?v=20261226-r9"></script>
     <script src="./wrapped.js?v=20261227-r5"></script>
 </body>
