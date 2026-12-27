@@ -38,7 +38,7 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="../css/styles.css?v=20261226-r26">
-    <link rel="stylesheet" href="./wrapped.css?v=20261227-r5">
+    <link rel="stylesheet" href="./wrapped.css?v=20261227-r7">
 </head>
 
 <body class="wrapped-page">
@@ -62,7 +62,7 @@
         <h1 class="w-sr">fudoo.wrapped — Saipyaekoko fudoo, 18</h1>
 
         <section class="w-stage" aria-label="fudoo.wrapped story cards" data-my-aria-label="fudoo.wrapped ဇာတ်လမ်းကတ်များ">
-            <div class="w-progress" data-progress role="progressbar" aria-valuemin="1" aria-valuemax="25"
+            <div class="w-progress" data-progress role="progressbar" aria-valuemin="1" aria-valuemax="21"
                 aria-valuenow="1" aria-label="Card progress" data-my-aria-label="ကတ် တိုးတက်မှု"></div>
 
             <div class="w-deck" id="w-deck" role="group" aria-roledescription="card deck"
@@ -108,7 +108,6 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
                 <!-- 02 · Age -->
@@ -137,7 +136,6 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
                 <!-- 03 · Self-directed -->
@@ -168,132 +166,83 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 04 · Four practices -->
-                <article class="w-card w-card--purple w-card--stat" data-card-id="four-practices"
-                    data-card-kind="stat" data-card-name="4 practices" data-card-name-my="လုပ်ငန်းနယ်ပယ် ၄ ခု"
+                <!-- 04 · Four practices — all four on one card -->
+                <article class="w-card w-card--purple w-card--practices" data-card-id="four-practices"
+                    data-card-kind="practices"
+                    data-card-name="4 practices — Web development, Brand scaling, Market trading, Fudoo Method"
+                    data-card-name-my="လုပ်ငန်းနယ်ပယ် ၄ ခု — ဝဘ်ဆိုဒ် ဖန်တီးခြင်း၊ ဘရန်ဒ် ချဲ့ထွင်ခြင်း၊ ဈေးကွက် ရောင်းဝယ်ခြင်း၊ Fudoo Method"
                     data-like-tag="4 practices" data-like-tag-my="နယ်ပယ် ၄ ခု" aria-roledescription="card">
-                    <div class="w-card-inner">
-                        <p class="w-kicker" data-my="ကျွန်ုပ် လုပ်ကိုင်သည်များ">What I do</p>
-                        <div class="w-stat-main w-stat-main--tight">
-                            <p class="w-huge w-huge--md" aria-hidden="true">4</p>
-                            <h2 class="w-headline" data-my="လုပ်ငန်းနယ်ပယ်များ။">practices.</h2>
+                    <div class="w-card-inner w-card-inner--practices">
+                        <div class="w-practices-head">
+                            <div>
+                                <p class="w-kicker" data-my="ကျွန်ုပ် လုပ်ကိုင်သည်များ">What I do</p>
+                                <h2 class="w-practices-title">
+                                    <span class="w-practices-num" aria-hidden="true">4</span>
+                                    <span data-my="လုပ်ငန်းနယ်ပယ်များ။">practices.</span>
+                                </h2>
+                            </div>
+                            <p class="w-practices-lede"
+                                data-my="လုပ်ငန်းနယ်ပယ် လေးခု၊ စံနှုန်းတစ်ခုတည်း — အသုံးပြုသည့်အခါ ခိုင်မာတည်တံ့သော ရှင်းလင်းသည့် စနစ်များ။">
+                                Four practices, one standard: clear systems that hold up in use.</p>
                         </div>
-                        <p class="w-lede"
-                            data-my="လုပ်ငန်းနယ်ပယ် လေးခု၊ စံနှုန်းတစ်ခုတည်း — အသုံးပြုသည့်အခါ ခိုင်မာတည်တံ့သော ရှင်းလင်းသည့် စနစ်များ။">
-                            Four practices, one standard: clear systems that hold up in use.</p>
-                        <ol class="w-index-list">
-                            <li><span>01</span><strong data-my="ဝဘ်ဆိုဒ် ဖန်တီးခြင်း">Web development</strong></li>
-                            <li><span>02</span><strong data-my="ဘရန်ဒ် ချဲ့ထွင်ခြင်း">Brand scaling</strong></li>
-                            <li><span>03</span><strong data-my="ဈေးကွက် ရောင်းဝယ်ခြင်း">Market trading</strong></li>
-                            <li><span>04</span><strong>Fudoo Method</strong></li>
+                        <ol class="w-practice-grid">
+                            <li class="w-practice-tile w-practice-tile--web">
+                                <div class="w-practice-top">
+                                    <span class="w-practice-ord" aria-hidden="true">01</span>
+                                    <h3 class="w-practice-name" data-my="ဝဘ်ဆိုဒ် ဖန်တီးခြင်း">Web development</h3>
+                                </div>
+                                <p class="w-practice-desc"
+                                    data-my="ခေတ်မီ JavaScript ဖြင့် ဖန်တီးထားသော မျက်နှာပြင်အလိုက် လိုက်လျောညီထွေဖြစ်သည့် ဝဘ်ဆိုဒ်များ၊ ဝဘ်အက်ပ်များနှင့် အွန်လိုင်းဆိုင်များ။ အသုံးပြုရလွယ်ကူပြီး လျင်မြန်ကာ ထိန်းသိမ်းရလွယ်ကူသည်။">
+                                    Responsive websites, web apps, and storefronts built with modern JavaScript.
+                                    Accessible, fast, and straightforward to maintain.</p>
+                            </li>
+                            <li class="w-practice-tile w-practice-tile--brand">
+                                <div class="w-practice-top">
+                                    <span class="w-practice-ord" aria-hidden="true">02</span>
+                                    <h3 class="w-practice-name" data-my="ဘရန်ဒ် ချဲ့ထွင်ခြင်း">Brand scaling</h3>
+                                </div>
+                                <p class="w-practice-desc"
+                                    data-my="တည်ထောင်ပြီးသား ပုံရိပ်ရှိပြီး ကြီးထွားလိုသော အသေးစား လုပ်ငန်းများအတွက် ကိုယ်ပိုင်လက္ခဏာ၊ သတင်းစကားနှင့် ဒစ်ဂျစ်တယ် ပုံရိပ်ဖော်ဆောင်မှု။">
+                                    Identity, messaging, and digital presence for small businesses that need to look
+                                    established and grow.</p>
+                            </li>
+                            <li class="w-practice-tile w-practice-tile--trading">
+                                <div class="w-practice-top">
+                                    <span class="w-practice-ord" aria-hidden="true">03</span>
+                                    <h3 class="w-practice-name" data-my="ဈေးကွက် ရောင်းဝယ်ခြင်း">Market trading</h3>
+                                </div>
+                                <p class="w-practice-desc"
+                                    data-my="ကမ္ဘာ့ဈေးကွက်များတွင် စနစ်တကျ ခွဲခြမ်းစိတ်ဖြာပြီး ဆောင်ရွက်ခြင်း — ဈေးနှုန်းလှုပ်ရှားမှုနှင့် အန္တရာယ်စီမံခန့်ခွဲမှုကို အဓိကထားသည်။">
+                                    Systematic analysis and execution in global markets, with a focus on price action
+                                    and risk management.</p>
+                            </li>
+                            <li class="w-practice-tile w-practice-tile--method">
+                                <div class="w-practice-top">
+                                    <span class="w-practice-ord" aria-hidden="true">04</span>
+                                    <h3 class="w-practice-name">Fudoo Method</h3>
+                                    <img class="w-practice-mark" src="../assets/fudoo-method-logo.webp" alt="" width="96"
+                                        height="96" loading="lazy" decoding="async" draggable="false">
+                                </div>
+                                <p class="w-practice-desc"
+                                    data-my="ဆိုရှယ်မီဒီယာ ပလက်ဖောင်းများအတွက် အရည်အသွေးမြင့် ဗီဒီယို ပေးပို့ခြင်း — အသေးစိတ်အချက်အလက်များ ဖိသိပ်မှုကို ခံနိုင်ရည်ရှိစေရန် master ပြုလုပ်ခြင်း၊ encode လုပ်ခြင်းနှင့် upload တင်ခြင်း။">
+                                    High-quality video delivery for social platforms — master, encode, and upload so
+                                    the detail survives compression.</p>
+                                <div class="w-practice-foot">
+                                    <span class="w-practice-meta" data-my="1080p / 60fps မာစတာ · ကွန်ပျူတာကို အဓိကထား">1080p / 60fps
+                                        master · Desktop-first</span>
+                                    <a class="w-practice-cta" href="../fudoo-method.html"
+                                        data-my="နည်းလမ်းကို ဖတ်ရန် <span aria-hidden='true'>→</span>">Read the method
+                                        <span aria-hidden="true">→</span></a>
+                                </div>
+                            </li>
                         </ol>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 05 · Practice — Web development -->
-                <article class="w-card w-card--cyan w-card--practice" data-card-id="practice-web" data-card-kind="practice"
-                    data-card-name="Practice 01 — Web development"
-                    data-card-name-my="နယ်ပယ် 01 — ဝဘ်ဆိုဒ် ဖန်တီးခြင်း" data-like-tag="Web development"
-                    data-like-tag-my="ဝဘ်ဆိုဒ် ဖန်တီးခြင်း" aria-roledescription="card">
-                    <div class="w-card-inner">
-                        <p class="w-kicker" data-my="နယ်ပယ် 01 / 04">Practice 01 / 04</p>
-                        <p class="w-ordinal" aria-hidden="true">01</p>
-                        <div class="w-practice-copy">
-                            <h2 class="w-title w-title--lg" data-my="ဝဘ်ဆိုဒ် ဖန်တီးခြင်း">Web development</h2>
-                            <p class="w-lede"
-                                data-my="ခေတ်မီ JavaScript ဖြင့် ဖန်တီးထားသော မျက်နှာပြင်အလိုက် လိုက်လျောညီထွေဖြစ်သည့် ဝဘ်ဆိုဒ်များ၊ ဝဘ်အက်ပ်များနှင့် အွန်လိုင်းဆိုင်များ။ အသုံးပြုရလွယ်ကူပြီး လျင်မြန်ကာ ထိန်းသိမ်းရလွယ်ကူသည်။">
-                                Responsive websites, web apps, and storefronts built with modern JavaScript.
-                                Accessible, fast, and straightforward to maintain.</p>
-                        </div>
-                    </div>
-                    <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
-                </article>
-
-                <!-- 06 · Practice — Brand scaling -->
-                <article class="w-card w-card--pink w-card--practice" data-card-id="practice-brand"
-                    data-card-kind="practice" data-card-name="Practice 02 — Brand scaling"
-                    data-card-name-my="နယ်ပယ် 02 — ဘရန်ဒ် ချဲ့ထွင်ခြင်း" data-like-tag="Brand scaling"
-                    data-like-tag-my="ဘရန်ဒ် ချဲ့ထွင်ခြင်း" aria-roledescription="card">
-                    <div class="w-card-inner">
-                        <p class="w-kicker" data-my="နယ်ပယ် 02 / 04">Practice 02 / 04</p>
-                        <p class="w-ordinal" aria-hidden="true">02</p>
-                        <div class="w-practice-copy">
-                            <h2 class="w-title w-title--lg" data-my="ဘရန်ဒ် ချဲ့ထွင်ခြင်း">Brand scaling</h2>
-                            <p class="w-lede"
-                                data-my="တည်ထောင်ပြီးသား ပုံရိပ်ရှိပြီး ကြီးထွားလိုသော အသေးစား လုပ်ငန်းများအတွက် ကိုယ်ပိုင်လက္ခဏာ၊ သတင်းစကားနှင့် ဒစ်ဂျစ်တယ် ပုံရိပ်ဖော်ဆောင်မှု။">
-                                Identity, messaging, and digital presence for small businesses that need to look
-                                established and grow.</p>
-                        </div>
-                    </div>
-                    <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
-                </article>
-
-                <!-- 07 · Practice — Market trading -->
-                <article class="w-card w-card--lime w-card--practice" data-card-id="practice-trading"
-                    data-card-kind="practice" data-card-name="Practice 03 — Market trading"
-                    data-card-name-my="နယ်ပယ် 03 — ဈေးကွက် ရောင်းဝယ်ခြင်း" data-like-tag="Market trading"
-                    data-like-tag-my="ဈေးကွက် ရောင်းဝယ်ခြင်း" aria-roledescription="card">
-                    <div class="w-card-inner">
-                        <p class="w-kicker" data-my="နယ်ပယ် 03 / 04">Practice 03 / 04</p>
-                        <p class="w-ordinal" aria-hidden="true">03</p>
-                        <div class="w-practice-copy">
-                            <h2 class="w-title w-title--lg" data-my="ဈေးကွက် ရောင်းဝယ်ခြင်း">Market trading</h2>
-                            <p class="w-lede"
-                                data-my="ကမ္ဘာ့ဈေးကွက်များတွင် စနစ်တကျ ခွဲခြမ်းစိတ်ဖြာပြီး ဆောင်ရွက်ခြင်း — ဈေးနှုန်းလှုပ်ရှားမှုနှင့် အန္တရာယ်စီမံခန့်ခွဲမှုကို အဓိကထားသည်။">
-                                Systematic analysis and execution in global markets, with a focus on price action
-                                and risk management.</p>
-                        </div>
-                    </div>
-                    <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
-                </article>
-
-                <!-- 08 · Practice — Fudoo Method -->
-                <article class="w-card w-card--ink w-card--practice w-card--method" data-card-id="practice-method"
-                    data-card-kind="practice" data-card-name="Practice 04 — Fudoo Method"
-                    data-card-name-my="နယ်ပယ် 04 — Fudoo Method" data-like-tag="Fudoo Method" data-like-tag-my="Fudoo Method"
-                    aria-roledescription="card">
-                    <div class="w-card-inner">
-                        <div class="w-card-head">
-                            <p class="w-kicker" data-my="နယ်ပယ် 04 / 04">Practice 04 / 04</p>
-                            <img class="w-mark" src="../assets/fudoo-method-logo.webp" alt="" width="96" height="96"
-                                loading="lazy" decoding="async" draggable="false">
-                        </div>
-                        <p class="w-ordinal" aria-hidden="true">04</p>
-                        <div class="w-practice-copy">
-                            <h2 class="w-title w-title--lg">Fudoo Method</h2>
-                            <p class="w-lede"
-                                data-my="ဆိုရှယ်မီဒီယာ ပလက်ဖောင်းများအတွက် အရည်အသွေးမြင့် ဗီဒီယို ပေးပို့ခြင်း — အသေးစိတ်အချက်အလက်များ ဖိသိပ်မှုကို ခံနိုင်ရည်ရှိစေရန် master ပြုလုပ်ခြင်း၊ encode လုပ်ခြင်းနှင့် upload တင်ခြင်း။">
-                                High-quality video delivery for social platforms — master, encode, and upload so
-                                the detail survives compression.</p>
-                            <p class="w-small-meta" data-my="1080p / 60fps မာစတာ · ကွန်ပျူတာကို အဓိကထား">1080p / 60fps
-                                master · Desktop-first</p>
-                            <ol class="w-step-chips" aria-label="Five steps" data-my-aria-label="အဆင့် ငါးဆင့်">
-                                <li data-my="01 မာစတာ">01 Master</li>
-                                <li data-my="02 အန်ကုဒ်">02 Encode</li>
-                                <li data-my="03 အပ်လုဒ်">03 Upload</li>
-                                <li data-my="04 ဆက်တင်">04 Settings</li>
-                                <li data-my="05 စစ်ဆေးခြင်း">05 Verify</li>
-                            </ol>
-                            <div class="w-cta-row">
-                                <a class="w-cta w-cta--light" href="../fudoo-method.html"
-                                    data-my="နည်းလမ်းကို ဖတ်ရန် <span aria-hidden='true'>→</span>">Read the method
-                                    <span aria-hidden="true">→</span></a>
-                            </div>
-                        </div>
-                    </div>
-                    <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
-                </article>
-
-                <!-- 09 · Six films -->
+                <!-- 05 · Six films -->
                 <article class="w-card w-card--cream w-card--stat w-card--films-intro" data-card-id="films-intro"
                     data-card-kind="films-intro" data-card-name="6 films" data-card-name-my="ဗီဒီယို ၆ ခု"
                     data-like-tag="6 films" data-like-tag-my="ဗီဒီယို ၆ ခု" aria-roledescription="card">
@@ -322,10 +271,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 10 · Film — Golden Hour -->
+                <!-- 06 · Film — Golden Hour -->
                 <article class="w-card w-card--amber w-card--film" data-card-id="film-golden-hour" data-card-kind="film"
                     data-big="01"
                     data-card-name="Film — Golden Hour" data-card-name-my="ဗီဒီယို — ရွှေရောင်အလင်းချိန်"
@@ -363,10 +311,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 11 · Film — Dusk Ride -->
+                <!-- 07 · Film — Dusk Ride -->
                 <article class="w-card w-card--indigo w-card--film" data-card-id="film-dusk-ride" data-card-kind="film"
                     data-big="02"
                     data-card-name="Film — Dusk Ride" data-card-name-my="ဗီဒီယို — နေဝင်ခရီး" data-like-tag="Dusk Ride"
@@ -403,10 +350,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 12 · Film — Off the Road -->
+                <!-- 08 · Film — Off the Road -->
                 <article class="w-card w-card--forest w-card--film" data-card-id="film-off-the-road"
                     data-card-kind="film" data-big="03" data-card-name="Film — Off the Road"
                     data-card-name-my="ဗီဒီယို — လမ်းပြင်ပ" data-like-tag="Off the Road" data-like-tag-my="လမ်းပြင်ပ"
@@ -444,10 +390,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 13 · Film — Mandalay Hill -->
+                <!-- 09 · Film — Mandalay Hill -->
                 <article class="w-card w-card--sun w-card--film" data-card-id="film-mandalay-hill"
                     data-card-kind="film" data-big="04" data-card-name="Film — Mandalay Hill"
                     data-card-name-my="ဗီဒီယို — မန္တလေးတောင်" data-like-tag="Mandalay Hill"
@@ -485,10 +430,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 14 · Film — San POS -->
+                <!-- 10 · Film — San POS -->
                 <article class="w-card w-card--cobalt w-card--film" data-card-id="film-san-pos" data-card-kind="film"
                     data-big="05"
                     data-card-name="Film — San POS" data-card-name-my="ဗီဒီယို — San POS" data-like-tag="San POS"
@@ -526,10 +470,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 15 · Film — Manwe Plastic -->
+                <!-- 11 · Film — Manwe Plastic -->
                 <article class="w-card w-card--cyan w-card--film" data-card-id="film-manwe-plastic"
                     data-card-kind="film" data-big="06" data-card-name="Film — Manwe Plastic"
                     data-card-name-my="ဗီဒီယို — မနွယ်ပလပ်စတစ်" data-like-tag="Manwe Plastic"
@@ -568,10 +511,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 16 · Seven builds -->
+                <!-- 12 · Seven builds -->
                 <article class="w-card w-card--green w-card--stat w-card--builds-intro" data-card-id="builds-intro"
                     data-card-kind="builds-intro" data-card-name="7 builds" data-card-name-my="လက်ရာ ၇ ခု"
                     data-like-tag="7 builds" data-like-tag-my="လက်ရာ ၇ ခု" aria-roledescription="card">
@@ -592,10 +534,9 @@
                         </ol>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 17 · Work — The Fudoo Method -->
+                <!-- 13 · Work — The Fudoo Method -->
                 <article class="w-card w-card--ink w-card--work w-card--method-work" data-card-id="work-fudoo-method"
                     data-card-kind="work" data-card-name="Build 01 — The Fudoo Method"
                     data-card-name-my="လက်ရာ 01 — The Fudoo Method" data-like-tag="The Fudoo Method"
@@ -627,10 +568,9 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 18 · Work — San School -->
+                <!-- 14 · Work — San School -->
                 <article class="w-card w-card--cobalt w-card--work" data-card-id="work-san-school"
                     data-card-kind="work" data-card-name="Build 02 — San School"
                     data-card-name-my="လက်ရာ 02 — San School" data-like-tag="San School" data-like-tag-my="San School"
@@ -654,10 +594,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 19 · Work — Nova Plus POS -->
+                <!-- 15 · Work — Nova Plus POS -->
                 <article class="w-card w-card--cyan w-card--work" data-card-id="work-nova-plus-pos"
                     data-card-kind="work" data-card-name="Build 03 — Nova Plus POS"
                     data-card-name-my="လက်ရာ 03 — Nova Plus POS" data-like-tag="Nova Plus POS"
@@ -682,10 +621,9 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 20 · Work — POS Gateway -->
+                <!-- 16 · Work — POS Gateway -->
                 <article class="w-card w-card--purple w-card--work" data-card-id="work-pos-gateway"
                     data-card-kind="work" data-card-name="Build 04 — POS Gateway"
                     data-card-name-my="လက်ရာ 04 — POS Gateway" data-like-tag="POS Gateway"
@@ -711,10 +649,9 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 21 · Work — Royal Mingalar Dental -->
+                <!-- 17 · Work — Royal Mingalar Dental -->
                 <article class="w-card w-card--cream w-card--work" data-card-id="work-royal-mingalar"
                     data-card-kind="work" data-card-name="Build 05 — Royal Mingalar Dental"
                     data-card-name-my="လက်ရာ 05 — Royal Mingalar Dental" data-like-tag="Royal Mingalar Dental"
@@ -737,10 +674,9 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 22 · Work — DMTR -->
+                <!-- 18 · Work — DMTR -->
                 <article class="w-card w-card--pink w-card--work" data-card-id="work-dmtr" data-card-kind="work"
                     data-card-name="Build 06 — DMTR" data-card-name-my="လက်ရာ 06 — DMTR" data-like-tag="DMTR"
                     data-like-tag-my="DMTR" aria-roledescription="card">
@@ -762,10 +698,9 @@
                         </ul>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 23 · Work — Chinese Learner -->
+                <!-- 19 · Work — Chinese Learner -->
                 <article class="w-card w-card--yellow w-card--work" data-card-id="work-chinese-learner"
                     data-card-kind="work" data-card-name="Build 07 — Chinese Learner"
                     data-card-name-my="လက်ရာ 07 — Chinese Learner" data-like-tag="Chinese Learner"
@@ -789,10 +724,9 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 24 · Off the clock -->
+                <!-- 20 · Off the clock -->
                 <article class="w-card w-card--lime w-card--life" data-card-id="off-the-clock" data-card-kind="life"
                     data-card-name="Off the clock" data-card-name-my="အားလပ်ချိန်" data-like-tag="Off the clock"
                     data-like-tag-my="အားလပ်ချိန်" aria-roledescription="card">
@@ -832,10 +766,9 @@
                         </div>
                     </div>
                     <span class="w-stamp w-stamp--like" aria-hidden="true">LIKE</span>
-                    <span class="w-stamp w-stamp--nope" aria-hidden="true">NOPE</span>
                 </article>
 
-                <!-- 25 · Finale / Wrapped recap -->
+                <!-- 21 · Finale / Wrapped recap -->
                 <article class="w-card w-card--orange w-card--finale" data-card-id="finale" data-card-kind="finale"
                     data-card-name="That's a wrap" data-card-name-my="ဒီတော့ ပြီးပါပြီ" aria-roledescription="card">
                     <div class="w-card-inner w-card-inner--finale">
@@ -846,8 +779,8 @@
                         <div class="w-finale-head">
                             <h2 class="w-title w-title--finale" data-my="ဒီတော့ ပြီးပါပြီ။">That’s a wrap.</h2>
                             <p class="w-finale-sub"
-                                data-my="ကတ် ၂၄ ခုလုံးကို ဆွပ်ပြီးပါပြီ။ သင်နှစ်သက်ခဲ့သည်များက ဒီမှာ။">
-                                You swiped all 24 story cards. Here’s what you liked.</p>
+                                data-my="ကတ် ၂၀ ခုလုံးကို ဆွပ်ပြီးပါပြီ။ သင်နှစ်သက်ခဲ့သည်များက ဒီမှာ။">
+                                You swiped all 20 story cards. Here’s what you liked.</p>
                         </div>
 
                         <section class="w-recap" aria-label="Your likes" data-my-aria-label="သင်နှစ်သက်ခဲ့သည်များ">
@@ -900,7 +833,7 @@
             </div>
 
             <p class="w-hint">
-                <span class="w-hint-main" data-my="← ကျော်ရန် · နှစ်သက်ရန် →">← pass · like →</span>
+                <span class="w-hint-main" data-my="← ပြန်သွား · နှစ်သက်ရန် →">← rewind · like →</span>
                 <span class="w-hint-finale" data-my="ပြန်သွားရန် ↺ သို့မဟုတ် အစမှ ပြန်စရန်">Rewind ↺ or start over</span>
             </p>
 
@@ -910,7 +843,7 @@
 
     <script src="./wrapped-i18n.js?v=20261227-r1"></script>
     <script src="../js/main.js?v=20261226-r9"></script>
-    <script src="./wrapped.js?v=20261227-r5"></script>
+    <script src="./wrapped.js?v=20261227-r7"></script>
 </body>
 
 </html>

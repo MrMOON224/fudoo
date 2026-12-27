@@ -1,7 +1,8 @@
 /* =========================================================
    fudoo.wrapped — swipeable story deck
-   Tinder mechanics (stack, drag, stamps, flick, rewind)
-   × Spotify Wrapped colour cards. 24 story cards + finale.
+   Tinder-style mechanics: swipe right to like / move on, swipe left to
+   rewind to the previous card (same as the ↺ button), flick, stack, stamps.
+   × Spotify Wrapped colour cards. 20 story cards + finale.
    Reuses i18n.js (data-my / data-my-*) and its fudoo:langchange event.
    ========================================================= */
 (function () {
@@ -32,7 +33,7 @@
     /* ---------- State ---------- */
 
     var cursor = 0;                        // index of the top card
-    var decisions = [];                    // 'like' | 'nope' | null for story cards
+    var decisions = [];                    // 'like' | null for story cards (every forward swipe is a like)
     for (var d = 0; d < STORY_COUNT; d++) decisions.push(null);
 
     var animating = false;                 // true while a card flies away or re-enters
@@ -62,15 +63,9 @@
         return card.querySelector('.w-stamp--like');
     }
 
-    function nopeStampOf(card) {
-        return card.querySelector('.w-stamp--nope');
-    }
-
     function resetStamps(card) {
         var like = likeStampOf(card);
-        var nope = nopeStampOf(card);
         if (like) { like.style.opacity = ''; like.style.transform = ''; }
-        if (nope) { nope.style.opacity = ''; nope.style.transform = ''; }
     }
 
     function thresholdFor(width) {
@@ -102,7 +97,6 @@
             seg.classList.toggle('is-past', past);
             seg.classList.toggle('is-current', i === cursor);
             seg.classList.toggle('is-liked', past && decisions[i] === 'like');
-            seg.classList.toggle('is-noped', past && decisions[i] === 'nope');
         }
         var n = cursor + 1;
         progressEl.setAttribute('aria-valuenow', String(n));
@@ -208,13 +202,15 @@
             : '';
 
         if (lang === 'my') {
-            return isFinale
-                ? 'ကတ် ' + n + ' / ' + TOTAL + ' — ' + name + '။ သင့် Wrapped အနှစ်ချုပ်ကို ကြည့်ပါ။'
-                : 'ကတ် ' + n + ' / ' + TOTAL + ' — ' + name + '။ ညာဘက်သို့ ဆွပ်လျှင် နှစ်သက်၊ ဘယ်ဘက်သို့ ဆွပ်လျှင် ကျော်သည်။';
+            if (isFinale) return 'ကတ် ' + n + ' / ' + TOTAL + ' — ' + name + '။ သင့် Wrapped အနှစ်ချုပ်ကို ကြည့်ပါ။';
+            return cursor === 0
+                ? 'ကတ် ' + n + ' / ' + TOTAL + ' — ' + name + '။ ညာဘက်သို့ ဆွပ်လျှင် နှစ်သက်သည်။'
+                : 'ကတ် ' + n + ' / ' + TOTAL + ' — ' + name + '။ ညာဘက်သို့ ဆွပ်လျှင် နှစ်သက်၊ ဘယ်ဘက်သို့ ဆွပ်လျှင် ပြန်သွားသည်။';
         }
-        return isFinale
-            ? 'Card ' + n + ' of ' + TOTAL + ': ' + name + '. Your Wrapped recap.'
-            : 'Card ' + n + ' of ' + TOTAL + ': ' + name + '. Swipe right to like, left to pass.';
+        if (isFinale) return 'Card ' + n + ' of ' + TOTAL + ': ' + name + '. Your Wrapped recap.';
+        return cursor === 0
+            ? 'Card ' + n + ' of ' + TOTAL + ': ' + name + '. Swipe right to like.'
+            : 'Card ' + n + ' of ' + TOTAL + ': ' + name + '. Swipe right to like, left to rewind.';
     }
 
     function updateLive(announce) {
@@ -275,7 +271,6 @@
             moved: false,
             samples: [{ x: e.clientX, t: now() }],
             like: likeStampOf(card),
-            nope: nopeStampOf(card),
             next: cards[cursor + 1] || null,
             next2: cards[cursor + 2] || null,
             deckW: deck.clientWidth || 320,
@@ -292,21 +287,17 @@
         d.card.style.transform = 'translate3d(' + d.dx + 'px, ' + (d.dy * 0.25) + 'px, 0) rotate(' + rot + 'deg)';
 
         var threshold = thresholdFor(d.deckW);
-        var p = clamp(d.dx / (threshold * 0.8), -1, 1);
-        var likeP = Math.max(0, p);
-        var nopeP = Math.max(0, -p);
+        // Dragging right previews a like. Dragging left previews nothing: releasing
+        // it past the threshold rewinds to the previous card instead of discarding this one.
+        var likeP = clamp(d.dx / (threshold * 0.8), 0, 1);
 
         if (d.like) {
             d.like.style.opacity = String(likeP);
             d.like.style.transform = 'rotate(-12deg) scale(' + (0.85 + 0.25 * likeP) + ')';
         }
-        if (d.nope) {
-            d.nope.style.opacity = String(nopeP);
-            d.nope.style.transform = 'rotate(12deg) scale(' + (0.85 + 0.25 * nopeP) + ')';
-        }
 
         // The next cards rise from a stacked scale to full screen as the top card leaves.
-        var prog = clamp(Math.abs(d.dx) / threshold, 0, 1);
+        var prog = clamp(d.dx / threshold, 0, 1);
         if (d.next) {
             d.next.style.transform = 'scale(' + (0.955 + 0.045 * prog) + ')';
         }
@@ -394,9 +385,13 @@
         var vx = recentVelocity(d.samples, now());
         if (d.moved) suppressClickUntil = now() + 420;
 
-        var flick = Math.abs(vx) > 0.55 && Math.abs(d.dx) > 24 && (vx > 0 ? 1 : -1) === (d.dx > 0 ? 1 : -1);
-        if (Math.abs(d.dx) >= threshold || flick) {
-            launch(d.dx > 0 ? 1 : -1);
+        var flickRight = vx > 0.55 && d.dx > 24;
+        var flickLeft = vx < -0.55 && d.dx < -24;
+        if (d.dx >= threshold || flickRight) {
+            launch();
+        } else if (d.dx <= -threshold || flickLeft) {
+            if (cursor > 0) rewind();
+            else springBack();
         } else {
             springBack();
         }
@@ -410,9 +405,9 @@
         if (d.active) springBack();
     }
 
-    /* ---------- Launch (like / nope) ---------- */
+    /* ---------- Launch (like → next card) ---------- */
 
-    function launch(dir) {
+    function launch() {
         if (animating) return;
         if (cursor >= STORY_COUNT) return;
         var top = cards[cursor];
@@ -424,8 +419,6 @@
         }
         stopAllFilms();
         suppressClickUntil = now() + 420;
-
-        var decision = dir > 0 ? 'like' : 'nope';
 
         // The overlay chrome takes the next card's colour as the top card leaves.
         applyChrome(cards[cursor + 1] || top);
@@ -441,7 +434,7 @@
             top.style.transform = '';
             top.style.opacity = '';
             resetStamps(top);
-            commit(decision);
+            commit();
             return;
         }
 
@@ -449,22 +442,20 @@
         syncControls();
 
         top.classList.add('is-flying');
-        var stamp = dir > 0 ? likeStampOf(top) : nopeStampOf(top);
-        var other = dir > 0 ? nopeStampOf(top) : likeStampOf(top);
-        if (other) other.style.opacity = '0';
+        var stamp = likeStampOf(top);
         if (stamp) {
             stamp.style.opacity = '1';
-            stamp.style.transform = 'rotate(' + (dir > 0 ? -12 : 12) + 'deg) scale(1.06)';
+            stamp.style.transform = 'rotate(-12deg) scale(1.06)';
         }
 
         var rect = top.getBoundingClientRect();
         var from = getComputedStyle(top).transform;
-        var offX = dir * (window.innerWidth * 0.75 + rect.width);
+        var offX = window.innerWidth * 0.75 + rect.width;
         var anim;
         try {
             anim = top.animate([
                 { transform: from === 'none' ? 'translate3d(0, 0, 0) rotate(0deg)' : from },
-                { transform: 'translate3d(' + offX + 'px, ' + (dir * -16) + 'px, 0) rotate(' + (dir * 22) + 'deg)' }
+                { transform: 'translate3d(' + offX + 'px, -16px, 0) rotate(22deg)' }
             ], {
                 duration: FLY_MS,
                 easing: 'cubic-bezier(0.3, 0, 0.7, 0.35)',
@@ -475,7 +466,7 @@
         }
 
         if (!anim || !anim.finished) {
-            commit(decision);
+            commit();
             return;
         }
 
@@ -484,27 +475,27 @@
             if (finished) return;
             finished = true;
             try { anim.cancel(); } catch (err) { /* already gone */ }
-            commit(decision);
+            commit();
         };
         anim.onfinish = finish;
         anim.oncancel = function () {
             if (!finished) {
                 finished = true;
-                commit(decision);
+                commit();
             }
         };
         setTimeout(finish, FLY_MS + 220);   // safety net if the animation is interrupted
     }
 
-    function commit(decision) {
+    function commit() {
         var i = cursor;
-        if (i < STORY_COUNT) decisions[i] = decision;
+        if (i < STORY_COUNT) decisions[i] = 'like';
         cursor = Math.min(i + 1, TOTAL - 1);
         animating = false;
         render({ announce: true });
     }
 
-    /* ---------- Rewind ---------- */
+    /* ---------- Rewind (↺ button, z, ArrowLeft, swipe left) ---------- */
 
     function enterFrom(card, side) {
         var offX = side * (window.innerWidth * 0.75 + card.offsetWidth);
@@ -524,13 +515,12 @@
         if (drag) {
             drag = null;
             removeDragListeners();
-            deck.classList.remove('is-dragging');
         }
+        deck.classList.remove('is-dragging');
         stopAllFilms();
         suppressClickUntil = now() + 420;
 
         var prevIndex = cursor - 1;
-        var prevDecision = decisions[prevIndex];
         decisions[prevIndex] = null;
         cursor = prevIndex;
 
@@ -543,9 +533,10 @@
         animating = true;
         render({ announce: true });        // renders the returning card as the new top
 
+        // Every forward swipe leaves through the right, so the returning card
+        // always comes back in from that side.
         var card = cards[cursor];
-        var side = prevDecision === 'nope' ? -1 : 1; // comes back from the side it left through
-        if (card) enterFrom(card, side);
+        if (card) enterFrom(card, 1);
 
         setTimeout(function () {
             animating = false;
@@ -694,11 +685,10 @@
 
         if (e.key === 'ArrowRight') {
             e.preventDefault();
-            launch(1);
+            launch();
         } else if (e.key === 'ArrowLeft') {
             e.preventDefault();
-            if (cursor >= STORY_COUNT) rewind();
-            else launch(-1);
+            rewind();
         } else if (e.key === 'z' || e.key === 'Z') {
             e.preventDefault();
             rewind();
